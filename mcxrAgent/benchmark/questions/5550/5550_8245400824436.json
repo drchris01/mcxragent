@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first localize and identify the status of the clavicles in the chest X-ray (complete absence on the right, partial absence on the left). Then, the agent should compare the size of the scapulae relative to a normal expected size, verifying that they are small. Next, the agent should analyze the relationship between the clavicular abnormalities and the scapular size and position, understanding how the clavicular absence affects shoulder positioning. Finally, the agent should reason about how these findings correlate with the diagnosis of Cleidocranial Dysostosis (CCD), integrating the ossification defects visible in the bones and the clinical significance of these radiological features.",
+  "question": "Based on the chest X-ray findings shown in Figure 1 and Figure 2, which of the following statements best describes the relationship between the clavicular abnormalities and scapular morphology, and explains the clinical significance of these findings in diagnosing Cleidocranial Dysostosis (CCD) in this 50-year-old female patient?\n\nA) The complete absence of the right clavicle and partial absence of the left clavicle cause the scapulae to appear enlarged and elevated bilaterally, which is typical for CCD and facilitates increased shoulder mobility.\n\nB) The partial absence of the left clavicle and complete absence of the right clavicle correlate with bilaterally small scapulae and a downward sloping of the ribs, reflecting defective ossification characteristic of CCD and allowing the shoulders to approximate anteriorly.\n\nC) The presence of hypoplastic but intact clavicles bilaterally leads to normal-sized scapulae with no alteration in shoulder position, thus ruling out CCD as a diagnosis.\n\nD) The complete absence of both clavicles results in scapulae that are normal in size but displaced superiorly, causing limited shoulder mobility, which is inconsistent with CCD.\n\nE) The partial absence of the clavicles is associated with enlarged scapulae and upwardly rotated glenoid fossae, which is pathognomonic for CCD and explains the patient's shoulder deformity.\n\nF) The clavicular abnormalities have no impact on scapular size or position, and the diagnosis of CCD is based solely on cranial and dental findings, not on chest X-ray analysis.",
+  "figures": "[\"Figure 1\", \"Figure 2\"]",
+  "explanation": "The correct answer involves identifying the complete absence of the right clavicle and partial absence of the left clavicle on the chest X-ray, noting the small scapulae and downward slope of the ribs, which are known radiological features of CCD. The relationship between clavicular absence and scapular morphology explains why shoulders can be approximated anteriorly in CCD. This is verifiable from the image findings and discussion in the clinical case.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 5550,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence of diaphragmatic injury signs on the chest X-ray (Figure 1), such as elevation and obscuration of the left hemidiaphragm, mediastinal shift, and the nasogastric tube position. Then it should characterize these findings precisely\u2014e.g., noting the side, the obscuration pattern, and tube location within the thoracic cavity. Next, the agent must reason how these imaging features support the diagnosis of a traumatic diaphragmatic hernia rather than other possible causes of hemidiaphragm elevation or mediastinal shift. Finally, it should conclude the treatment implication based on these findings, recognizing that the visualization of the nasogastric tube above the diaphragm is pathognomonic for diaphragmatic rupture and herniation requiring surgical repair.",
+  "question": "Based on the chest X-ray findings in Figure 1, which of the following best describes the abnormalities present, their clinical significance, and the appropriate management plan?\n\nA) Elevation of the left hemidiaphragm with clear margins and no mediastinal shift; nasogastric tube correctly positioned in the stomach below the diaphragm; suggests left hemidiaphragm paralysis; recommend conservative management with observation.\n\nB) Obscuration and elevation of the left hemidiaphragm with mediastinal shift to the right; nasogastric tube seen coiled within the thoracic cavity above the diaphragm; indicates left-sided traumatic diaphragmatic rupture with intrathoracic herniation of the stomach; surgical repair is indicated.\n\nC) Normal left hemidiaphragm contour with no mediastinal shift; nasogastric tube visualized in the esophagus; findings consistent with no diaphragmatic injury; continue supportive care.\n\nD) Right hemidiaphragm elevation with mediastinal shift to the left and nasogastric tube below the diaphragm; findings suggest right diaphragmatic eventration; elective surgical evaluation recommended.\n\nE) Bilateral hemidiaphragm elevation with no mediastinal shift; nasogastric tube seen below the diaphragm; consistent with bilateral diaphragmatic paralysis; initiate respiratory support.\n\nF) Left hemidiaphragm contour is normal but mediastinal shift to the left is present; nasogastric tube in stomach below the diaphragm; suggests left lung collapse; treat with bronchoscopy and chest physiotherapy.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest X-ray (Figure 1) shows elevation and obscuration of the left hemidiaphragm with mediastinal shift and the nasogastric tube positioned within the thoracic cavity, consistent with intrathoracic herniation of the stomach through a left diaphragmatic tear. These findings confirm the diagnosis of a traumatic left diaphragmatic rupture requiring surgical repair, as described in the provided clinical context.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 2665,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

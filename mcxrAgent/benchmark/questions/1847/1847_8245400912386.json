@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence of nodular masses and bilateral hilar enlargement on the chest X-rays (Figures 1a and 1b). Then, it should characterize the nodules by assessing size, distribution, margins, and presence of air bronchograms based on the radiographic appearance described. The agent will need to reason clinically why these findings support a diagnosis of nodular sarcoidosis rather than other differential diagnoses such as metastatic disease or lymphoma. This requires integrating the detailed radiological features and distribution pattern with the clinical context, focusing strictly on the chest X-ray findings without CT input.",
+  "question": "Based on the chest X-ray findings in Figures 1a and 1b, which of the following best describes the nodular masses and supports the diagnosis of nodular sarcoidosis?\n\nA) Multiple large nodular masses predominantly in the upper lung zones, with well-defined sharp margins and unilateral hilar enlargement  \nB) Multiple large nodular masses diffusely involving both lungs, predominantly in the middle and lower lung zones, with ill-defined, hazy margins and bilateral hilar enlargement  \nC) Solitary large nodular mass in the right lower lung zone with well-circumscribed margins and no hilar enlargement  \nD) Multiple small nodules scattered diffusely with sharply demarcated margins and unilateral hilar enlargement  \nE) Multiple large nodular masses predominantly in the middle lung zones with well-defined margins and bilateral hilar enlargement, but no nodules containing air bronchograms  \nF) Diffuse reticulonodular pattern without discrete large nodular masses and with unilateral hilar enlargement",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The correct answer must reflect the presence of multiple large nodular masses diffusely involving both lungs with a predilection for the middle and lower lung zones, ill-defined and hazy margins, and bilateral hilar enlargement as described in the chest X-ray findings and demonstrated in Figures 1a and 1b. This pattern is typical for nodular sarcoidosis and distinguishes it from other differential diagnoses.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 1847,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

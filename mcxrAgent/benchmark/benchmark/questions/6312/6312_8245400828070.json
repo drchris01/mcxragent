@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to use classification tools to confirm the presence of right upper lobe consolidation on the chest X-ray (Figure 1). Then, it should compare the extent of consolidation to normal lung anatomy to appreciate the severity and anatomical location. The agent must integrate clinical context (pregnancy, pulmonary emboli, acute deterioration) to reason why the consolidation is consistent with pneumonia rather than progression of embolism or other causes. Diagnosis should be made linking imaging to the clinical diagnosis of streptococcus pneumoniae pneumonia complicated by septic shock. Finally, the agent must explain the rationale for the treatment plan (intravenous ceftriaxone, high dependency care) based on the imaging findings and clinical severity.",
+  "question": "Based on Figure 1 showing the chest X-ray of this 35-year-old pregnant woman, which of the following statements is most accurate?\n\nA) The chest X-ray demonstrates a moderate right upper lobe consolidation consistent with pneumonia, justifying initiation of intravenous antibiotics and high dependency care.\n\nB) The chest X-ray shows bilateral patchy infiltrates without focal consolidation, suggesting pulmonary oedema rather than pneumonia.\n\nC) There is no radiographic evidence of consolidation; the normal chest X-ray excludes pneumonia as the cause of the patient\u2019s deterioration.\n\nD) The chest X-ray reveals a large right pleural effusion causing atelectasis of the right upper lobe, indicating the need for thoracentesis.\n\nE) The chest X-ray demonstrates persistent pulmonary embolism in the right upper lobe without superimposed infection, so anticoagulation alone suffices.\n\nF) The chest X-ray shows diffuse interstitial markings consistent with early acute respiratory distress syndrome (ARDS), requiring mechanical ventilation.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "Figure 1 clearly shows a severe right upper lobe consolidation as described in the case, consistent with streptococcus pneumoniae pneumonia. The initial chest X-ray was normal, but this repeat X-ray demonstrates progression to pneumonia. No pleural effusion, bilateral infiltrates, or signs of ARDS are noted. The findings correlate with the patient\u2019s pyrexia, crackles, and clinical deterioration, supporting the diagnosis and treatment plan with intravenous ceftriaxone and high dependency care. This makes option A the only correct answer.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 6312,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

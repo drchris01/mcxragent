@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first use classification tools to identify specific radiographic signs in Figure 1, such as hypertransradiancy and attenuation of vascular markings in the left upper zone. Next, it should compare these findings to the expected normal anatomy to determine if there is evidence of oligemia consistent with a Westermark sign. The agent must then reason about how these findings correlate with the diagnosis of massive pulmonary embolism, considering the pathophysiology of vascular occlusion and its radiographic manifestations. Finally, the agent should synthesize this information to select the most accurate diagnosis and treatment implication, justifying the choice based solely on the chest X-ray findings.",
+  "question": "In Figure 1, which of the following best characterizes the chest X-ray findings and their clinical significance in the context of the patient's collapse at 32 weeks of pregnancy?\n\nA) Presence of Westermark sign indicated by hypertransradiant left upper zone with attenuation of vascular markings, suggesting oligemia consistent with acute pulmonary embolism, warranting urgent anticoagulation therapy.\n\nB) Left upper zone consolidation with air bronchograms, indicating pulmonary infarction and secondary pneumonia requiring antibiotic treatment.\n\nC) Bilateral pleural effusions with cardiomegaly, indicative of congestive heart failure rather than pulmonary embolism, suggesting diuretic therapy.\n\nD) Normal chest X-ray with no vascular attenuation or hypertransradiant zones, effectively excluding pulmonary embolism.\n\nE) Hypertransradiant left upper zone due to pneumothorax, requiring immediate chest tube insertion.\n\nF) Diffuse bilateral interstitial infiltrates consistent with pulmonary edema, necessitating supportive ventilation.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The question is verifiable using Figure 1 alone by identifying the hypertransradiant left upper zone with attenuation of vascular markings, which corresponds to the Westermark sign described in the case context. This sign supports the diagnosis of acute pulmonary embolism without infarction. Other options describe findings not supported by the X-ray (e.g., consolidation, pleural effusion, pneumothorax, edema), making A the only correct and verifiable choice.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 201,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

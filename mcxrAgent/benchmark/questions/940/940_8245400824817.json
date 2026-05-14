@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to first classify the presence and distribution of interstitial infiltrates on the chest X-ray (Figure 1). Then, it must compare the size and pattern of nodules in Figures 2a and 2b (both CT but only the chest X-ray findings are to be used here, so focus on X-ray correlates) and analyze the changes post-chemotherapy in Figure 3. The agent should integrate these imaging findings with the clinical history of lymphoma and the known typical patterns of MALT lymphoma involving the lungs. Finally, it should reason about the diagnosis and treatment response based on radiographic evolution, distinguishing lymphoma from other causes of interstitial infiltrates. The question should require classification, comparison, diagnosis, and reasoning steps, all grounded strictly on the chest X-ray appearances in the figures.",
+  "question": "Considering the chest radiographic findings presented in Figure 1 and the changes observed in Figure 3 (post-chemotherapy), which of the following statements best describes the nature and treatment response of the pulmonary lesions in this patient with a history of gastric lymphoma and lacrimal gland tumor?\n\nA) The bilateral interstitial infiltrates seen in Figure 1 represent infectious pneumonia, which increased in extent after chemotherapy as shown in Figure 3, indicating treatment failure.\n\nB) Figure 1 shows bilateral central interstitial infiltrates consistent with lymphomatous involvement of the lungs; Figure 3 demonstrates near-complete resolution of these infiltrates after chemotherapy, supporting effective treatment of pulmonary MALT lymphoma.\n\nC) The infiltrates in Figure 1 correspond to pulmonary edema due to cardiac failure, which remained unchanged in Figure 3 post-chemotherapy, suggesting no impact of lymphoma treatment on lung findings.\n\nD) Figure 1 reveals unilateral interstitial infiltrates predominantly peripheral in location, which progressed in Figure 3 after chemotherapy, indicating secondary infection complicating lymphoma.\n\nE) The chest X-ray in Figure 1 shows nodular lesions larger than 5 mm predominantly in the periphery of the lungs, which persisted unchanged in Figure 3, consistent with a non-lymphomatous benign process.\n\nF) Figure 1 demonstrates diffuse bilateral alveolar infiltrates with air bronchograms, and Figure 3 shows development of cavitary lesions post-chemotherapy, consistent with lymphoma transformation to a high-grade aggressive form.",
+  "figures": "[\"Figure 1\", \"Figure 3\"]",
+  "explanation": "The chest X-ray in Figure 1 shows bilateral interstitial infiltrates with central predominance, consistent with lymphomatous involvement rather than infection or edema. Figure 3 shows near resolution of these infiltrates after chemotherapy, demonstrating treatment response. This supports the diagnosis of pulmonary MALT lymphoma involvement, consistent with the clinical history. The other options describe patterns or changes not supported by the figures or context.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 940,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

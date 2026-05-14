@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence and characteristics of the mediastinal mass on the chest X-rays (Figures 1a and 1b), confirming its location, shape, margins, and effects on adjacent structures. Then, it should characterize specific radiographic features such as edge smoothness, angle formation, and absence of obscuration of adjacent anatomical landmarks. Finally, the agent must reason why these features support a diagnosis of a posterior mediastinal mass consistent with the described pleomorphic spindle-cell liposarcoma, differentiating it from other mediastinal masses or conditions that might obscure the heart or hilum or cause lymphadenopathy.",
+  "question": "Based solely on Figures 1a and 1b chest X-rays, which of the following statements best describes the radiographic features of the right posterior mediastinal mass and supports the diagnosis of a pleomorphic spindle-cell liposarcoma?\n\nA) The mass presents as an irregularly shaped lesion with ill-defined margins, obscuring the right heart border and causing ipsilateral lymphadenopathy.\n\nB) The mass is a right oval lesion with smooth right edges and obtuse angles at its margins, without obscuring the right heart border or right hilum, and no lymphadenopathy is visible.\n\nC) The mass shows sharp acute angles with the mediastinum and causes tracheal deviation with associated right hilar enlargement.\n\nD) The lesion is located in the anterior mediastinum, with nodular margins and associated calcifications visible on the chest X-rays.\n\nE) The mass causes bilateral mediastinal widening with bilateral lymphadenopathy and obscures the right hilum.\n\nF) The mass is predominantly cystic with air-fluid levels and causes a shift of the mediastinum to the left side.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The correct answer (B) is verifiable directly on the chest X-rays (Figures 1a and 1b), which show a right oval mass with smooth edges and obtuse angles, no obscuration of the right heart border or hilum, and no lymphadenopathy, consistent with the description in the clinical case supporting the diagnosis of pleomorphic spindle-cell liposarcoma.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 2093,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

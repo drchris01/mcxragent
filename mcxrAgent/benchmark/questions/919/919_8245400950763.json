@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent needs to first localize and characterize the pulmonary nodules seen on the chest radiograph (Figure 1), noting their size, number, and distribution. Next, the agent should compare the size of the nodules to the stated maximum diameter (\"up to 3 cm\") and confirm their predominant location in the lower lung zones. The agent should then analyze the relationship between the nodules and the absence of pleural effusion or mediastinal lymphadenopathy (not seen on chest X-ray). Finally, the agent must reason that these radiographic features support the diagnosis of necrotizing sarcoid granulomatosis (NSG) rather than other differential diagnoses, based on typical imaging patterns and clinical context.",
+  "question": "Based on Figure 1, which of the following most accurately describes the localization, size comparison, and relationship of the pulmonary nodules seen on the chest radiograph, and what is the medical rationale supporting necrotizing sarcoid granulomatosis (NSG) as the diagnosis?\n\nA) Multiple poorly defined nodules predominantly in the upper lung zones, each measuring less than 1 cm, with associated pleural effusion; these findings suggest infectious pneumonia rather than NSG.\n\nB) Solitary well-defined nodule in the right middle lung zone measuring approximately 5 cm, with mediastinal lymphadenopathy; this pattern is typical of primary lung malignancy, excluding NSG.\n\nC) Multiple well-defined, non-calcified nodules up to 3 cm in diameter predominantly in the lower lung zones without pleural effusion or mediastinal lymphadenopathy; this pattern supports NSG diagnosis as it typically presents with multiple nodules and lacks lymphadenopathy.\n\nD) Diffuse reticulonodular pattern throughout both lungs with bilateral hilar lymphadenopathy; this suggests classic pulmonary sarcoidosis rather than NSG.\n\nE) Multiple cavitary nodules with irregular borders scattered throughout all lung fields, accompanied by pleural effusion; these findings favor necrotizing infections over NSG.\n\nF) Large consolidated opacity in the left lower lung zone with air bronchograms and pleural thickening; these are features more consistent with bacterial pneumonia than NSG.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The correct answer (C) is directly verifiable from Figure 1, which shows multiple well-defined, non-calcified pulmonary nodules up to 3 cm predominantly in the lower lung zones without evidence of pleural effusion or lymphadenopathy. This radiographic pattern aligns with NSG's characteristic presentation and helps differentiate it from other diagnoses listed in the other options.",
+  "answer": "C",
+  "metadata": {
+    "case_id": 919,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

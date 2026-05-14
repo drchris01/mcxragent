@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence and location of consolidations on both chest X-rays (Figure 1 and Figure 2). Then, it must compare the distribution and size changes of these consolidations over the two-week interval. The agent should analyze the migratory pattern of infiltrates and reason about the significance of these radiographic changes in the clinical context of non-resolving pneumonia treated with antibiotics. Finally, the agent must integrate these observations to support the diagnosis of cryptogenic organizing pneumonia (COP) and suggest the appropriate treatment plan based on typical radiographic evolution and clinical presentation. Tools to be used include classification (to identify consolidations), comparison (to detect changes over time), and diagnostic reasoning (to infer diagnosis and treatment).",
+  "question": "Considering the chest X-rays shown in Figure 1 and Figure 2 of a 60-year-old patient with persistent cough, fever, and malaise despite antibiotic therapy, which of the following statements is most accurate?\n\nA) Figure 1 shows a large left lung consolidation which completely resolved in Figure 2, replaced by new consolidations in the right upper and left lower lobes, suggesting migratory infiltrates consistent with cryptogenic organizing pneumonia requiring corticosteroid therapy.  \nB) Figure 2 shows complete resolution of all consolidations observed in Figure 1, indicating effective antibiotic treatment and no further intervention needed.  \nC) Figure 1 and Figure 2 show persistent consolidation in the left upper lobe with no new abnormalities, indicating bacterial pneumonia resistant to antibiotics requiring a change of antibiotic class.  \nD) Figure 2 shows bilateral lower lobe consolidations that developed in addition to the unchanged left upper lobe consolidation from Figure 1, indicating progressive bacterial pneumonia with superimposed infection.  \nE) Figure 1 shows isolated right lung consolidation which migrated to the left lung in Figure 2, suggesting aspiration pneumonia requiring supportive care only.  \nF) Figure 2 shows new bilateral nodular opacities with partial resolution of left lung consolidation from Figure 1, suggesting malignancy rather than inflammatory disease.",
+  "figures": "[\"Figure 1\", \"Figure 2\"]",
+  "explanation": "The question requires classification of consolidation presence and location in both chest X-rays and comparison of their changes over time. The key observation is the clearing of the left upper lung consolidation seen in Figure 1 and the appearance of new consolidations in different lung regions in Figure 2, a pattern of migratory infiltrates typical for cryptogenic organizing pneumonia. This pattern explains the failure of antibiotics and the need for corticosteroid therapy. Other options are incorrect because they contradict the documented radiographic changes or clinical reasoning outlined in the case.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 816,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

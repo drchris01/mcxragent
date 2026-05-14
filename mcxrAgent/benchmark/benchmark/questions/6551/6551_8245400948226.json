@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first use detection and grounding tools to identify and locate the anomalous pulmonary vein on the PA chest radiograph (Figure 1). Next, it should classify whether the typical scimitar sign\u2014a curved vascular shadow paralleling the right heart border\u2014is present or absent. Then, the agent must analyze the relationship between the anomalous vein and adjacent anatomical landmarks such as the right heart border and right diaphragmatic cupula. Finally, the agent needs to reason about why this appearance is diagnostic of scimitar syndrome and exclude alternative interpretations based on the X-ray findings alone, without CT input.",
+  "question": "In the PA chest radiograph shown in Figure 1, which of the following best describes the location and characteristics of the anomalous pulmonary vein, and what is the most likely clinical implication of this finding based on the radiographic appearance?\n\nA) A curved vascular shadow located along the left heart border extending to the left diaphragmatic cupula, indicating left-sided anomalous pulmonary venous drainage consistent with scimitar syndrome variant.\n\nB) A linear vascular shadow paralleling the right heart border and extending to the right diaphragmatic cupula, characteristic of an anomalous pulmonary vein draining part of the right lung consistent with classic scimitar syndrome.\n\nC) A rounded opacity overlying the right hilum without vascular pattern, suggestive of pulmonary mass rather than anomalous vein, excluding scimitar syndrome.\n\nD) Multiple small nodular opacities diffusely scattered in both lung fields, indicative of infectious process unrelated to anomalous pulmonary venous drainage.\n\nE) Absence of any vascular shadows parallel to the right heart border, ruling out scimitar syndrome on the chest X-ray.\n\nF) A vascular shadow crossing the midline from right to left hemithorax, consistent with an anomalous pulmonary artery rather than vein, which is incompatible with scimitar syndrome.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The question requires the agent to detect and locate the anomalous pulmonary vein on the PA chest radiograph in Figure 1, recognize the classic scimitar sign as a curved vascular shadow paralleling the right heart border and extending to the right diaphragmatic cupula, and understand that this pattern is diagnostic of scimitar syndrome. The other options are close but incorrect interpretations of the vascular shadow\u2019s location, morphology, or implication, and can be excluded by careful observation and reasoning based on the chest X-ray alone.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 6551,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

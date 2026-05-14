@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to classify the presence of a soft mass and bilateral pleural effusions on the chest X-ray (Figure 1). It must characterize the mass's location, density, and its effect on adjacent structures like the heart. Next, the agent should integrate these imaging findings with the clinical history of hemorrhagic pleural effusion and lab data to support the diagnosis of IgG Lambda multiple myeloma presenting atypically with pleural involvement. The reasoning involves distinguishing the soft mass from bone lesions by evaluating the intact sternal cortex and identifying the pleural effusion\u2019s bilateral distribution without heart enlargement. The agent must also explain why these findings support a diagnosis of myelomatous pleural effusion rather than other pleural malignancies or causes of pleural effusion.",
+  "question": "Based on the chest X-ray findings in Figure 1 of a 51-year-old woman presenting with dyspnea and hemorrhagic bilateral pleural effusions, which of the following statements is most accurate?\n\nA) The chest X-ray shows a bilateral pleural effusion with a well-defined sternal mass causing cortical destruction of the sternum and cardiomegaly.  \nB) The chest X-ray demonstrates a bilateral pleural effusion and a soft-density mass encircling the sternum that spares the sternal cortex and mildly displaces the heart without enlargement.  \nC) The chest X-ray reveals unilateral pleural effusion with a poorly defined mass invading the sternum and causing significant heart enlargement.  \nD) The chest X-ray shows bilateral pleural effusions with no visible masses or displacement of the heart, but there is evidence of rib fractures.  \nE) The chest X-ray demonstrates a soft tissue mass with calcifications centered on the sternum and bilateral pleural effusions with signs of pulmonary edema.  \nF) The chest X-ray shows a bilateral pleural effusion with a large mediastinal mass compressing both lungs and causing tracheal deviation.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "Figure 1 clearly shows bilateral pleural effusions and a soft mass encircling the sternal body that spares the cortex of the sternum. The heart is mildly displaced but not enlarged. There are no signs of bone destruction, rib fractures, or calcifications. The findings align with the diagnosis of IgG Lambda multiple myeloma presenting as a soft tissue mass and hemorrhagic bilateral pleural effusion, as supported by the clinical context.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 606,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first use detection and localization tools to identify the rib fractures on the chest X-ray (Figure 1a), focusing on the right hemithorax. Next, it should characterize the fractures by analyzing the shape and pattern of the fracture lines, specifically looking for the \"costal hook\" sign indicative of posterior flail chest. Then the agent must reason about the clinical significance of this sign and the presence of associated findings such as hemothorax and subcutaneous emphysema. The question requires integrating visual identification, spatial localization of multiple rib fractures, and understanding the pathophysiology behind flail chest and the costal hook sign.",
+  "question": "Based on the admission chest X-ray shown in Figure 1a, which of the following best describes the location and characteristic features of the rib fractures indicating a flail chest with a costal hook sign, and what is the most likely clinical implication of these findings?\n\nA) Multiple anterior rib fractures on the left hemithorax with sharp, non-displaced fracture lines; these fractures are unlikely to cause paradoxical chest wall motion or ventilatory failure.\n\nB) Single rib fracture on the right hemithorax with smooth margins and no displacement; this finding does not correspond to a flail chest or costal hook sign.\n\nC) Three or more adjacent posterior rib fractures on the right hemithorax, each fractured at two sites producing a hook-like rotational displacement (costal hook sign); this isolated chest wall segment causes paradoxical motion and may lead to ventilatory failure.\n\nD) Multiple lateral rib fractures on the right hemithorax without displacement or rotational deformity; these are unlikely to produce a flail chest or require urgent intervention.\n\nE) Multiple adjacent rib fractures on the left hemithorax with associated pneumothorax but no evidence of a costal hook sign; these fractures do not isolate a chest wall segment.\n\nF) Isolated rib fracture on the right hemithorax with associated subcutaneous emphysema but no flail segment or costal hook sign; clinical significance is minimal.",
+  "figures": "[\"Figure 1a\"]",
+  "explanation": "The correct answer (C) is verifiable by locating three or more adjacent rib fractures on the right side in Figure 1a, each fractured in at least two places producing the characteristic hook-like appearance of the costal hook sign. The presence of subcutaneous emphysema and hemothorax supports the severity. This isolated segment corresponds to the flail chest definition and explains paradoxical chest wall movement and risk of ventilatory failure as discussed.",
+  "answer": "C",
+  "metadata": {
+    "case_id": 544,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

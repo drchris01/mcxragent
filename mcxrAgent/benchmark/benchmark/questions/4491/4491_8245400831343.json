@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first accurately detect and localize the presence of pneumomediastinum and surgical emphysema on the chest X-ray (Figure 2). It must then characterize the extent and distribution of the air collections, noting the presence of subcutaneous emphysema and the radiographic signs indicating air dissecting along fascial planes. Finally, the agent should apply reasoning to link these radiographic findings with the clinical history of vomiting without oesophageal perforation, recognizing that the pneumomediastinum and surgical emphysema likely result from alveolar rupture due to increased intrathoracic pressure rather than traumatic or infectious causes.",
+  "question": "Based on the chest X-ray shown in Figure 2, which of the following best describes the findings and their clinical significance in this 19-year-old patient with a history of vomiting and no evidence of oesophageal perforation?\n\nA) Extensive pneumomediastinum localized primarily around the cardiac silhouette with associated surgical emphysema extending into the neck soft tissues, consistent with alveolar rupture secondary to increased intrathoracic pressure.\n\nB) Small, localized pneumothorax without significant surgical emphysema, indicating traumatic lung injury as the primary cause of symptoms.\n\nC) Diffuse bilateral interstitial infiltrates with no evidence of air collections, suggesting viral pneumonia rather than pneumomediastinum.\n\nD) Large right-sided pleural effusion with mediastinal shift and no signs of subcutaneous emphysema, indicating possible empyema.\n\nE) Normal chest X-ray without any visible abnormalities, ruling out pneumomediastinum and surgical emphysema.\n\nF) Isolated left-sided pneumothorax with minimal subcutaneous emphysema, implying spontaneous pneumothorax unrelated to vomiting.",
+  "figures": "[\"Figure 2\"]",
+  "explanation": "The chest X-ray in Figure 2 demonstrates extensive pneumomediastinum and surgical emphysema, which are visible as radiolucent streaks outlining mediastinal structures and extending into the soft tissues of the chest wall and neck. These findings are consistent with alveolar rupture caused by increased intrathoracic pressure from repeated vomiting, and no evidence of oesophageal perforation was found clinically or on contrast swallow. The other options describe findings that are not supported by the chest X-ray or clinical context.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 4491,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

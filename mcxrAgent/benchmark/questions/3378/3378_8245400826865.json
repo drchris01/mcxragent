@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first analyze the chest X-ray images (Figures 1-4) to identify the presence of the mediastinal mass, its location, and any radiographic signs indicating its composition or effect on adjacent structures. Classification tools will help confirm the presence or absence of features such as calcification, fat density, or mass effect. Characterization tools can describe shape, margins, and density on the X-ray. Diagnosis reasoning will integrate these findings with the clinical history of breast cancer and symptoms to distinguish the mass as likely benign mature teratoma versus other possibilities. The agent must also reason about implications for treatment planning, considering signs of rupture or malignancy absent on the X-ray but inferred by certain features. Multi-step reasoning involves correlating opacity location, morphology, and density with typical teratoma features and excluding other mediastinal masses.",
+  "question": "Based solely on the chest X-ray findings presented in Figures 1 through 4, which of the following best characterizes the mediastinal mass and supports the diagnosis of a mature teratoma in this 65-year-old female patient with a history of breast cancer?\n\nA) A well-defined, elliptical opacity in the anterosuperior mediastinum with evidence of calcified margins and a heterogeneous fat-like density, showing no signs of invasion or rupture, consistent with a benign mature teratoma.\n\nB) A poorly defined, lobulated mass in the posterior mediastinum with homogeneous soft-tissue density and no calcifications, suggesting a metastatic breast cancer lesion.\n\nC) A round, sharply marginated opacity in the middle mediastinum with fluid density and absence of fat or calcifications, compatible with a benign cystic lesion unrelated to teratoma.\n\nD) An irregular, spiculated mass with obliteration of fat planes and adjacent lung atelectasis, indicating a likely malignant transformation or invasive neoplasm.\n\nE) A homogenous, non-calcified mass with displacement of the heart shadow and superior vena cava compression, indicative of a large thymoma.\n\nF) A small nodular opacity with no fat density or calcifications located in the lower mediastinum, consistent with a benign lymph node enlargement.",
+  "figures": "[\"Figure 1\", \"Figure 2\", \"Figure 3\", \"Figure 4\"]",
+  "explanation": "The correct answer (A) is verifiable from the chest X-ray findings indicating a large, well-defined elliptical opacity in the anterosuperior mediastinum with calcified walls and a fat-like component, as described in the case history. This matches the typical radiographic pattern of a benign mature teratoma and excludes features like invasion, rupture, or malignant transformation which are absent on the X-rays. Other options describe findings inconsistent with the X-ray depiction or clinical context.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 3378,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

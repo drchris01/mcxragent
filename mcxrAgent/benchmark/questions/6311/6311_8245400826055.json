@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first classify the presence and location of masses on the chest X-rays (Figure 1 and Figure 4), then characterize their size, shape, and location specifically in the right hemithorax and right hilum. It needs to compare the initial mass (Figure 1) with the follow-up lesion (Figure 4) to identify recurrence. The agent must then reason about the likelihood of recurrence given the radiographic changes and correlate this with the clinical history of solitary fibrous tumour resection. Tools like classification to confirm presence of masses, segmentation or grounding to precisely localize lesions, and report generation to describe lesion characteristics will be important. Finally, the agent should synthesize this to answer the diagnosis and recommend follow-up or treatment options based on radiological progression.",
+  "question": "Based solely on the chest radiographs provided, which of the following statements best characterizes the findings and diagnosis for this patient\u2019s right hemithorax mass?\n\nA) Figure 1 shows a large, well-defined right lower zone mass consistent with the primary solitary fibrous tumour; Figure 4 shows no residual or recurrent mass, indicating complete surgical excision without recurrence.  \nB) Figure 1 shows a large right lower zone mass with poorly defined margins; Figure 4 shows a 4 cm well-circumscribed nodule projected over the right hilum consistent with local recurrence of the solitary fibrous tumour.  \nC) Figure 1 shows a large right lower zone mass with heterogeneous density; Figure 4 shows a new 4 cm nodule over the right hilum likely representing post-surgical scar tissue rather than tumour recurrence.  \nD) Figure 1 shows a large right lower zone pleural mass; Figure 4 demonstrates multiple bilateral lung nodules indicating metastatic spread rather than localized recurrence.  \nE) Figure 1 shows a large right lower zone mass with evidence of chest wall invasion; Figure 4 shows a smaller nodule over the left hilum indicating contralateral metastasis.  \nF) Figure 1 shows a large right lower zone mass with well-defined borders; Figure 4 shows resolution of the mass with residual pleural thickening but no discrete nodules, consistent with successful resection.",
+  "figures": "[\"Figure 1\", \"Figure 4\"]",
+  "explanation": "The question focuses on chest X-ray findings only. Figure 1 demonstrates a large right lower zone mass consistent with the primary solitary fibrous tumour. Figure 4 shows a new 4 cm nodule projected over the right hilum consistent with recurrence, as described in the context. The agent must distinguish between recurrence and benign post-surgical changes or metastases. The presence of a discrete nodule on follow-up CXR supports recurrence rather than resolution or scar tissue. There is no evidence of bilateral nodules or chest wall invasion on the radiographs alone.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 6311,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

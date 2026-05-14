@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence of a diffuse reticular pattern on the chest X-ray (Figure 1), which suggests interstitial lung involvement. Then, it needs to reason about the significance of this pattern in the clinical context of tuberous sclerosis, known to cause pulmonary lymphangiomyomatosis especially in females. The agent should compare the diffuse reticular pattern with normal lung markings and evaluate the extent of lung involvement. It must integrate this imaging finding with the respiratory distress and hyperthermia symptoms to make a diagnosis or suggest a treatment plan. The reasoning should include understanding the pathophysiology of lymphangiomyomatosis and why it causes this radiographic appearance. The question tests classification, pattern recognition, clinical correlation, and diagnostic reasoning from the chest X-ray alone.",
+  "question": "In the clinical context of a patient with mental retardation, seizures, and multiple facial Pringle fibro-adenomas presenting with respiratory distress and hyperthermia, and based solely on the chest X-ray findings in Figure 1, which of the following statements is most accurate?\n\nA) The chest X-ray shows a diffuse reticular pattern consistent with interstitial lung disease likely due to lymphangiomyomatosis, supporting the diagnosis of pulmonary involvement in tuberous sclerosis.\n\nB) The chest X-ray shows focal consolidation predominantly in the right lower lobe, indicating bacterial pneumonia unrelated to tuberous sclerosis.\n\nC) The chest X-ray is normal and does not explain the respiratory distress; further imaging is needed for diagnosis.\n\nD) The chest X-ray shows cardiomegaly with pulmonary edema, suggesting congestive heart failure as the cause of respiratory distress.\n\nE) The chest X-ray shows pneumothorax on the left side explaining the respiratory symptoms.\n\nF) The chest X-ray shows multiple large cavitary lesions, consistent with tuberculosis, which is the primary cause of the respiratory distress.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "Figure 1 explicitly demonstrates a diffuse reticular pattern on both lungs, which corresponds to interstitial lung disease. This is consistent with pulmonary lymphangiomyomatosis, a known but rare pulmonary manifestation of tuberous sclerosis. The other options (focal consolidation, normal X-ray, cardiomegaly, pneumothorax, cavitary lesions) are not supported by the chest X-ray findings described in the case or shown in Figure 1.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 943,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence of a mass on the chest X-ray (Figure 1a and 1b), characterize its location, density, and margins to confirm it is extrapulmonary and large in size. Next, the agent must reason about the significance of the mass being extrapulmonary, its size (10-12 cm), and lack of bone involvement (no bone destruction is noted on CT but must be inferred as absent on X-ray by absence of bone abnormalities). The agent must integrate these observations to support the diagnosis of a soft tissue mass consistent with a solitary plasmacytoma rather than other differential diagnoses such as lung tumor or bone tumor. This requires multi-step reasoning: classification, characterization, and diagnostic reasoning based solely on the chest X-ray data.",
+  "question": "In reference to Figure 1a and Figure 1b, which of the following statements best describes the characteristics and likely diagnosis of the observed mass on the chest X-rays, considering the clinical context of a 56-year-old female with dorsal pain and a palpable right scapular mass?\n\nA) A well-defined, high-density mass located within the right lung parenchyma, suggesting a primary pulmonary neoplasm.  \nB) A poorly defined, low-density mass centered on the right scapula with evidence of bone destruction, consistent with a bone-origin tumor.  \nC) A large, high-density extrapulmonary mass on the right hemithorax with clear margins and no radiographic bone abnormalities, consistent with a paravertebral soft tissue solitary plasmacytoma.  \nD) A small, nodular opacity adjacent to the right cardiac silhouette, likely representing a benign pulmonary nodule unrelated to the palpable mass.  \nE) A diffuse infiltrative pattern in the right hemithorax with ill-defined margins, suggestive of infectious consolidation rather than a mass.  \nF) A soft tissue opacity overlying the right chest wall with associated rib fractures, indicating traumatic origin rather than neoplastic.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The chest X-rays (Figure 1a and 1b) demonstrate a large (approximately 10-12 cm) high-density mass located extrapulmonarily on the right hemithorax with no signs of bone involvement or destruction, consistent with the described clinical findings of a soft tissue mass on the right scapular area. The diagnosis of a paravertebral soft tissue solitary plasmacytoma aligns with these radiographic features and clinical presentation. This excludes options indicating intrapulmonary location, bone destruction, infectious or traumatic causes.",
+  "answer": "C",
+  "metadata": {
+    "case_id": 3028,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

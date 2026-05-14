@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first localize and describe the bilateral interstitial infiltrates visible on the chest radiograph (Figure 1) focusing on their central predominance. Then it needs to compare the extent and distribution of these infiltrates with the nodular lesions described on the CT scan (not to be used for image interpretation here but for clinical context). The agent should analyze Figure 1 carefully to confirm the presence, size, and distribution of the infiltrates. It must reason about the relationship between these infiltrates and the known lymphoma history, integrating the knowledge that these infiltrates represent lymphomatous involvement as a manifestation of MALT lymphoma. The question also challenges the agent to interpret the significance of the infiltration\u2019s central location in relation to typical bronchovascular lymphoid tissue distribution. Multi-step reasoning including visual question answering and possibly segmentation to delineate infiltrate boundaries is required.",
+  "question": "Based on Figure 1 (AP chest radiograph) showing bilateral interstitial infiltration with predominantly central distribution, which of the following best describes the localization, relative size, and clinical implication of the infiltrates seen, considering the patient\u2019s history of gastric MALT lymphoma and the typical pattern of pulmonary MALT lymphoma?\n\nA) The infiltrates are predominantly peripheral, large confluent opacities exceeding 5 cm, suggesting advanced fibrotic changes unrelated to lymphoma.  \nB) The infiltrates are centrally located, small nodular or reticular opacities less than 3 cm in size consistent with peribronchovascular lymphomatous involvement typical of pulmonary BALT lymphoma.  \nC) The infiltrates are randomly distributed micronodules mainly in the upper lobes, indicating miliary tuberculosis rather than lymphoma.  \nD) The infiltrates are unilateral, large mass-like lesions in the left lung, representing metastatic spread from gastric lymphoma.  \nE) The infiltrates show predominantly pleural-based consolidation, consistent with infectious pneumonia rather than lymphomatous infiltration.  \nF) The infiltrates are central with cavitary lesions, suggesting necrotizing infection rather than lymphoma.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "Figure 1 clearly shows bilateral interstitial infiltrates with a central predominance, consistent with the known lymphomatous infiltration pattern described in the clinical context. The infiltrates appear as small nodular or reticular opacities rather than large masses or cavitary lesions. This matches the expected peribronchovascular distribution of pulmonary MALT lymphoma. The other options describe patterns or lesion sizes that are not supported by the radiographic appearance in Figure 1 or inconsistent with the clinical history.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 940,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

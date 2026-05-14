@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence of cystic cavities in the left lower lobe on the chest radiograph (Figure 1). Next, it should compare the size and extent of these cavities to typical pulmonary lesions to assess the likelihood of a congenital malformation versus infectious or neoplastic causes. Then, the agent should reason about the diagnosis of pulmonary sequestration based on the localization, morphology, and sharp demarcation of the cavities in the left lower lobe, integrating the clinical history of recurrent infections and the absence of other pulmonary diseases. Finally, the agent should explain why the findings on the chest radiograph support the diagnosis of intralobar pulmonary sequestration and the rationale for lobectomy as treatment.",
+  "question": "Based on the findings in Figure 1, which of the following best describes the chest radiograph features, their significance, and the most appropriate diagnosis and treatment plan for the patient?\n\nA) Multiple large thin-walled cavities with fluid levels sharply demarcated in the left lower lobe suggest an abscess; treatment should focus on prolonged antibiotics and drainage.\n\nB) Large thin-walled cavities with air-fluid levels in the left lower lobe, sharply demarcated from normal lung, consistent with intralobar pulmonary sequestration; lobectomy is the recommended treatment.\n\nC) Diffuse thin-walled cystic changes in both lower lobes indicative of emphysematous bullae from smoking; smoking cessation and conservative management advised.\n\nD) Multiple thick-walled cavities in the left upper lobe consistent with post-tuberculous cavitations; antituberculous therapy is indicated.\n\nE) Large unilateral pleural effusion causing lung compression in the left hemithorax, requiring thoracentesis and further evaluation.\n\nF) Homogeneous opacity in the left lower lobe representing pneumonia; empirical antibiotics should be started immediately.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest radiograph (Figure 1) clearly shows large, thin-walled cavities with fluid levels sharply demarcated in the left lower lobe, which matches the typical radiologic appearance of intralobar pulmonary sequestration described in the context. The presence of these findings in the left lower lobe and the clinical history support the diagnosis of pulmonary sequestration rather than abscess, tuberculosis, or emphysema. The recommended treatment is lobectomy to remove the sequestrated lung tissue. The other options do not match the radiographic features or clinical scenario.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 912,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

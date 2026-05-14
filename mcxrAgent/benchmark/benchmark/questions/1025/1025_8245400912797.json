@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the opacity seen on the chest X-ray (Figure 1) as present or absent and confirm its characteristics (homogeneous, non-calcified, well-defined interface). Then, the agent must use the cervicothoracic sign visible in Figure 1 to localize the mass posteriorly relative to the mediastinum. Next, by comparing the size and position of the opacity lateral to the trachea, the agent should reason about the likely diagnosis (bronchogenic cyst) based on typical radiologic features of mediastinal cysts in chest X-rays. Finally, the agent must explain the rationale behind the diagnosis and suggest an appropriate treatment plan, considering the known clinical course and potential complications of bronchogenic cysts.",
+  "question": "Based solely on the chest X-ray findings in Figure 1, which of the following statements best describes the nature, location, and recommended management of the mediastinal mass observed in this patient presenting with malaise?\n\nA) The chest X-ray shows a calcified, heterogeneous opacity anterior to the trachea with poorly defined borders, suggesting a malignant anterior mediastinal tumor; immediate biopsy is recommended.\n\nB) The chest X-ray reveals a non-calcified, homogeneous opacity lateral to the trachea with a well-defined interface with the lung and a cervicothoracic sign indicating posterior localization; these features support the diagnosis of a bronchogenic cyst, and surgical resection is usually advised to prevent complications.\n\nC) The chest X-ray demonstrates a homogeneous opacity medial to the trachea with blurred borders and no cervicothoracic sign, consistent with an infectious consolidation; antibiotic therapy should be initiated.\n\nD) The chest X-ray identifies a non-calcified, heterogeneous mass lateral to the trachea with irregular margins causing tracheal deviation, indicating a vascular anomaly; conservative management and follow-up are sufficient.\n\nE) The chest X-ray displays a homogeneous, well-defined opacity anterior to the trachea without displacement of mediastinal lines, consistent with a pericardial cyst; observation with periodic imaging is recommended.\n\nF) The chest X-ray shows a large calcified opacity posterior to the trachea with a thin wall and a homogeneous internal structure, suggestive of a healed granulomatous lesion; no treatment is necessary.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The question is verifiable from Figure 1 alone, which shows a non-calcified homogeneous opacity lateral to the trachea with a well-defined interface and a cervicothoracic sign indicating posterior localization. These radiological features are classic for a bronchogenic cyst. The other options describe findings not supported by the chest X-ray findings in Figure 1. The recommended treatment (surgical resection) is based on the provided discussion and diagnosis in the clinical case.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 1025,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first use classification and detection tools to identify and localize the pulmonary nodules on the chest radiograph in Figure 1. It should then analyze the distribution and size of these nodules, noting their predominant location in the lower lung zones and their well-defined, non-calcified appearance. Next, the agent should reason about the absence of other findings such as pleural effusion or lymphadenopathy, which are uncommon in NSG, to differentiate from other diseases like sarcoidosis or tuberculosis. The agent should integrate these imaging features with clinical history (diabetes, negative tuberculin test) and the typical radiographic pattern of NSG to arrive at the diagnosis. Multi-step reasoning involves correlating radiographic morphology with clinical context and understanding differential diagnoses to confirm the most likely diagnosis.",
+  "question": "Based on the chest radiograph shown in Figure 1, which of the following statements most accurately describes the findings and supports the diagnosis of necrotizing sarcoid granulomatosis (NSG) in this patient?\n\nA) Multiple well-defined, non-calcified pulmonary nodules predominantly in the lower lung zones without associated pleural effusion or mediastinal lymphadenopathy, consistent with NSG.\n\nB) Diffuse interstitial infiltrates with bilateral hilar lymphadenopathy and pleural effusion, findings more typical of pulmonary sarcoidosis than NSG.\n\nC) Single large cavitary lesion with surrounding consolidation in the upper lung zone, suggestive of pulmonary tuberculosis rather than NSG.\n\nD) Multiple poorly defined pulmonary nodules with bilateral pleural effusions and mediastinal lymphadenopathy, which are characteristic features of lymphomatoid granulomatosis.\n\nE) Presence of bilateral diffuse ground-glass opacities with no discrete nodules, indicative of acute pneumonitis and inconsistent with NSG.\n\nF) Multiple calcified granulomas scattered throughout both lungs with prominent hilar lymphadenopathy, more typical of healed tuberculosis than NSG.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The correct answer is verifiable from Figure 1\u2019s description: multiple well-defined, non-calcified pulmonary nodules predominantly in the lower zones, absence of pleural effusion and mediastinal lymphadenopathy, all consistent with the typical radiographic presentation of NSG described in the clinical case context.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 919,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

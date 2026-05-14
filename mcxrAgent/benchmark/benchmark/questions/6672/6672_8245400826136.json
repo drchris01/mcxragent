@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first identify and locate the cavitatory lesion and the fungus ball within the left upper lobe on the PA chest radiograph (Figure 3a, 3b). It needs to characterize the shape, density, and margins of the lesion and the fungus ball, noting the presence of the air crescent sign. The agent should reason about the significance of these findings in the context of the patient\u2019s history of pulmonary tuberculosis and haemoptysis. It must differentiate the air crescent sign of a fungus ball from other similar radiographic signs and understand why this supports a diagnosis of saprophytic aspergillosis (aspergilloma). The question requires multi-step visual observation, classification, and clinical reasoning based on the chest X-ray alone.",
+  "question": "In the chest X-rays shown in Figures 3a and 3b of the 25-year-old patient with a history of pulmonary tuberculosis and a one-month history of haemoptysis, which of the following best describes the key radiographic finding within the left upper lobe cavity and its clinical significance?\n\nA) A homogeneous, well-defined soft tissue opacity centrally located within the cavity, surrounded by an air space consistent with a fungus ball causing the 'air crescent' sign, indicative of saprophytic aspergillosis.  \nB) A lobulated, poorly defined mass attached to the cavity wall without an air space, suggestive of invasive aspergillosis.  \nC) A calcified nodule within the cavity with no surrounding air, consistent with healed granuloma from prior tuberculosis.  \nD) A fluid level within the cavity without any internal opacity, consistent with an abscess rather than a fungus ball.  \nE) Multiple small nodules scattered throughout both lungs without cavity formation, indicative of miliary tuberculosis.  \nF) A large pleural effusion obscuring the left upper lobe cavity, making localization of any internal lesion impossible.",
+  "figures": "[\"Figure 3a\", \"Figure 3b\"]",
+  "explanation": "The correct answer (A) is verifiable by directly observing Figures 3a and 3b, which show a cavitatory lesion in the left upper lobe containing a round, well-defined radio-opaque fungus ball separated from the cavity wall by an air space producing the 'air crescent' sign. This sign is characteristic of saprophytic aspergillosis (aspergilloma), especially in a patient with prior tuberculosis and haemoptysis. Other options describe findings that are inconsistent with the described radiographic features in these chest X-rays.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 6672,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

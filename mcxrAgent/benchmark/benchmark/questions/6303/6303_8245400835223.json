@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify whether a widened mediastinum is present on the chest X-ray (classification). Then, it should characterize the mediastinal contour\u2014assessing shape, margins, and density clues visible on the X-ray (characterization). Next, the agent should reason about the probable cause of the widened mediastinum given the patient is asymptomatic and has no lung lesions (reasoning). Finally, the agent must diagnose the likely mediastinal pathology and recommend an appropriate management plan based on the X-ray features and clinical context (diagnosis). This multi-step reasoning requires the agent to integrate visual findings with clinical knowledge to distinguish lipoma from other mediastinal masses and decide on treatment necessity.",
+  "question": "In the chest X-ray images (referenced in Figures 1 and 2), the mediastinum appears widened. Based solely on the chest X-ray findings, which of the following statements best characterizes the mediastinal abnormality and guides the appropriate clinical management?\n\nA) The mediastinal widening shows ill-defined, irregular margins with overlying lung infiltrates suggesting an aggressive neoplasm requiring urgent biopsy and surgery.  \nB) The mediastinum is symmetrically widened with a homogeneous, well-defined convex contour consistent with a fatty mass such as a mediastinal lipoma, supporting conservative management in the absence of symptoms.  \nC) The chest X-ray shows mediastinal widening with tracheal deviation and pleural effusion indicating mediastinal infection requiring immediate antibiotic therapy and drainage.  \nD) The mediastinal contour reveals multiple calcified nodules consistent with granulomatous disease necessitating anti-tuberculous treatment.  \nE) The mediastinal widening is due to aortic aneurysm evidenced by a focal bulge with irregular margins, requiring urgent vascular surgical intervention.  \nF) The chest X-ray shows mediastinal widening caused by herniated abdominal contents (hiatal hernia), best managed with gastroenterology referral and lifestyle modification.",
+  "figures": "[\"Figure 1\", \"Figure 2\"]",
+  "explanation": "The question is verifiable because the chest X-ray shows a widened mediastinum with features consistent with a well-circumscribed fatty mass (lipoma) in an asymptomatic elderly patient, as described in the clinical context. The absence of lung lesions, infection signs, calcifications, or tracheal deviation on X-ray excludes other diagnoses. The conservative approach aligns with the asymptomatic presentation and characteristic imaging findings. Thus, option B best integrates classification, characterization, diagnosis, and management reasoning based on the chest X-ray figures.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 6303,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

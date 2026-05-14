@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence or absence of clavicular structures and scapular size on the chest X-rays (classification). It then needs to characterize these findings by describing the extent of clavicle absence (partial vs complete) and scapular size (small vs normal) (characterization). Next, the agent should synthesize these observations to support a diagnosis consistent with CCD versus other possible conditions (diagnosis). Finally, it must reason about the pathophysiology of CCD\u2014how defective ossification leads to these specific radiographic features\u2014and explain why these findings justify the diagnosis and potential clinical implications (reasoning). The question is designed to require use of classification, segmentation (to delineate bone structures), and visual question answering tools.",
+  "question": "Based on the chest X-ray findings in Figure 1 and Figure 2, which of the following most accurately describes the bone abnormalities present and supports the diagnosis of Cleidocranial Dysostosis (CCD) in this 50-year-old female?\n\nA) Complete absence of the right clavicle, partial absence of the left clavicle, and bilaterally small scapulae, consistent with defective clavicular ossification characteristic of CCD  \nB) Normal clavicles bilaterally with mild scapular hypoplasia, suggesting a different skeletal dysplasia rather than CCD  \nC) Partial absence of both clavicles with normal-sized scapulae, indicating a mild form of CCD without significant scapular involvement  \nD) Complete absence of both clavicles with normal scapular size, consistent with CCD but without the typical scapular hypoplasia  \nE) Normal clavicles bilaterally with enlarged scapulae and hypoplastic ribs, inconsistent with CCD and suggestive of another bone disorder  \nF) Partial absence of the right clavicle only with small scapulae, inconsistent with the classic bilateral clavicular abnormalities of CCD",
+  "figures": "[\"Figure 1\", \"Figure 2\"]",
+  "explanation": "The context states the chest X-ray shows complete absence of the right clavicle and partial absence of the left clavicle along with small scapulae, which are hallmark radiographic features of CCD. This combination of findings supports diagnosis and distinguishes it from other skeletal dysplasias. The agent must identify and characterize these features from the chest X-rays to select the correct answer.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 5550,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

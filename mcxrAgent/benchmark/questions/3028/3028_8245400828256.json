@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first detect and localize the extrapulmonary mass on the right hemithorax using Figure 1a and Figure 1b. Next, it should characterize the mass in terms of size, density, and location relative to lung fields and thoracic structures, using the PA and lateral chest X-rays. The agent should reason why the mass is extrapulmonary based on its silhouette, borders, and displacement of lung and thoracic anatomy. It must distinguish the mass from pulmonary or bony lesions by analyzing margins and density. The question should challenge the agent to integrate findings from both PA and lateral views to confirm the origin and nature of the mass solely on chest X-rays without CT/MRI. Tools like classification (mass vs lung lesion), localization (right hemithorax, extrapulmonary), and characterization (density, margins) will be needed. The reasoning should also link the imaging findings to the clinical presentation (soft tissue mass, dorsal pain) and diagnosis (extramedullary plasmacytoma).",
+  "question": "Based solely on the chest X-ray images in Figure 1a and Figure 1b, which of the following best describes the features and location of the mass causing the patient\u2019s dorsal pain and palpable right scapular mass?\n\nA) A well-defined, high-density mass located within the right upper lobe pulmonary parenchyma, measuring approximately 10-12 cm, causing volume loss in the right lung.  \nB) A poorly defined, low-density mass located in the right hemithorax, projecting over the mediastinum, suggesting a mediastinal mass with likely pulmonary invasion.  \nC) A well-defined, high-density extrapulmonary mass located on the right hemithorax, posteriorly positioned near the right scapular area, measuring approximately 10-12 cm, with clear separation from the lung fields.  \nD) A calcified mass with irregular margins located over the right clavicle, consistent with a bone lesion causing adjacent soft tissue swelling.  \nE) A soft tissue density mass located centrally within the right hilar region, causing displacement of the right main bronchus.  \nF) A diffuse infiltrative opacity in the right lower lung field with obscuration of the right heart border, consistent with pneumonia.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The PA chest X-ray (Figure 1a) shows a well-defined, high-density mass on the right hemithorax, measuring about 10-12 cm. It is extrapulmonary because it does not obscure normal lung markings or cause volume loss, and the lateral view (Figure 1b) confirms the mass is posteriorly located, outside the pulmonary parenchyma, consistent with the palpable soft tissue mass on the right scapular area. There is no evidence of calcification or bone involvement on the X-rays, and the mass is not within the lung or mediastinum. These findings align with answer C and exclude the other options.",
+  "answer": "C",
+  "metadata": {
+    "case_id": 3028,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

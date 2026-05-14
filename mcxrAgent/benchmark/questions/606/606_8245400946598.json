@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the presence of bilateral pleural effusions and a presternal mass in the chest X-ray (Figure 1). Next, the agent should compare the displacement and compression effects of the mass on the heart silhouette, noting the sparing of the sternal cortex despite the tumor encirclement. Then, the agent needs to reason through the radiographic findings together with the clinical context to diagnose IgG Lambda multiple myeloma presenting as a hemorrhagic bilateral pleural effusion. Finally, the agent must explain the rationale behind linking the imaging findings with the diagnosis and treatment implications, such as the prognosis and the effectiveness of talc pleurodesis.",
+  "question": "Based on Figure 1, which of the following statements best characterizes the radiographic findings and supports the diagnosis and management plan for this patient\u2019s condition?\n\nA) The chest X-ray shows a unilateral pleural effusion with an expansile destructive lesion of the sternal cortex causing heart enlargement, consistent with advanced osteolytic myeloma requiring immediate chemotherapy.  \nB) The chest X-ray demonstrates bilateral pleural effusions without cardiomegaly, with a soft tissue mass encircling the sternum that spares the sternal cortex and mildly displaces the heart, supporting a diagnosis of IgG Lambda multiple myeloma with extramedullary involvement and indicating benefit from pleurodesis plus systemic therapy.  \nC) The chest X-ray reveals bilateral pleural effusions with multiple rib fractures and sternal cortex destruction, indicative of traumatic injury rather than neoplastic disease, necessitating orthopedic intervention.  \nD) The chest X-ray depicts a mediastinal mass compressing the heart with associated unilateral pleural effusion and sternal bone erosion, suggestive of lymphoma rather than myeloma, requiring biopsy for confirmation.  \nE) The chest X-ray shows no pleural effusion but a large presternal calcified mass with heart displacement, consistent with benign ossifying tumor and no urgent treatment needed.  \nF) The chest X-ray reveals a bilateral pleural effusion with normal mediastinal contours and no mass effect, which excludes neoplastic causes and favors congestive heart failure, warranting diuretic therapy.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "Figure 1 clearly shows bilateral pleural effusions and a soft tissue mass encircling the sternum without bone cortex destruction, along with mild displacement of the heart but no enlargement. This radiographic pattern aligns with the diagnosis of IgG Lambda multiple myeloma with extramedullary soft tissue involvement and hemorrhagic pleural effusions, as described in the case. The sparing of the sternal cortex excludes osteolytic destruction or traumatic injury seen in other options. The bilateral nature and tumor effect guide the appropriate treatment plan involving pleurodesis and systemic therapy rather than purely surgical or conservative management.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 606,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first detect and localize the abnormal rounded opacity on the chest X-rays, using Figure 1 (PA view) and Figure 5 (Lateral view). Next, it should characterize the lesion\u2019s location relative to anatomical landmarks such as the left costophrenic angle and posterior diaphragmatic contour. The agent needs to reason why this rounded opacity is consistent with a Bochdalek hernia rather than other differential diagnoses, based on its shape, persistence on two views, and typical location. This requires integrating multi-view localization and morphological analysis (size, shape, margins). The agent may need to use segmentation or grounding tools to delineate the lesion boundaries precisely and classification tools to distinguish it from other possible opacities near the diaphragm.",
+  "question": "In the chest X-rays shown in Figure 1 (PA view) and Figure 5 (Lateral view), which of the following best describes the finding near the left costophrenic angle that supports the diagnosis of a delayed presentation of Bochdalek hernia in this adult patient with chronic cough?\n\nA) A well-defined, rounded opacity located posteriorly near the left costophrenic angle with smooth margins, consistent with herniation of retroperitoneal fat or abdominal organs through a diaphragmatic defect.\n\nB) An ill-defined, irregular opacity located anteriorly near the left costophrenic angle with spiculated margins, suggestive of a primary lung neoplasm.\n\nC) A homogeneous, triangular opacity at the left costophrenic angle with sharp margins, consistent with pleural effusion.\n\nD) A rounded opacity with calcified margins near the left costophrenic angle, indicative of a healed granulomatous infection.\n\nE) A well-circumscribed, lobulated opacity located centrally over the cardiac silhouette, consistent with a pericardial cyst.\n\nF) A poorly defined, patchy opacity diffusely involving the left lower lung zone, consistent with pneumonia.",
+  "figures": "[\"Figure 1\", \"Figure 5\"]",
+  "explanation": "The correct answer (A) is directly verifiable by the chest X-rays in Figures 1 and 5, which show a persistent rounded opacity near the posterior left costophrenic angle with smooth margins, typical of a Bochdalek hernia. The location posteriorly near the diaphragm and the shape distinguish it from other causes such as pleural effusion, neoplasm, or infection. The lesion\u2019s persistence on both PA and lateral views supports its anatomical localization consistent with herniated abdominal contents rather than lung parenchymal or pleural pathology.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 3561,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

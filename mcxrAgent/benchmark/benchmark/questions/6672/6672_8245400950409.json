@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to first classify the presence of a cavitatory lesion and a fungus ball within it on the chest X-ray (Figures 3a and 3b). It must characterize the fungus ball by its shape, density, and the presence of the air crescent sign, which indicates separation from the cavity wall. The agent should then differentiate this finding from invasive aspergillosis by reasoning that the air crescent sign here corresponds to a fungus ball in a preexisting cavity, consistent with saprophytic aspergillosis. Finally, the agent needs to integrate the clinical context of haemoptysis and history of tuberculosis to make the diagnosis and suggest an appropriate treatment plan. This requires classification, characterization, diagnosis, and reasoning tools applied to chest X-rays only.",
+  "question": "Based on the chest radiographs shown in Figures 3a and 3b of this 25-year-old patient with a history of pulmonary tuberculosis and one month of haemoptysis, which of the following statements is most accurate?\n\nA) The chest X-ray demonstrates a cavitatory lesion in the left upper lobe containing a mobile fungus ball that produces the 'air crescent sign,' indicating saprophytic aspergillosis (aspergilloma); management should focus on antifungal therapy alone.  \nB) The chest X-ray shows a cavitatory lesion with an intracavitary mass that is fixed to the cavity wall, with no air crescent sign, consistent with chronic necrotizing aspergillosis; surgical resection is the primary treatment.  \nC) The chest radiograph reveals a cavitatory lesion with a fungus ball separated from its cavity wall by an air space (air crescent sign), confirming a diagnosis of invasive pulmonary aspergillosis; urgent antifungal and immunosuppressive therapy is warranted.  \nD) The chest X-ray depicts a cavitatory lesion in the left upper lobe with an intracavitary mass showing the air crescent sign, characteristic of saprophytic aspergillosis; however, pleural thickening suggests secondary bacterial infection requiring antibiotics.  \nE) The radiograph demonstrates a cavitatory lesion without any intracavitary mass or air crescent sign, making aspergilloma unlikely and favoring active tuberculosis; initiation of antituberculous therapy is mandatory.  \nF) The chest X-ray shows a cavitatory lesion with a calcified intracavitary mass and an air crescent sign, pathognomonic of healed tuberculosis; no further treatment is necessary.",
+  "figures": "[\"Figure 3a\", \"Figure 3b\"]",
+  "explanation": "The chest radiographs (Figures 3a and 3b) clearly show a cavitatory lesion in the left upper lobe containing a fungus ball separated from the cavity wall by an air space, producing the classic 'air crescent sign.' This is characteristic of saprophytic aspergillosis (aspergilloma). The presence of the air crescent sign and the intracavitary mobile mass differentiates it from invasive aspergillosis or chronic necrotizing aspergillosis. The lesion is not fixed to the cavity wall, and there is no mention of calcification on the X-ray. Pleural thickening is noted on CT but cannot be assessed here. Therefore, antifungal therapy and sometimes surgical intervention are considered, but antifungal therapy alone is insufficient as surgery is often required in symptomatic patients. The key diagnosis and characterization are directly verifiable on the chest X-rays.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 6672,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

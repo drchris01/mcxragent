@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to classify the presence of nodular thick-walled cavities in the right lung on the chest X-ray (Figure 1a and 1b), compare their size and position, and analyze the radiographic features to differentiate between possible diagnoses such as lung tumor, abscess, or vasculitis (Wegener's granulomatosis). The agent must use visual question answering and classification tools to identify key features like irregular margins and cavity walls. Then, reasoning must be applied to integrate clinical data (c-ANCA positivity, absence of lymphadenopathy) with imaging findings to support the diagnosis and suggest a treatment plan. The question will test the agent\u2019s ability to synthesize radiographic and clinical information to reach a precise diagnosis and justify it based on imaging features alone.",
+  "question": "Based on the chest X-ray findings in Figures 1a and 1b of this 52-year-old male patient with chronic respiratory symptoms and a positive c-ANCA test, which of the following statements is most accurate?\n\nA) The two nodular cavities are located in the right middle and upper lobes, are well-defined with thick, irregular walls, and their appearance strongly suggests a central necrotizing tumor requiring oncologic treatment.\n\nB) The cavities show smooth thin walls and are primarily located in the left lung, suggesting lung abscesses that should be treated with antibiotics.\n\nC) The nodular thick-walled cavities are in the right middle and upper lobes, with irregular inner walls, consistent with necrotizing granulomatous vasculitis (Wegener's granulomatosis), supporting immunosuppressive therapy.\n\nD) The lesions are bilateral, located in both lungs, with well-circumscribed margins and no cavitation, indicating metastatic nodules requiring systemic chemotherapy.\n\nE) The nodular lesions present in the right lung show pleural effusion and mediastinal lymphadenopathy, indicating an infectious etiology that requires drainage and antibiotics.\n\nF) The chest X-rays show diffuse ground-glass opacities without nodular lesions, suggesting pulmonary hemorrhage that requires supportive care only.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The chest X-rays (Figures 1a and 1b) clearly demonstrate two well-defined nodular cavities with thick and irregular walls located in the right middle and upper lobes. These features, combined with the clinical context of positive c-ANCA and chronic symptoms, favor the diagnosis of necrotizing granulomatous vasculitis (Wegener\u2019s granulomatosis) rather than tumor or abscess. The absence of findings such as pleural effusion or mediastinal lymphadenopathy and the unilateral location are directly verifiable on the X-rays. Therefore, option C is the most accurate statement.",
+  "answer": "C",
+  "metadata": {
+    "case_id": 2243,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

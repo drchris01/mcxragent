@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the presence of a mediastinal mass based solely on the chest X-ray (Figure 1). Then it must characterize the opacity\u2019s location, margins, density, and relationship with adjacent structures, including the use of the cervicothoracic sign to localize the mass posteriorly. Next, the agent needs to reason through the differential diagnosis of a non-calcified homogeneous mediastinal opacity lateral to the trachea and explain why bronchogenic cyst is the most likely diagnosis based on X-ray features. The agent should also infer the clinical significance and management implications from the radiologic findings. This requires integrated use of classification, segmentation (to isolate the mass), grounding (to anatomically localize it), and reasoning modules.",
+  "question": "Based on Figure 1, which of the following statements best describes the findings and most appropriate diagnosis for the mediastinal opacity seen in the chest X-ray of a patient referred for malaise?\n\nA) A non-calcified, homogeneous, well-defined opacity lateral to the trachea with a sharp interface with the lung suggests a posterior mediastinal mass consistent with a bronchogenic cyst; surgical resection is recommended to prevent complications.  \nB) A calcified, heterogeneous opacity with poorly defined margins lateral to the trachea indicates a malignant mediastinal tumor; biopsy is urgently required.  \nC) A homogeneous opacity lateral to the trachea with an ill-defined interface with the lung and air bronchograms suggests pneumonia rather than a cystic lesion; antibiotic therapy should be started.  \nD) A well-defined opacity anterior to the trachea with a cervicothoracic sign indicates an anterior mediastinal mass such as thymoma; further CT imaging is mandatory for staging.  \nE) A homogeneous opacity lateral to the trachea with a cervicothoracic sign indicates a vascular anomaly rather than a cyst; angiography is indicated.  \nF) A non-calcified homogeneous opacity lateral to the trachea with a poorly defined interface is consistent with enlarged lymph nodes due to infection; clinical follow-up is sufficient.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The correct answer (A) is verifiable from the chest X-ray (Figure 1) showing a non-calcified homogeneous opacity lateral to the trachea with a well-defined interface with the lung and a cervicothoracic sign indicating posterior location. These features support a diagnosis of a bronchogenic cyst. Other options describe features (calcification, poor margins, anterior location) not present in the figure. Management recommendations align with the known natural history of bronchogenic cysts.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 1025,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

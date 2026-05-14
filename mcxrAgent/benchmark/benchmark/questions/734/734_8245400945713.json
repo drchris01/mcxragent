@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the presence of airspace consolidation and its distribution on the chest radiograph (Figure 1). Then, it must compare the extent and localization of consolidation between the middle and lower lung zones. Next, the agent should integrate these imaging findings with the clinical history of intermittent pyrexia and auscultatory findings. Finally, the agent must reason to reach the most likely diagnosis and justify why this diagnosis fits the radiographic and clinical presentation better than alternatives. Tools involved include classification (detecting consolidation), comparison (assessing distribution and extent), and diagnostic reasoning based on radiographic pattern and clinical data.",
+  "question": "In Figure 1, which of the following best describes the pattern and distribution of the lung abnormalities, and what is the most appropriate diagnosis considering the clinical history of intermittent pyrexia over two months?\n\nA) Bilateral, patchy peripheral consolidations predominating in the middle and lower lung zones consistent with idiopathic cryptogenic organizing pneumonia (COP).\n\nB) Bilateral, diffuse central consolidations with upper lobe predominance consistent with bacterial pneumonia.\n\nC) Unilateral lower lobe consolidation without peripheral predominance consistent with lobar pneumonia.\n\nD) Bilateral reticulonodular pattern with no consolidation consistent with pulmonary fibrosis.\n\nE) Multiple bilateral cavitary nodules consistent with septic emboli.\n\nF) Bilateral pleural effusions with basal atelectasis consistent with congestive heart failure.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest radiograph (Figure 1) shows bilateral, patchy airspace consolidations at the periphery of both middle and lower lung zones. This pattern, combined with the clinical history of prolonged intermittent fever, dry cough, and lack of response to antibiotics, is characteristic of idiopathic cryptogenic organizing pneumonia (COP). Other options do not match the radiographic pattern or clinical history described.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 734,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

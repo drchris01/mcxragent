@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer the question, the agent must first detect and localize the multiple pulmonary nodules visible in the chest radiograph (Figure 1). It should characterize these nodules by noting their size (up to 3 cm), shape (well-defined), and density (non-calcified). The agent must also reason about the distribution pattern (predominantly in the lower lung zones), the absence of calcification, and relate these imaging features to the differential diagnosis, especially distinguishing necrotizing sarcoid granulomatosis (NSG) from other conditions like malignancy or tuberculosis. The question should require the agent to integrate detection, localization, characterization, and reasoning to select the most likely diagnosis based solely on the chest X-ray findings.",
+  "question": "Based on the chest radiograph shown in Figure 1, which of the following statements most accurately describes the imaging findings and supports the diagnosis of necrotizing sarcoid granulomatosis (NSG) in this patient?\n\nA) Multiple poorly-defined, calcified nodules predominantly in the upper lung zones, suggestive of healed granulomatous infection.  \nB) Single large cavitary lesion with irregular margins in the right upper lobe, consistent with active tuberculosis.  \nC) Multiple well-defined, non-calcified pulmonary nodules up to 3 cm in diameter predominantly in the lower lung zones, without pleural effusion or lymphadenopathy, findings that align with NSG.  \nD) Diffuse bilateral interstitial infiltrates with reticular pattern and bilateral hilar lymphadenopathy, typical for sarcoidosis.  \nE) Multiple small nodules with a miliary pattern diffusely distributed in both lungs, consistent with disseminated infection.  \nF) Large solitary mass with spiculated margins and associated mediastinal lymphadenopathy, raising suspicion for primary lung malignancy.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest radiograph in Figure 1 shows multiple well-defined, non-calcified nodules predominantly in the lower lung zones, with diameters up to 3 cm, matching the description of NSG findings. The absence of calcification, pleural effusion, and mediastinal lymphadenopathy (noted in the CT but can be reasoned from the radiograph\u2019s clarity) helps exclude other diagnoses such as tuberculosis, sarcoidosis, or malignancy. This allows the agent to verify the correct answer directly from the chest X-ray features described.",
+  "answer": "C",
+  "metadata": {
+    "case_id": 919,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

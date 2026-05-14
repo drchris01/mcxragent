@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first localize the hyper-transradiant area and attenuation of vascular markings on the chest X-ray (Figure 1). Next, it should compare the vascular markings in the left upper zone to typical lung zones to confirm oligemia consistent with Westermark sign. The agent then needs to reason about the relationship between the hyperlucency and vascular attenuation in Figure 1, understanding these as signs of vascular obstruction or embolism-related oligemia. Finally, it should explain the pathophysiological basis for these findings in the context of massive pulmonary embolism, integrating knowledge of vascular occlusion leading to decreased perfusion and hyper-transradiance.",
+  "question": "Based on the chest radiograph in Figure 1, which of the following best describes the localization and significance of the observed radiographic findings in the left upper lung zone, and their relationship to the diagnosis of massive pulmonary embolism?\n\nA) The left upper lung zone shows increased vascular markings and consolidation, indicating pulmonary infarction.\n\nB) The left upper lung zone demonstrates hyper-transradiancy with attenuation of vascular markings, consistent with oligemia due to embolic occlusion of the left pulmonary artery branches.\n\nC) The left upper lung zone reveals pleural effusion causing blunting of the costophrenic angle, suggesting secondary infection.\n\nD) The left upper lung zone shows normal vascular markings but elevated hemidiaphragm, indicating diaphragmatic paralysis.\n\nE) The left upper lung zone displays diffuse interstitial markings and patchy opacities, consistent with acute pneumonia.\n\nF) The left upper lung zone shows increased size of the main pulmonary artery, without changes in vascular markings, indicating pulmonary hypertension unrelated to embolism.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest radiograph in Figure 1 shows a hyper-transradiant left upper zone with attenuation of vascular markings, which corresponds to oligemia (Westermark sign) due to embolic occlusion. This is a key radiographic sign in massive pulmonary embolism and differentiates it from infarction, effusion, or pneumonia. Other options describe findings not seen or inconsistent with the image.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 201,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

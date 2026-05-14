@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent should first classify the presence and extent of air space opacification on the chest radiograph (Figure 1). Then, the agent needs to compare the distribution and symmetry of the opacifications in the bilateral lung fields. Next, the agent should integrate these imaging findings with the clinical context of acute severe dyspnoea, hypoxia, and non-response to antibiotics and CPAP to reason toward the diagnosis of alveolar proteinosis rather than pneumonia or other causes of bilateral consolidation. Tools such as image classification, visual question answering, and report generation will help identify and articulate the findings and rationale.",
+  "question": "Based on the chest radiograph in Figure 1 showing bilateral basal consolidation in a sixteen year old female with acute severe dyspnoea, which of the following statements is most accurate?\n\nA) The chest radiograph shows unilateral right basal consolidation consistent with lobar pneumonia, suggesting that antibiotic treatment alone is likely sufficient.\n\nB) The chest radiograph shows symmetrical bilateral basal air space opacification without pleural effusions, supporting a diagnosis of alveolar proteinosis rather than typical bacterial pneumonia.\n\nC) The chest radiograph shows bilateral basal consolidation with associated pleural effusions, indicating superimposed infection requiring thoracentesis.\n\nD) The chest radiograph reveals upper lobe predominant opacification with cavitation, suggestive of tuberculosis despite negative cultures.\n\nE) The chest radiograph demonstrates diffuse interstitial infiltrates with cardiomegaly, consistent with pulmonary edema rather than alveolar proteinosis.\n\nF) The chest radiograph is normal and does not explain the patient\u2019s hypoxia and dyspnoea.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest radiograph (Figure 1) clearly shows bilateral basal consolidation symmetrically distributed without pleural effusions or cavitation. This supports alveolar proteinosis as described in the case history and excludes unilateral lobar pneumonia, pleural effusions, cavitary tuberculosis, or cardiogenic pulmonary edema. The radiograph findings combined with clinical deterioration despite antibiotics and CPAP confirm the diagnosis and treatment challenges.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 2275,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

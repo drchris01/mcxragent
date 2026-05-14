@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to first classify the presence or absence of clavicular abnormalities on each side as seen in the chest X-rays (partial absence on left clavicle, complete absence on right clavicle). Next, it must compare the size of the scapulae to typical anatomy, confirming that they are smaller than normal. Then, the agent should integrate these observations with known radiological features of CCD to make the diagnosis. Finally, it should explain the rationale linking these specific skeletal abnormalities on the chest X-ray to the diagnosis of Cleidocranial Dysostosis, including the functional consequence of absent clavicles on shoulder mobility.",
+  "question": "Based on the chest X-rays provided in Figure 1 and Figure 2, which of the following statements is most accurate regarding the skeletal abnormalities and their diagnostic implications in this 50-year-old female patient with an incidental finding on routine imaging?\n\nA) The complete absence of the right clavicle and partial absence of the left clavicle, along with small scapulae observed in the chest X-rays, confirm a diagnosis of Cleidocranial Dysostosis (CCD) due to defective ossification, which explains the patient's ability to approximate her shoulders anteriorly.\n\nB) The chest X-rays show normal clavicular anatomy bilaterally but small scapulae, which suggests a differential diagnosis other than CCD such as scoliosis-related scapular hypoplasia.\n\nC) The presence of partial clavicular absence on the left and normal right clavicle size, combined with normal scapular size, rules out CCD and indicates a traumatic clavicular injury.\n\nD) The complete absence of both clavicles with normal scapulae size in the chest X-rays is pathognomonic for CCD and excludes any other skeletal dysplasia.\n\nE) The partial absence of the left clavicle and small scapulae are incidental findings unrelated to the diagnosis, which should be based solely on cranial X-ray features.\n\nF) The chest X-rays demonstrate hypoplastic clavicles bilaterally but enlarged scapulae, which is inconsistent with CCD and suggests an alternative diagnosis.",
+  "figures": "[\"Figure 1\", \"Figure 2\"]",
+  "explanation": "The chest X-rays in this case show the hallmark features of CCD: complete absence of the right clavicle, partial absence of the left clavicle, and small scapulae. These findings are directly described in the image findings and are critical for confirming the diagnosis of CCD. The ability to bring the shoulders together anteriorly is explained by clavicular absence. Other choices are close but either incorrectly describe the clavicular or scapular findings or misinterpret their diagnostic significance.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 5550,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

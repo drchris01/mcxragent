@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer the question, the agent must first classify the presence and nature of lung abnormalities on the chest X-rays (Figures 1a-c), specifically identifying the mosaic lung pattern and areas of reduced attenuation with decreased vascularity. Next, it should characterize these findings in terms of distribution, density, and vascular markings. The agent should then reason how these radiological features correspond with the clinical history of prematurity, prolonged oxygen therapy, and RSV bronchiolitis to support the diagnosis of bronchopulmonary dysplasia (BPD). The agent must exclude other differential diagnoses by recognizing the absence of bronchial abnormalities that would suggest obliterative bronchiolitis. Finally, it should propose the most appropriate treatment approach based on these findings and the known pathophysiology of BPD.",
+  "question": "Considering the chest X-ray findings shown in Figures 1a-c and the clinical history of a premature infant with prolonged oxygen therapy and RSV bronchiolitis, which of the following statements is the most accurate regarding the diagnosis, radiological characterization, and management plan?\n\nA) The chest X-rays demonstrate a diffuse reticular pattern with increased vascular markings predominantly in the middle lobe and lingula, supporting a diagnosis of obliterative bronchiolitis; treatment should focus on immunosuppressive therapy.  \n\nB) Figures 1a-c reveal a mosaic attenuation pattern with patchy areas of reduced lung density and decreased vessel markings consistent with bronchopulmonary dysplasia; management should include supportive care such as bronchodilators, steroids, and nutrition optimization.  \n\nC) The images show well-defined, large cystic lesions with normal vascularity, indicating congenital cystic adenomatoid malformation; surgical resection is the treatment of choice.  \n\nD) The chest X-rays depict homogenous increased lung opacity with prominent hilar lymphadenopathy, favoring a diagnosis of pulmonary tuberculosis; anti-tuberculous therapy should be initiated.  \n\nE) Figures 1a-c illustrate bilateral pleural effusions with cardiomegaly, suggesting congestive heart failure; treatment should prioritize diuretics and cardiac support.  \n\nF) The radiographs reveal extensive ground-glass opacities without vascular attenuation changes, indicative of neonatal respiratory distress syndrome; surfactant therapy is the mainstay of treatment.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\", \"Figure 1c\"]",
+  "explanation": "The question is verifiable using only the chest X-rays (Figures 1a-c) that show a mosaic lung pattern with areas of reduced attenuation and decreased vascularity, consistent with bronchopulmonary dysplasia. The clinical history and image findings exclude other diagnoses such as obliterative bronchiolitis (no bronchial abnormalities), cystic malformation, tuberculosis, heart failure, or neonatal RDS. The management options align with the established treatment for BPD described in the case context.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 2944,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

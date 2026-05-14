@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first perform classification to confirm the presence and characteristics of pulmonary nodules on the chest radiograph (Figure 1). Next, it must characterize these nodules by describing their size, distribution, margins, and calcification status. Then, the agent should reason about the differential diagnosis based on the chest X-ray findings alone, considering the absence of pleural effusion and lymphadenopathy, and relate these features to the clinical context of chest pain and non-productive cough in a diabetic patient. Finally, it should integrate these imaging findings with the typical radiographic pattern of necrotizing sarcoid granulomatosis (NSG) to arrive at the most likely diagnosis and suggest an appropriate management plan, justifying why malignancy or other granulomatous diseases are less likely.",
+  "question": "Based on the chest radiograph in Figure 1 showing multiple well-defined, non-calcified pulmonary nodules predominantly in the lower lung zones, which of the following statements best characterizes the findings and supports the diagnosis of necrotizing sarcoid granulomatosis (NSG) in this patient?\n\nA) Multiple irregular, partially calcified nodules predominantly in the upper lobes with mediastinal lymphadenopathy, consistent with pulmonary tuberculosis.  \nB) Multiple well-defined, non-calcified nodules mainly in the lower lung zones without pleural effusion or lymphadenopathy, consistent with NSG.  \nC) A solitary large cavitary nodule with surrounding consolidation in the lower lobe, typical for lung malignancy.  \nD) Diffuse bilateral reticulonodular pattern with hilar lymphadenopathy, consistent with pulmonary sarcoidosis.  \nE) Multiple poorly defined nodules with pleural effusion and mediastinal lymphadenopathy, suggestive of lymphomatoid granulomatosis.  \nF) Patchy bilateral alveolar infiltrates with air bronchograms, indicating bacterial pneumonia.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "Figure 1 clearly shows multiple well-defined, non-calcified pulmonary nodules up to 3 cm in diameter, predominantly in the lower lung zones, without evidence of lymphadenopathy or pleural effusion. These features align with the typical radiographic appearance of NSG, distinguishing it from other granulomatous diseases or malignancy, which usually present with different radiographic patterns such as calcifications, lymphadenopathy, cavitation, or infiltrates. Therefore, option B best matches the imaging findings and clinical context, confirming the diagnosis of NSG.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 919,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

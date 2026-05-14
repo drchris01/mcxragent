@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to first classify the presence of specific findings on the chest X-ray in Figure 1, such as elevation and obscuration of the left hemidiaphragm and the presence of a nasogastric tube within the thoracic cavity. Then, it must compare the position of the nasogastric tube relative to the diaphragm to infer herniation. Finally, the agent should integrate these observations to make a diagnosis of diaphragmatic rupture and explain the medical reasoning behind how the X-ray findings support this diagnosis. This requires classification, anatomical localization, comparison, and diagnostic reasoning.",
+  "question": "Based on the chest X-ray findings in Figure 1, which of the following statements is correct regarding the diagnosis and anatomical abnormalities?\n\nA) The left hemidiaphragm is elevated but clearly visible, and the nasogastric tube remains below the diaphragm, ruling out diaphragmatic rupture.  \nB) The left hemidiaphragm is obscured with elevation, and a nasogastric tube is visible within the thoracic cavity above the diaphragm, indicating a left diaphragmatic tear with stomach herniation.  \nC) The right hemidiaphragm is elevated and obscured, with the nasogastric tube seen within the abdominal cavity, suggesting right diaphragmatic rupture.  \nD) The nasogastric tube is coiled within the abdominal cavity without any diaphragmatic elevation, indicating no diaphragmatic injury.  \nE) The left hemidiaphragm is intact and well delineated, with mediastinal shift to the right caused by pulmonary contusions only.  \nF) The chest X-ray shows a normal position of the nasogastric tube and diaphragmatic contour, but mediastinal shift is due to pleural effusion.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest X-ray in Figure 1 shows elevation and obscuration of the left hemidiaphragm, along with visualization of a nasogastric tube positioned within the thoracic cavity, which is a hallmark sign of diaphragmatic rupture with intrathoracic herniation of the stomach. These findings exclude other possibilities such as right-sided injury or absence of diaphragmatic tear, and the mediastinal shift supports the diagnosis.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 2665,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first localize the sternal fracture on the chest X-ray figure and evaluate its precise position and orientation. Next, it should assess whether there is mediastinal widening and compare the mediastinal width to normal expected values or contralateral structures. The agent should then analyze the spatial relationship between the sternal fracture and any mediastinal widening or other abnormalities visible on the chest X-ray. Finally, the agent needs to reason about the clinical implications of these findings, particularly whether mediastinal widening in the context of the sternal fracture suggests an associated vascular injury necessitating further imaging.",
+  "question": "Based on the chest X-ray findings in Figure 1, where is the sternal fracture best localized, how does the mediastinal width compare to normal expected values at that level, and what is the clinical significance of their relationship?\n\nA) The sternal fracture is located at the manubrium with no significant mediastinal widening; thus, no suspicion for great vessel injury is warranted solely based on the X-ray.\n\nB) The sternal fracture is located at the mid-body of the sternum and is associated with mild mediastinal widening, suggesting possible hematoma but not necessarily vascular injury.\n\nC) The sternal fracture is located at the manubrium with significant mediastinal widening, raising suspicion for an associated lesion of the internal mammary artery or great vessel injury requiring urgent CT evaluation.\n\nD) The sternal fracture is located at the xiphoid process without mediastinal widening, indicating a low risk of vascular injury.\n\nE) The sternal fracture is located at the manubrium with mediastinal narrowing, which rules out vascular injury.\n\nF) The sternal fracture is located at the mid-body with mediastinal widening due to a left pleural effusion rather than vascular injury.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "This question is verifiable because the chest X-ray in Figure 1 allows localization of the sternal fracture, assessment of mediastinal width, and evaluation of their spatial relationship. The clinical context and literature indicate that mediastinal widening in presence of a sternal fracture strongly suggests vascular injury, which must be reasoned from the X-ray findings alone.",
+  "answer": "C",
+  "metadata": {
+    "case_id": 548,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first analyze Figure 1 to identify the presence of a hyperlucent left hemithorax, assess the size of the left hilum, and evaluate the pulmonary vessel rarefaction. Then, the agent needs to classify these findings as consistent or inconsistent with Swyer-James syndrome. The agent must characterize the lung density and vascular markings (shape, margins, and density) and reason about the pathophysiology that leads to hypoperfusion and hyperlucency in this syndrome. Finally, the agent should integrate these observations to confirm the diagnosis and discuss the radiological rationale behind these findings, distinguishing them from other possible causes of unilateral hyperlucency.",
+  "question": "Based on the chest X-ray findings demonstrated in Figure 1, which of the following statements best characterizes the radiological features and supports the diagnosis of Swyer-James syndrome?\n\nA) The left hemithorax shows increased lung opacity with enlarged left hilum and prominent pulmonary vessels, indicating left-sided pneumonia.\n\nB) The left hemithorax is hyperlucent with a small left hilum and reduced vascular markings, consistent with hypoperfusion and air trapping typical for Swyer-James syndrome.\n\nC) The chest X-ray reveals bilateral symmetrical lung fields with normal pulmonary vasculature, ruling out any unilateral pulmonary pathology.\n\nD) The left hemithorax appears hyperlucent but with an enlarged left hilum and increased vascular markings suggestive of pulmonary arterial hypertension.\n\nE) The left lung shows diffuse infiltrates with normal-sized hilum and no evidence of vascular rarefaction, consistent with acute bronchitis.\n\nF) The chest X-ray demonstrates a hyperdense left lung with enlarged hilum and pleural effusion, indicating left-sided heart failure.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The correct answer is verifiable by direct observation of Figure 1, which shows a hyperlucent left hemithorax, a small left hilum, and rarefaction of pulmonary vessels. These findings are classical radiographic features of Swyer-James syndrome due to hypoplasia of pulmonary arteries and air trapping, supporting diagnosis. The other options describe findings that are either absent or contradict the observed chest X-ray features.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 1437,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

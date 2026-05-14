@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first localize the tracheobronchial narrowing and submucosal nodules on the chest X-rays, especially in the anterior and lateral walls as described. Then, it must compare the degree of narrowing seen on the PA view (Figure 1a) versus the lateral view (Figure 1b) to confirm the presence or absence of posterior wall involvement. Next, the agent should reason about the pattern of nodules limited to anterior and lateral walls, correlating it with the typical presentation of tracheobronchopathia osteochondroplastica (TPO), and distinguish it from other entities like amyloidosis or sarcoidosis which would involve the posterior wall. Finally, the agent should explain the medical rationale behind the preservation of the posterior tracheal wall, relating it to the pathogenesis (absence of cartilaginous elements posteriorly) and the clinical implications regarding differential diagnosis.",
+  "question": "Considering the chest X-ray findings in Figure 1a and Figure 1b, which of the following statements best describes the localization, comparative size, and clinical significance of the tracheobronchial nodules and narrowing in this patient with suspected tracheobronchopathia osteochondroplastica?\n\nA) The nodules are symmetrically distributed on the anterior, lateral, and posterior tracheal walls, causing uniform tracheal narrowing visible on both PA and lateral views, consistent with amyloidosis.\n\nB) The nodules and tracheal narrowing are localized exclusively to the anterior and lateral tracheal walls as seen on PA views (Figure 1a), with no narrowing on the lateral view (Figure 1b), indicating sparing of the posterior wall typical of tracheobronchopathia osteochondroplastica.\n\nC) The nodules are predominantly on the posterior tracheal wall causing significant narrowing seen on the lateral view (Figure 1b), which excludes tracheobronchopathia osteochondroplastica and suggests sarcoidosis.\n\nD) There is no evidence of tracheal narrowing or nodules on either PA or lateral views, suggesting the chest X-rays are normal and inconsistent with the clinical diagnosis.\n\nE) The nodules involve the anterior wall only, causing tracheal narrowing on lateral but not PA views, indicating an atypical presentation of tracheobronchial papillomatosis.\n\nF) The nodules are diffuse throughout the tracheobronchial tree including the posterior wall, with calcification evident on lateral views, consistent with neoplastic infiltration.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The correct answer is verifiable because Figure 1a shows subtle narrowing of the trachea, while Figure 1b shows no narrowing on the lateral view, confirming sparing of the posterior wall. This pattern is characteristic of tracheobronchopathia osteochondroplastica. The nodules occur only on the anterior and lateral walls, helping to differentiate from amyloidosis or sarcoidosis which involve the posterior wall. The question integrates localization, comparison between views, relationship between findings, and medical reasoning.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 1568,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

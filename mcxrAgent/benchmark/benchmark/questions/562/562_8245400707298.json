@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence or absence of key indirect radiographic signs of tracheal rupture on the chest X-rays, such as subcutaneous emphysema, pneumopericardium, pneumomediastinum, and pneumoperitoneum. Next, it should characterize these findings in detail, noting their distribution, density, and anatomical relationships visible in the frontal and lateral X-rays. The agent must then synthesize these observations to support the diagnosis of blunt tracheal rupture and reason about the underlying pathophysiology, including air leakage pathways. The question will challenge the agent\u2019s ability to integrate multiple findings across two views (Figure 1a and 1b), perform classification and characterization, and apply diagnostic reasoning to differentiate among similar traumatic conditions.",
+  "question": "Based on the chest X-ray findings in Figures 1a and 1b of the 61-year-old male patient involved in a high-speed deceleration traffic accident, which of the following statements best characterizes the radiographic features supporting the diagnosis of blunt tracheal rupture?\n\nA) The frontal chest X-ray (Figure 1a) shows bilateral pulmonary contusions and a unilateral pneumothorax, while the lateral film (Figure 1b) demonstrates no evidence of pneumomediastinum or pneumoperitoneum, indicating isolated lung parenchymal injury without airway disruption.\n\nB) The frontal chest X-ray (Figure 1a) reveals severe cervical, subcutaneous, and muscular emphysema with a pneumopericardium (arrows), and the lateral film (Figure 1b) confirms the presence of anterior pneumomediastinum (black arrows) and pneumoperitoneum (arrowheads) separated by the diaphragm attachment, consistent with air leakage from a tracheal rupture.\n\nC) The frontal chest X-ray (Figure 1a) demonstrates subcutaneous emphysema limited to the thoracic wall with no pneumopericardium, and the lateral film (Figure 1b) shows bilateral pleural effusions, indicating blunt chest trauma without airway injury.\n\nD) The frontal chest X-ray (Figure 1a) shows a widened mediastinum with tracheal deviation to the right and absence of subcutaneous emphysema, while the lateral film (Figure 1b) reveals posterior pneumomediastinum, suggesting major vascular injury rather than airway disruption.\n\nE) The frontal chest X-ray (Figure 1a) shows an intact lung parenchyma without contusions, but with pneumopericardium and subtle subcutaneous emphysema, and the lateral film (Figure 1b) reveals no pneumoperitoneum, indicating minor trauma without tracheal injury.\n\nF) The frontal chest X-ray (Figure 1a) shows bilateral pulmonary contusions and pneumothoraces with no pneumopericardium, and the lateral film (Figure 1b) reveals diffuse subcutaneous emphysema but no evidence of pneumomediastinum or pneumoperitoneum, suggesting lung parenchymal injury without airway rupture.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The correct answer (B) is directly verifiable from the chest X-ray descriptions in Figures 1a and 1b. Figure 1a demonstrates severe cervical, subcutaneous, and muscular emphysema casting pectoral muscles along with pneumopericardium (arrows), and Figure 1b shows anterior pneumomediastinum (black arrows) and pneumoperitoneum (arrowheads) delineated by the diaphragm attachment, which are key indirect signs of tracheal rupture and air leakage. Other choices either omit these findings or incorrectly describe the radiographic features, making them less consistent with blunt tracheal rupture.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 562,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer the question correctly, the agent must first classify the presence and characteristics of pulmonary nodules and pleural effusions on the chest X-rays. It should then compare the size, number, and distribution of nodules across sequential figures to understand disease progression. The agent must integrate these imaging findings with the clinical background of primary pulmonary nodular AL amyloidosis to arrive at the correct diagnosis and consider the treatment implications, including the significance of pleural effusion development. Finally, the agent should explain the rationale linking imaging progression to the natural history of this amyloidosis form.",
+  "question": "Based on the evolution of chest X-ray findings in Figures 1, 3, 4, and 7, which of the following statements best describes the disease progression, associated complications, and the most appropriate diagnosis for this 80-year-old patient with multiple bilateral pulmonary nodules?\n\nA) The chest X-rays show stable solitary nodules without pleural involvement, consistent with metastatic lung cancer; immediate chemotherapy is indicated.  \nB) The images demonstrate increasing number and size of bilateral pulmonary nodules with new pleural effusion and large pleural-based masses, consistent with primary pulmonary nodular AL amyloidosis; conservative management with monitoring is preferred given the benign but progressive nature.  \nC) The chest X-rays reveal multiple bilateral nodules with cavitation and pleural effusion, typical of active tuberculosis; anti-tuberculous therapy should be started urgently.  \nD) The findings show multiple bilateral pulmonary nodules with no change in size or number and no pleural effusion, indicative of sarcoidosis; corticosteroid therapy is recommended.  \nE) The X-rays depict multiple bilateral nodules with stable size but new large pleural effusion and pleural masses, suggesting secondary amyloidosis with systemic involvement; systemic chemotherapy is necessary.  \nF) The images show diffuse interstitial infiltrates with bilateral pleural effusions but no discrete nodules, most consistent with congestive heart failure; diuretic therapy should be initiated.",
+  "figures": "[\"Figure 1\", \"Figure 3\", \"Figure 4\", \"Figure 7\"]",
+  "explanation": "The correct answer must be verifiable by observing the progressive increase in number and size of bilateral pulmonary nodules from Figure 1 through Figure 4, along with the development of a large left pleural effusion and pleural-based masses visible in Figure 7. These findings are consistent with the case diagnosis of primary pulmonary nodular AL amyloidosis with localized pleural involvement, a benign yet slowly progressive disease. Other options are excluded by absence of cavitation (ruling out tuberculosis), absence of diffuse interstitial infiltrates (ruling out heart failure), and the clinical and laboratory context excludes metastatic cancer or systemic secondary amyloidosis.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 1147,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

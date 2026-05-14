@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence of pneumomediastinum by identifying air outlining mediastinal structures on the chest X-rays (Figures 1, 2a, 2b). It should then characterize the radiographic signs such as the continuous diaphragm sign, double bronchial wall sign, tubular artery sign, and ring around the artery sign, noting their specific appearances and locations. The agent will reason about the pathophysiology connecting these findings with the clinical history of asthma and respiratory symptoms, differentiating pneumomediastinum from pneumothorax or pneumopericardium based on the anatomical extent of air. Finally, the agent will formulate a diagnosis and suggest an appropriate treatment plan, supported by the imaging findings and clinical context. This requires integrating classification, characterization, diagnosis, and reasoning tools.",
+  "question": "Based on the chest X-ray findings depicted in Figures 1, 2a, and 2b, which of the following statements most accurately describes the radiological signs present, their clinical implications, and the most appropriate diagnosis and management plan for this patient?\n\nA) The chest X-rays show a pneumothorax with an apical lucency and deep sulcus sign; immediate chest tube insertion is required to prevent respiratory compromise.  \n\nB) The chest X-rays demonstrate pneumomediastinum evidenced by the continuous diaphragm sign, double bronchial wall sign, and tubular artery sign; conservative management with bronchodilators and antimicrobials is appropriate given the spontaneous nature in an asthmatic patient.  \n\nC) The chest X-rays reveal pneumopericardium characterized by air outlining the ascending aorta without extension to the upper mediastinum; urgent pericardiocentesis is indicated.  \n\nD) The chest X-rays indicate interstitial lung disease with diffuse linear infiltrates and bronchial wall thickening; corticosteroids should be initiated promptly.  \n\nE) The chest X-rays show subcutaneous emphysema without mediastinal air; observation alone is sufficient as there is no risk of airway compromise.  \n\nF) The chest X-rays demonstrate an aortic dissection with mediastinal widening and pleural effusion; emergent surgical intervention is required.",
+  "figures": "[\"Figure 1\", \"Figure 2a\", \"Figure 2b\"]",
+  "explanation": "This question is verifiable by analyzing the chest X-rays alone. Figures 1, 2a, and 2b show air outlining mediastinal structures such as the mediastinal pleura, left main bronchus, aortic knob, and pulmonary arteries, consistent with pneumomediastinum. Signs like the continuous diaphragm sign and double bronchial wall sign are present, confirming the diagnosis. The clinical history of asthma and the absence of findings typical of pneumothorax, pneumopericardium, interstitial lung disease, or aortic dissection further support the correct diagnosis and conservative treatment approach.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 2490,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

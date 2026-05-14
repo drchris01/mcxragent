@@ -1,0 +1,822 @@
+nohup: ignoring input
+Seed set to 42
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:   1%|          | 1/199 [00:00<00:00, 4951.95it/s, Materializing param=embeddings.LayerNorm.bias]
+Loading weights:   1%|          | 1/199 [00:00<00:00, 3059.30it/s, Materializing param=embeddings.LayerNorm.bias]
+Loading weights:   1%|          | 2/199 [00:00<00:00, 3598.72it/s, Materializing param=embeddings.LayerNorm.weight]
+Loading weights:   1%|          | 2/199 [00:00<00:00, 3064.89it/s, Materializing param=embeddings.LayerNorm.weight]
+Loading weights:   2%|▏         | 3/199 [00:00<00:00, 3618.90it/s, Materializing param=embeddings.position_embeddings.weight]
+Loading weights:   2%|▏         | 3/199 [00:00<00:00, 3238.84it/s, Materializing param=embeddings.position_embeddings.weight]
+Loading weights:   2%|▏         | 4/199 [00:00<00:00, 3622.02it/s, Materializing param=embeddings.token_type_embeddings.weight]
+Loading weights:   2%|▏         | 4/199 [00:00<00:00, 3351.42it/s, Materializing param=embeddings.token_type_embeddings.weight]
+Loading weights:   3%|▎         | 5/199 [00:00<00:00, 3713.75it/s, Materializing param=embeddings.word_embeddings.weight]      
+Loading weights:   3%|▎         | 5/199 [00:00<00:00, 3488.28it/s, Materializing param=embeddings.word_embeddings.weight]
+Loading weights:   3%|▎         | 6/199 [00:00<00:00, 3791.18it/s, Materializing param=encoder.layer.0.attention.output.LayerNorm.bias]
+Loading weights:   3%|▎         | 6/199 [00:00<00:00, 3583.34it/s, Materializing param=encoder.layer.0.attention.output.LayerNorm.bias]
+Loading weights:   4%|▎         | 7/199 [00:00<00:00, 3803.13it/s, Materializing param=encoder.layer.0.attention.output.LayerNorm.weight]
+Loading weights:   4%|▎         | 7/199 [00:00<00:00, 3631.88it/s, Materializing param=encoder.layer.0.attention.output.LayerNorm.weight]
+Loading weights:   4%|▍         | 8/199 [00:00<00:00, 3801.34it/s, Materializing param=encoder.layer.0.attention.output.dense.bias]      
+Loading weights:   4%|▍         | 8/199 [00:00<00:00, 3650.40it/s, Materializing param=encoder.layer.0.attention.output.dense.bias]
+Loading weights:   5%|▍         | 9/199 [00:00<00:00, 3833.92it/s, Materializing param=encoder.layer.0.attention.output.dense.weight]
+Loading weights:   5%|▍         | 9/199 [00:00<00:00, 3701.95it/s, Materializing param=encoder.layer.0.attention.output.dense.weight]
+Loading weights:   5%|▌         | 10/199 [00:00<00:00, 3873.57it/s, Materializing param=encoder.layer.0.attention.self.key.bias]     
+Loading weights:   5%|▌         | 10/199 [00:00<00:00, 3753.63it/s, Materializing param=encoder.layer.0.attention.self.key.bias]
+Loading weights:   6%|▌         | 11/199 [00:00<00:00, 3907.96it/s, Materializing param=encoder.layer.0.attention.self.key.weight]
+Loading weights:   6%|▌         | 11/199 [00:00<00:00, 3797.94it/s, Materializing param=encoder.layer.0.attention.self.key.weight]
+Loading weights:   6%|▌         | 12/199 [00:00<00:00, 3897.45it/s, Materializing param=encoder.layer.0.attention.self.query.bias]
+Loading weights:   6%|▌         | 12/199 [00:00<00:00, 3790.32it/s, Materializing param=encoder.layer.0.attention.self.query.bias]
+Loading weights:   7%|▋         | 13/199 [00:00<00:00, 3901.40it/s, Materializing param=encoder.layer.0.attention.self.query.weight]
+Loading weights:   7%|▋         | 13/199 [00:00<00:00, 3803.16it/s, Materializing param=encoder.layer.0.attention.self.query.weight]
+Loading weights:   7%|▋         | 14/199 [00:00<00:00, 3911.55it/s, Materializing param=encoder.layer.0.attention.self.value.bias]  
+Loading weights:   7%|▋         | 14/199 [00:00<00:00, 3821.19it/s, Materializing param=encoder.layer.0.attention.self.value.bias]
+Loading weights:   8%|▊         | 15/199 [00:00<00:00, 3930.19it/s, Materializing param=encoder.layer.0.attention.self.value.weight]
+Loading weights:   8%|▊         | 15/199 [00:00<00:00, 3846.34it/s, Materializing param=encoder.layer.0.attention.self.value.weight]
+Loading weights:   8%|▊         | 16/199 [00:00<00:00, 3914.65it/s, Materializing param=encoder.layer.0.intermediate.dense.bias]    
+Loading weights:   8%|▊         | 16/199 [00:00<00:00, 3835.45it/s, Materializing param=encoder.layer.0.intermediate.dense.bias]
+Loading weights:   9%|▊         | 17/199 [00:00<00:00, 3936.14it/s, Materializing param=encoder.layer.0.intermediate.dense.weight]
+Loading weights:   9%|▊         | 17/199 [00:00<00:00, 3864.88it/s, Materializing param=encoder.layer.0.intermediate.dense.weight]
+Loading weights:   9%|▉         | 18/199 [00:00<00:00, 3960.42it/s, Materializing param=encoder.layer.0.output.LayerNorm.bias]    
+Loading weights:   9%|▉         | 18/199 [00:00<00:00, 3892.83it/s, Materializing param=encoder.layer.0.output.LayerNorm.bias]
+Loading weights:  10%|▉         | 19/199 [00:00<00:00, 3985.78it/s, Materializing param=encoder.layer.0.output.LayerNorm.weight]
+Loading weights:  10%|▉         | 19/199 [00:00<00:00, 3921.65it/s, Materializing param=encoder.layer.0.output.LayerNorm.weight]
+Loading weights:  10%|█         | 20/199 [00:00<00:00, 3998.19it/s, Materializing param=encoder.layer.0.output.dense.bias]      
+Loading weights:  10%|█         | 20/199 [00:00<00:00, 3931.85it/s, Materializing param=encoder.layer.0.output.dense.bias]
+Loading weights:  11%|█         | 21/199 [00:00<00:00, 4009.49it/s, Materializing param=encoder.layer.0.output.dense.weight]
+Loading weights:  11%|█         | 21/199 [00:00<00:00, 3951.74it/s, Materializing param=encoder.layer.0.output.dense.weight]
+Loading weights:  11%|█         | 22/199 [00:00<00:00, 4032.28it/s, Materializing param=encoder.layer.1.attention.output.LayerNorm.bias]
+Loading weights:  11%|█         | 22/199 [00:00<00:00, 3974.79it/s, Materializing param=encoder.layer.1.attention.output.LayerNorm.bias]
+Loading weights:  12%|█▏        | 23/199 [00:00<00:00, 4047.88it/s, Materializing param=encoder.layer.1.attention.output.LayerNorm.weight]
+Loading weights:  12%|█▏        | 23/199 [00:00<00:00, 3991.77it/s, Materializing param=encoder.layer.1.attention.output.LayerNorm.weight]
+Loading weights:  12%|█▏        | 24/199 [00:00<00:00, 4061.46it/s, Materializing param=encoder.layer.1.attention.output.dense.bias]      
+Loading weights:  12%|█▏        | 24/199 [00:00<00:00, 3993.94it/s, Materializing param=encoder.layer.1.attention.output.dense.bias]
+Loading weights:  13%|█▎        | 25/199 [00:00<00:00, 4056.07it/s, Materializing param=encoder.layer.1.attention.output.dense.weight]
+Loading weights:  13%|█▎        | 25/199 [00:00<00:00, 3999.30it/s, Materializing param=encoder.layer.1.attention.output.dense.weight]
+Loading weights:  13%|█▎        | 26/199 [00:00<00:00, 4064.55it/s, Materializing param=encoder.layer.1.attention.self.key.bias]      
+Loading weights:  13%|█▎        | 26/199 [00:00<00:00, 4014.87it/s, Materializing param=encoder.layer.1.attention.self.key.bias]
+Loading weights:  14%|█▎        | 27/199 [00:00<00:00, 4071.12it/s, Materializing param=encoder.layer.1.attention.self.key.weight]
+Loading weights:  14%|█▎        | 27/199 [00:00<00:00, 4021.67it/s, Materializing param=encoder.layer.1.attention.self.key.weight]
+Loading weights:  14%|█▍        | 28/199 [00:00<00:00, 4077.94it/s, Materializing param=encoder.layer.1.attention.self.query.bias]
+Loading weights:  14%|█▍        | 28/199 [00:00<00:00, 4022.21it/s, Materializing param=encoder.layer.1.attention.self.query.bias]
+Loading weights:  15%|█▍        | 29/199 [00:00<00:00, 4073.50it/s, Materializing param=encoder.layer.1.attention.self.query.weight]
+Loading weights:  15%|█▍        | 29/199 [00:00<00:00, 4026.18it/s, Materializing param=encoder.layer.1.attention.self.query.weight]
+Loading weights:  15%|█▌        | 30/199 [00:00<00:00, 4078.34it/s, Materializing param=encoder.layer.1.attention.self.value.bias]  
+Loading weights:  15%|█▌        | 30/199 [00:00<00:00, 4034.80it/s, Materializing param=encoder.layer.1.attention.self.value.bias]
+Loading weights:  16%|█▌        | 31/199 [00:00<00:00, 4081.47it/s, Materializing param=encoder.layer.1.attention.self.value.weight]
+Loading weights:  16%|█▌        | 31/199 [00:00<00:00, 4038.75it/s, Materializing param=encoder.layer.1.attention.self.value.weight]
+Loading weights:  16%|█▌        | 32/199 [00:00<00:00, 4090.63it/s, Materializing param=encoder.layer.1.intermediate.dense.bias]    
+Loading weights:  16%|█▌        | 32/199 [00:00<00:00, 4049.90it/s, Materializing param=encoder.layer.1.intermediate.dense.bias]
+Loading weights:  17%|█▋        | 33/199 [00:00<00:00, 4089.46it/s, Materializing param=encoder.layer.1.intermediate.dense.weight]
+Loading weights:  17%|█▋        | 33/199 [00:00<00:00, 4049.74it/s, Materializing param=encoder.layer.1.intermediate.dense.weight]
+Loading weights:  17%|█▋        | 34/199 [00:00<00:00, 4099.89it/s, Materializing param=encoder.layer.1.output.LayerNorm.bias]    
+Loading weights:  17%|█▋        | 34/199 [00:00<00:00, 4062.05it/s, Materializing param=encoder.layer.1.output.LayerNorm.bias]
+Loading weights:  18%|█▊        | 35/199 [00:00<00:00, 4111.37it/s, Materializing param=encoder.layer.1.output.LayerNorm.weight]
+Loading weights:  18%|█▊        | 35/199 [00:00<00:00, 4074.06it/s, Materializing param=encoder.layer.1.output.LayerNorm.weight]
+Loading weights:  18%|█▊        | 36/199 [00:00<00:00, 4121.60it/s, Materializing param=encoder.layer.1.output.dense.bias]      
+Loading weights:  18%|█▊        | 36/199 [00:00<00:00, 4085.80it/s, Materializing param=encoder.layer.1.output.dense.bias]
+Loading weights:  19%|█▊        | 37/199 [00:00<00:00, 4128.03it/s, Materializing param=encoder.layer.1.output.dense.weight]
+Loading weights:  19%|█▊        | 37/199 [00:00<00:00, 4090.39it/s, Materializing param=encoder.layer.1.output.dense.weight]
+Loading weights:  19%|█▉        | 38/199 [00:00<00:00, 4134.68it/s, Materializing param=encoder.layer.2.attention.output.LayerNorm.bias]
+Loading weights:  19%|█▉        | 38/199 [00:00<00:00, 4099.27it/s, Materializing param=encoder.layer.2.attention.output.LayerNorm.bias]
+Loading weights:  20%|█▉        | 39/199 [00:00<00:00, 4141.00it/s, Materializing param=encoder.layer.2.attention.output.LayerNorm.weight]
+Loading weights:  20%|█▉        | 39/199 [00:00<00:00, 4105.87it/s, Materializing param=encoder.layer.2.attention.output.LayerNorm.weight]
+Loading weights:  20%|██        | 40/199 [00:00<00:00, 4145.90it/s, Materializing param=encoder.layer.2.attention.output.dense.bias]      
+Loading weights:  20%|██        | 40/199 [00:00<00:00, 4111.86it/s, Materializing param=encoder.layer.2.attention.output.dense.bias]
+Loading weights:  21%|██        | 41/199 [00:00<00:00, 4152.88it/s, Materializing param=encoder.layer.2.attention.output.dense.weight]
+Loading weights:  21%|██        | 41/199 [00:00<00:00, 4113.54it/s, Materializing param=encoder.layer.2.attention.output.dense.weight]
+Loading weights:  21%|██        | 42/199 [00:00<00:00, 4151.21it/s, Materializing param=encoder.layer.2.attention.self.key.bias]      
+Loading weights:  21%|██        | 42/199 [00:00<00:00, 4119.27it/s, Materializing param=encoder.layer.2.attention.self.key.bias]
+Loading weights:  22%|██▏       | 43/199 [00:00<00:00, 4154.79it/s, Materializing param=encoder.layer.2.attention.self.key.weight]
+Loading weights:  22%|██▏       | 43/199 [00:00<00:00, 4122.97it/s, Materializing param=encoder.layer.2.attention.self.key.weight]
+Loading weights:  22%|██▏       | 44/199 [00:00<00:00, 4160.83it/s, Materializing param=encoder.layer.2.attention.self.query.bias]
+Loading weights:  22%|██▏       | 44/199 [00:00<00:00, 4130.38it/s, Materializing param=encoder.layer.2.attention.self.query.bias]
+Loading weights:  23%|██▎       | 45/199 [00:00<00:00, 4166.71it/s, Materializing param=encoder.layer.2.attention.self.query.weight]
+Loading weights:  23%|██▎       | 45/199 [00:00<00:00, 4136.58it/s, Materializing param=encoder.layer.2.attention.self.query.weight]
+Loading weights:  23%|██▎       | 46/199 [00:00<00:00, 4161.02it/s, Materializing param=encoder.layer.2.attention.self.value.bias]  
+Loading weights:  23%|██▎       | 46/199 [00:00<00:00, 4130.99it/s, Materializing param=encoder.layer.2.attention.self.value.bias]
+Loading weights:  24%|██▎       | 47/199 [00:00<00:00, 4165.32it/s, Materializing param=encoder.layer.2.attention.self.value.weight]
+Loading weights:  24%|██▎       | 47/199 [00:00<00:00, 4136.57it/s, Materializing param=encoder.layer.2.attention.self.value.weight]
+Loading weights:  24%|██▍       | 48/199 [00:00<00:00, 4171.02it/s, Materializing param=encoder.layer.2.intermediate.dense.bias]    
+Loading weights:  24%|██▍       | 48/199 [00:00<00:00, 4142.86it/s, Materializing param=encoder.layer.2.intermediate.dense.bias]
+Loading weights:  25%|██▍       | 49/199 [00:00<00:00, 4177.17it/s, Materializing param=encoder.layer.2.intermediate.dense.weight]
+Loading weights:  25%|██▍       | 49/199 [00:00<00:00, 4148.92it/s, Materializing param=encoder.layer.2.intermediate.dense.weight]
+Loading weights:  25%|██▌       | 50/199 [00:00<00:00, 4177.18it/s, Materializing param=encoder.layer.2.output.LayerNorm.bias]    
+Loading weights:  25%|██▌       | 50/199 [00:00<00:00, 4147.27it/s, Materializing param=encoder.layer.2.output.LayerNorm.bias]
+Loading weights:  26%|██▌       | 51/199 [00:00<00:00, 4178.16it/s, Materializing param=encoder.layer.2.output.LayerNorm.weight]
+Loading weights:  26%|██▌       | 51/199 [00:00<00:00, 4151.16it/s, Materializing param=encoder.layer.2.output.LayerNorm.weight]
+Loading weights:  26%|██▌       | 52/199 [00:00<00:00, 4182.16it/s, Materializing param=encoder.layer.2.output.dense.bias]      
+Loading weights:  26%|██▌       | 52/199 [00:00<00:00, 4155.39it/s, Materializing param=encoder.layer.2.output.dense.bias]
+Loading weights:  27%|██▋       | 53/199 [00:00<00:00, 4186.80it/s, Materializing param=encoder.layer.2.output.dense.weight]
+Loading weights:  27%|██▋       | 53/199 [00:00<00:00, 4161.09it/s, Materializing param=encoder.layer.2.output.dense.weight]
+Loading weights:  27%|██▋       | 54/199 [00:00<00:00, 4191.43it/s, Materializing param=encoder.layer.3.attention.output.LayerNorm.bias]
+Loading weights:  27%|██▋       | 54/199 [00:00<00:00, 4160.10it/s, Materializing param=encoder.layer.3.attention.output.LayerNorm.bias]
+Loading weights:  28%|██▊       | 55/199 [00:00<00:00, 4186.54it/s, Materializing param=encoder.layer.3.attention.output.LayerNorm.weight]
+Loading weights:  28%|██▊       | 55/199 [00:00<00:00, 4161.02it/s, Materializing param=encoder.layer.3.attention.output.LayerNorm.weight]
+Loading weights:  28%|██▊       | 56/199 [00:00<00:00, 4189.44it/s, Materializing param=encoder.layer.3.attention.output.dense.bias]      
+Loading weights:  28%|██▊       | 56/199 [00:00<00:00, 4164.26it/s, Materializing param=encoder.layer.3.attention.output.dense.bias]
+Loading weights:  29%|██▊       | 57/199 [00:00<00:00, 4189.09it/s, Materializing param=encoder.layer.3.attention.output.dense.weight]
+Loading weights:  29%|██▊       | 57/199 [00:00<00:00, 4164.13it/s, Materializing param=encoder.layer.3.attention.output.dense.weight]
+Loading weights:  29%|██▉       | 58/199 [00:00<00:00, 4191.05it/s, Materializing param=encoder.layer.3.attention.self.key.bias]      
+Loading weights:  29%|██▉       | 58/199 [00:00<00:00, 4167.29it/s, Materializing param=encoder.layer.3.attention.self.key.bias]
+Loading weights:  30%|██▉       | 59/199 [00:00<00:00, 4187.07it/s, Materializing param=encoder.layer.3.attention.self.key.weight]
+Loading weights:  30%|██▉       | 59/199 [00:00<00:00, 4163.33it/s, Materializing param=encoder.layer.3.attention.self.key.weight]
+Loading weights:  30%|███       | 60/199 [00:00<00:00, 4189.77it/s, Materializing param=encoder.layer.3.attention.self.query.bias]
+Loading weights:  30%|███       | 60/199 [00:00<00:00, 4166.46it/s, Materializing param=encoder.layer.3.attention.self.query.bias]
+Loading weights:  31%|███       | 61/199 [00:00<00:00, 4187.37it/s, Materializing param=encoder.layer.3.attention.self.query.weight]
+Loading weights:  31%|███       | 61/199 [00:00<00:00, 4163.39it/s, Materializing param=encoder.layer.3.attention.self.query.weight]
+Loading weights:  31%|███       | 62/199 [00:00<00:00, 4188.97it/s, Materializing param=encoder.layer.3.attention.self.value.bias]  
+Loading weights:  31%|███       | 62/199 [00:00<00:00, 4166.68it/s, Materializing param=encoder.layer.3.attention.self.value.bias]
+Loading weights:  32%|███▏      | 63/199 [00:00<00:00, 4187.13it/s, Materializing param=encoder.layer.3.attention.self.value.weight]
+Loading weights:  32%|███▏      | 63/199 [00:00<00:00, 4164.82it/s, Materializing param=encoder.layer.3.attention.self.value.weight]
+Loading weights:  32%|███▏      | 64/199 [00:00<00:00, 4190.05it/s, Materializing param=encoder.layer.3.intermediate.dense.bias]    
+Loading weights:  32%|███▏      | 64/199 [00:00<00:00, 4168.64it/s, Materializing param=encoder.layer.3.intermediate.dense.bias]
+Loading weights:  33%|███▎      | 65/199 [00:00<00:00, 4194.37it/s, Materializing param=encoder.layer.3.intermediate.dense.weight]
+Loading weights:  33%|███▎      | 65/199 [00:00<00:00, 4173.31it/s, Materializing param=encoder.layer.3.intermediate.dense.weight]
+Loading weights:  33%|███▎      | 66/199 [00:00<00:00, 4199.27it/s, Materializing param=encoder.layer.3.output.LayerNorm.bias]    
+Loading weights:  33%|███▎      | 66/199 [00:00<00:00, 4178.60it/s, Materializing param=encoder.layer.3.output.LayerNorm.bias]
+Loading weights:  34%|███▎      | 67/199 [00:00<00:00, 4201.39it/s, Materializing param=encoder.layer.3.output.LayerNorm.weight]
+Loading weights:  34%|███▎      | 67/199 [00:00<00:00, 4179.33it/s, Materializing param=encoder.layer.3.output.LayerNorm.weight]
+Loading weights:  34%|███▍      | 68/199 [00:00<00:00, 4202.96it/s, Materializing param=encoder.layer.3.output.dense.bias]      
+Loading weights:  34%|███▍      | 68/199 [00:00<00:00, 4182.99it/s, Materializing param=encoder.layer.3.output.dense.bias]
+Loading weights:  35%|███▍      | 69/199 [00:00<00:00, 4207.48it/s, Materializing param=encoder.layer.3.output.dense.weight]
+Loading weights:  35%|███▍      | 69/199 [00:00<00:00, 4187.93it/s, Materializing param=encoder.layer.3.output.dense.weight]
+Loading weights:  35%|███▌      | 70/199 [00:00<00:00, 4212.78it/s, Materializing param=encoder.layer.4.attention.output.LayerNorm.bias]
+Loading weights:  35%|███▌      | 70/199 [00:00<00:00, 4192.81it/s, Materializing param=encoder.layer.4.attention.output.LayerNorm.bias]
+Loading weights:  36%|███▌      | 71/199 [00:00<00:00, 4215.50it/s, Materializing param=encoder.layer.4.attention.output.LayerNorm.weight]
+Loading weights:  36%|███▌      | 71/199 [00:00<00:00, 4195.54it/s, Materializing param=encoder.layer.4.attention.output.LayerNorm.weight]
+Loading weights:  36%|███▌      | 72/199 [00:00<00:00, 4210.56it/s, Materializing param=encoder.layer.4.attention.output.dense.bias]      
+Loading weights:  36%|███▌      | 72/199 [00:00<00:00, 4190.81it/s, Materializing param=encoder.layer.4.attention.output.dense.bias]
+Loading weights:  37%|███▋      | 73/199 [00:00<00:00, 4212.83it/s, Materializing param=encoder.layer.4.attention.output.dense.weight]
+Loading weights:  37%|███▋      | 73/199 [00:00<00:00, 4193.61it/s, Materializing param=encoder.layer.4.attention.output.dense.weight]
+Loading weights:  37%|███▋      | 74/199 [00:00<00:00, 4215.61it/s, Materializing param=encoder.layer.4.attention.self.key.bias]      
+Loading weights:  37%|███▋      | 74/199 [00:00<00:00, 4196.80it/s, Materializing param=encoder.layer.4.attention.self.key.bias]
+Loading weights:  38%|███▊      | 75/199 [00:00<00:00, 4219.06it/s, Materializing param=encoder.layer.4.attention.self.key.weight]
+Loading weights:  38%|███▊      | 75/199 [00:00<00:00, 4198.56it/s, Materializing param=encoder.layer.4.attention.self.key.weight]
+Loading weights:  38%|███▊      | 76/199 [00:00<00:00, 4215.83it/s, Materializing param=encoder.layer.4.attention.self.query.bias]
+Loading weights:  38%|███▊      | 76/199 [00:00<00:00, 4196.24it/s, Materializing param=encoder.layer.4.attention.self.query.bias]
+Loading weights:  39%|███▊      | 77/199 [00:00<00:00, 4216.59it/s, Materializing param=encoder.layer.4.attention.self.query.weight]
+Loading weights:  39%|███▊      | 77/199 [00:00<00:00, 4198.28it/s, Materializing param=encoder.layer.4.attention.self.query.weight]
+Loading weights:  39%|███▉      | 78/199 [00:00<00:00, 4219.13it/s, Materializing param=encoder.layer.4.attention.self.value.bias]  
+Loading weights:  39%|███▉      | 78/199 [00:00<00:00, 4200.71it/s, Materializing param=encoder.layer.4.attention.self.value.bias]
+Loading weights:  40%|███▉      | 79/199 [00:00<00:00, 4220.48it/s, Materializing param=encoder.layer.4.attention.self.value.weight]
+Loading weights:  40%|███▉      | 79/199 [00:00<00:00, 4202.28it/s, Materializing param=encoder.layer.4.attention.self.value.weight]
+Loading weights:  40%|████      | 80/199 [00:00<00:00, 4219.46it/s, Materializing param=encoder.layer.4.intermediate.dense.bias]    
+Loading weights:  40%|████      | 80/199 [00:00<00:00, 4200.45it/s, Materializing param=encoder.layer.4.intermediate.dense.bias]
+Loading weights:  41%|████      | 81/199 [00:00<00:00, 4219.73it/s, Materializing param=encoder.layer.4.intermediate.dense.weight]
+Loading weights:  41%|████      | 81/199 [00:00<00:00, 4202.24it/s, Materializing param=encoder.layer.4.intermediate.dense.weight]
+Loading weights:  41%|████      | 82/199 [00:00<00:00, 4222.16it/s, Materializing param=encoder.layer.4.output.LayerNorm.bias]    
+Loading weights:  41%|████      | 82/199 [00:00<00:00, 4204.87it/s, Materializing param=encoder.layer.4.output.LayerNorm.bias]
+Loading weights:  42%|████▏     | 83/199 [00:00<00:00, 4224.64it/s, Materializing param=encoder.layer.4.output.LayerNorm.weight]
+Loading weights:  42%|████▏     | 83/199 [00:00<00:00, 4208.15it/s, Materializing param=encoder.layer.4.output.LayerNorm.weight]
+Loading weights:  42%|████▏     | 84/199 [00:00<00:00, 4228.08it/s, Materializing param=encoder.layer.4.output.dense.bias]      
+Loading weights:  42%|████▏     | 84/199 [00:00<00:00, 4208.53it/s, Materializing param=encoder.layer.4.output.dense.bias]
+Loading weights:  43%|████▎     | 85/199 [00:00<00:00, 4226.63it/s, Materializing param=encoder.layer.4.output.dense.weight]
+Loading weights:  43%|████▎     | 85/199 [00:00<00:00, 4210.40it/s, Materializing param=encoder.layer.4.output.dense.weight]
+Loading weights:  43%|████▎     | 86/199 [00:00<00:00, 4229.77it/s, Materializing param=encoder.layer.5.attention.output.LayerNorm.bias]
+Loading weights:  43%|████▎     | 86/199 [00:00<00:00, 4212.82it/s, Materializing param=encoder.layer.5.attention.output.LayerNorm.bias]
+Loading weights:  44%|████▎     | 87/199 [00:00<00:00, 4227.98it/s, Materializing param=encoder.layer.5.attention.output.LayerNorm.weight]
+Loading weights:  44%|████▎     | 87/199 [00:00<00:00, 4211.25it/s, Materializing param=encoder.layer.5.attention.output.LayerNorm.weight]
+Loading weights:  44%|████▍     | 88/199 [00:00<00:00, 4229.00it/s, Materializing param=encoder.layer.5.attention.output.dense.bias]      
+Loading weights:  44%|████▍     | 88/199 [00:00<00:00, 4212.93it/s, Materializing param=encoder.layer.5.attention.output.dense.bias]
+Loading weights:  45%|████▍     | 89/199 [00:00<00:00, 4226.55it/s, Materializing param=encoder.layer.5.attention.output.dense.weight]
+Loading weights:  45%|████▍     | 89/199 [00:00<00:00, 4210.29it/s, Materializing param=encoder.layer.5.attention.output.dense.weight]
+Loading weights:  45%|████▌     | 90/199 [00:00<00:00, 4228.56it/s, Materializing param=encoder.layer.5.attention.self.key.bias]      
+Loading weights:  45%|████▌     | 90/199 [00:00<00:00, 4211.24it/s, Materializing param=encoder.layer.5.attention.self.key.bias]
+Loading weights:  46%|████▌     | 91/199 [00:00<00:00, 4228.55it/s, Materializing param=encoder.layer.5.attention.self.key.weight]
+Loading weights:  46%|████▌     | 91/199 [00:00<00:00, 4213.29it/s, Materializing param=encoder.layer.5.attention.self.key.weight]
+Loading weights:  46%|████▌     | 92/199 [00:00<00:00, 4231.05it/s, Materializing param=encoder.layer.5.attention.self.query.bias]
+Loading weights:  46%|████▌     | 92/199 [00:00<00:00, 4215.66it/s, Materializing param=encoder.layer.5.attention.self.query.bias]
+Loading weights:  47%|████▋     | 93/199 [00:00<00:00, 4230.28it/s, Materializing param=encoder.layer.5.attention.self.query.weight]
+Loading weights:  47%|████▋     | 93/199 [00:00<00:00, 4213.97it/s, Materializing param=encoder.layer.5.attention.self.query.weight]
+Loading weights:  47%|████▋     | 94/199 [00:00<00:00, 4230.40it/s, Materializing param=encoder.layer.5.attention.self.value.bias]  
+Loading weights:  47%|████▋     | 94/199 [00:00<00:00, 4215.52it/s, Materializing param=encoder.layer.5.attention.self.value.bias]
+Loading weights:  48%|████▊     | 95/199 [00:00<00:00, 4232.62it/s, Materializing param=encoder.layer.5.attention.self.value.weight]
+Loading weights:  48%|████▊     | 95/199 [00:00<00:00, 4217.79it/s, Materializing param=encoder.layer.5.attention.self.value.weight]
+Loading weights:  48%|████▊     | 96/199 [00:00<00:00, 4234.58it/s, Materializing param=encoder.layer.5.intermediate.dense.bias]    
+Loading weights:  48%|████▊     | 96/199 [00:00<00:00, 4219.75it/s, Materializing param=encoder.layer.5.intermediate.dense.bias]
+Loading weights:  49%|████▊     | 97/199 [00:00<00:00, 4236.45it/s, Materializing param=encoder.layer.5.intermediate.dense.weight]
+Loading weights:  49%|████▊     | 97/199 [00:00<00:00, 4218.88it/s, Materializing param=encoder.layer.5.intermediate.dense.weight]
+Loading weights:  49%|████▉     | 98/199 [00:00<00:00, 4234.53it/s, Materializing param=encoder.layer.5.output.LayerNorm.bias]    
+Loading weights:  49%|████▉     | 98/199 [00:00<00:00, 4220.14it/s, Materializing param=encoder.layer.5.output.LayerNorm.bias]
+Loading weights:  50%|████▉     | 99/199 [00:00<00:00, 4237.19it/s, Materializing param=encoder.layer.5.output.LayerNorm.weight]
+Loading weights:  50%|████▉     | 99/199 [00:00<00:00, 4223.01it/s, Materializing param=encoder.layer.5.output.LayerNorm.weight]
+Loading weights:  50%|█████     | 100/199 [00:00<00:00, 4239.15it/s, Materializing param=encoder.layer.5.output.dense.bias]     
+Loading weights:  50%|█████     | 100/199 [00:00<00:00, 4225.06it/s, Materializing param=encoder.layer.5.output.dense.bias]
+Loading weights:  51%|█████     | 101/199 [00:00<00:00, 4241.42it/s, Materializing param=encoder.layer.5.output.dense.weight]
+Loading weights:  51%|█████     | 101/199 [00:00<00:00, 4227.50it/s, Materializing param=encoder.layer.5.output.dense.weight]
+Loading weights:  51%|█████▏    | 102/199 [00:00<00:00, 4238.56it/s, Materializing param=encoder.layer.6.attention.output.LayerNorm.bias]
+Loading weights:  51%|█████▏    | 102/199 [00:00<00:00, 4223.91it/s, Materializing param=encoder.layer.6.attention.output.LayerNorm.bias]
+Loading weights:  52%|█████▏    | 103/199 [00:00<00:00, 4238.62it/s, Materializing param=encoder.layer.6.attention.output.LayerNorm.weight]
+Loading weights:  52%|█████▏    | 103/199 [00:00<00:00, 4224.70it/s, Materializing param=encoder.layer.6.attention.output.LayerNorm.weight]
+Loading weights:  52%|█████▏    | 104/199 [00:00<00:00, 4239.92it/s, Materializing param=encoder.layer.6.attention.output.dense.bias]      
+Loading weights:  52%|█████▏    | 104/199 [00:00<00:00, 4224.65it/s, Materializing param=encoder.layer.6.attention.output.dense.bias]
+Loading weights:  53%|█████▎    | 105/199 [00:00<00:00, 4238.38it/s, Materializing param=encoder.layer.6.attention.output.dense.weight]
+Loading weights:  53%|█████▎    | 105/199 [00:00<00:00, 4224.64it/s, Materializing param=encoder.layer.6.attention.output.dense.weight]
+Loading weights:  53%|█████▎    | 106/199 [00:00<00:00, 4237.32it/s, Materializing param=encoder.layer.6.attention.self.key.bias]      
+Loading weights:  53%|█████▎    | 106/199 [00:00<00:00, 4222.79it/s, Materializing param=encoder.layer.6.attention.self.key.bias]
+Loading weights:  54%|█████▍    | 107/199 [00:00<00:00, 4236.47it/s, Materializing param=encoder.layer.6.attention.self.key.weight]
+Loading weights:  54%|█████▍    | 107/199 [00:00<00:00, 4223.12it/s, Materializing param=encoder.layer.6.attention.self.key.weight]
+Loading weights:  54%|█████▍    | 108/199 [00:00<00:00, 4237.62it/s, Materializing param=encoder.layer.6.attention.self.query.bias]
+Loading weights:  54%|█████▍    | 108/199 [00:00<00:00, 4224.58it/s, Materializing param=encoder.layer.6.attention.self.query.bias]
+Loading weights:  55%|█████▍    | 109/199 [00:00<00:00, 4239.58it/s, Materializing param=encoder.layer.6.attention.self.query.weight]
+Loading weights:  55%|█████▍    | 109/199 [00:00<00:00, 4226.72it/s, Materializing param=encoder.layer.6.attention.self.query.weight]
+Loading weights:  55%|█████▌    | 110/199 [00:00<00:00, 4239.55it/s, Materializing param=encoder.layer.6.attention.self.value.bias]  
+Loading weights:  55%|█████▌    | 110/199 [00:00<00:00, 4225.46it/s, Materializing param=encoder.layer.6.attention.self.value.bias]
+Loading weights:  56%|█████▌    | 111/199 [00:00<00:00, 4239.37it/s, Materializing param=encoder.layer.6.attention.self.value.weight]
+Loading weights:  56%|█████▌    | 111/199 [00:00<00:00, 4226.63it/s, Materializing param=encoder.layer.6.attention.self.value.weight]
+Loading weights:  56%|█████▋    | 112/199 [00:00<00:00, 4241.11it/s, Materializing param=encoder.layer.6.intermediate.dense.bias]    
+Loading weights:  56%|█████▋    | 112/199 [00:00<00:00, 4228.62it/s, Materializing param=encoder.layer.6.intermediate.dense.bias]
+Loading weights:  57%|█████▋    | 113/199 [00:00<00:00, 4243.42it/s, Materializing param=encoder.layer.6.intermediate.dense.weight]
+Loading weights:  57%|█████▋    | 113/199 [00:00<00:00, 4230.96it/s, Materializing param=encoder.layer.6.intermediate.dense.weight]
+Loading weights:  57%|█████▋    | 114/199 [00:00<00:00, 4245.44it/s, Materializing param=encoder.layer.6.output.LayerNorm.bias]    
+Loading weights:  57%|█████▋    | 114/199 [00:00<00:00, 4233.00it/s, Materializing param=encoder.layer.6.output.LayerNorm.bias]
+Loading weights:  58%|█████▊    | 115/199 [00:00<00:00, 4243.86it/s, Materializing param=encoder.layer.6.output.LayerNorm.weight]
+Loading weights:  58%|█████▊    | 115/199 [00:00<00:00, 4231.62it/s, Materializing param=encoder.layer.6.output.LayerNorm.weight]
+Loading weights:  58%|█████▊    | 116/199 [00:00<00:00, 4245.84it/s, Materializing param=encoder.layer.6.output.dense.bias]      
+Loading weights:  58%|█████▊    | 116/199 [00:00<00:00, 4233.98it/s, Materializing param=encoder.layer.6.output.dense.bias]
+Loading weights:  59%|█████▉    | 117/199 [00:00<00:00, 4248.30it/s, Materializing param=encoder.layer.6.output.dense.weight]
+Loading weights:  59%|█████▉    | 117/199 [00:00<00:00, 4236.52it/s, Materializing param=encoder.layer.6.output.dense.weight]
+Loading weights:  59%|█████▉    | 118/199 [00:00<00:00, 4250.94it/s, Materializing param=encoder.layer.7.attention.output.LayerNorm.bias]
+Loading weights:  59%|█████▉    | 118/199 [00:00<00:00, 4238.88it/s, Materializing param=encoder.layer.7.attention.output.LayerNorm.bias]
+Loading weights:  60%|█████▉    | 119/199 [00:00<00:00, 4248.68it/s, Materializing param=encoder.layer.7.attention.output.LayerNorm.weight]
+Loading weights:  60%|█████▉    | 119/199 [00:00<00:00, 4235.34it/s, Materializing param=encoder.layer.7.attention.output.LayerNorm.weight]
+Loading weights:  60%|██████    | 120/199 [00:00<00:00, 4248.11it/s, Materializing param=encoder.layer.7.attention.output.dense.bias]      
+Loading weights:  60%|██████    | 120/199 [00:00<00:00, 4236.06it/s, Materializing param=encoder.layer.7.attention.output.dense.bias]
+Loading weights:  61%|██████    | 121/199 [00:00<00:00, 4249.19it/s, Materializing param=encoder.layer.7.attention.output.dense.weight]
+Loading weights:  61%|██████    | 121/199 [00:00<00:00, 4237.41it/s, Materializing param=encoder.layer.7.attention.output.dense.weight]
+Loading weights:  61%|██████▏   | 122/199 [00:00<00:00, 4250.32it/s, Materializing param=encoder.layer.7.attention.self.key.bias]      
+Loading weights:  61%|██████▏   | 122/199 [00:00<00:00, 4238.74it/s, Materializing param=encoder.layer.7.attention.self.key.bias]
+Loading weights:  62%|██████▏   | 123/199 [00:00<00:00, 4251.96it/s, Materializing param=encoder.layer.7.attention.self.key.weight]
+Loading weights:  62%|██████▏   | 123/199 [00:00<00:00, 4237.78it/s, Materializing param=encoder.layer.7.attention.self.key.weight]
+Loading weights:  62%|██████▏   | 124/199 [00:00<00:00, 4250.17it/s, Materializing param=encoder.layer.7.attention.self.query.bias]
+Loading weights:  62%|██████▏   | 124/199 [00:00<00:00, 4238.19it/s, Materializing param=encoder.layer.7.attention.self.query.bias]
+Loading weights:  63%|██████▎   | 125/199 [00:00<00:00, 4251.00it/s, Materializing param=encoder.layer.7.attention.self.query.weight]
+Loading weights:  63%|██████▎   | 125/199 [00:00<00:00, 4239.69it/s, Materializing param=encoder.layer.7.attention.self.query.weight]
+Loading weights:  63%|██████▎   | 126/199 [00:00<00:00, 4252.59it/s, Materializing param=encoder.layer.7.attention.self.value.bias]  
+Loading weights:  63%|██████▎   | 126/199 [00:00<00:00, 4241.09it/s, Materializing param=encoder.layer.7.attention.self.value.bias]
+Loading weights:  64%|██████▍   | 127/199 [00:00<00:00, 4253.72it/s, Materializing param=encoder.layer.7.attention.self.value.weight]
+Loading weights:  64%|██████▍   | 127/199 [00:00<00:00, 4241.19it/s, Materializing param=encoder.layer.7.attention.self.value.weight]
+Loading weights:  64%|██████▍   | 128/199 [00:00<00:00, 4252.21it/s, Materializing param=encoder.layer.7.intermediate.dense.bias]    
+Loading weights:  64%|██████▍   | 128/199 [00:00<00:00, 4241.02it/s, Materializing param=encoder.layer.7.intermediate.dense.bias]
+Loading weights:  65%|██████▍   | 129/199 [00:00<00:00, 4253.99it/s, Materializing param=encoder.layer.7.intermediate.dense.weight]
+Loading weights:  65%|██████▍   | 129/199 [00:00<00:00, 4243.12it/s, Materializing param=encoder.layer.7.intermediate.dense.weight]
+Loading weights:  65%|██████▌   | 130/199 [00:00<00:00, 4256.02it/s, Materializing param=encoder.layer.7.output.LayerNorm.bias]    
+Loading weights:  65%|██████▌   | 130/199 [00:00<00:00, 4245.15it/s, Materializing param=encoder.layer.7.output.LayerNorm.bias]
+Loading weights:  66%|██████▌   | 131/199 [00:00<00:00, 4257.88it/s, Materializing param=encoder.layer.7.output.LayerNorm.weight]
+Loading weights:  66%|██████▌   | 131/199 [00:00<00:00, 4247.02it/s, Materializing param=encoder.layer.7.output.LayerNorm.weight]
+Loading weights:  66%|██████▋   | 132/199 [00:00<00:00, 4258.24it/s, Materializing param=encoder.layer.7.output.dense.bias]      
+Loading weights:  66%|██████▋   | 132/199 [00:00<00:00, 4246.84it/s, Materializing param=encoder.layer.7.output.dense.bias]
+Loading weights:  67%|██████▋   | 133/199 [00:00<00:00, 4257.27it/s, Materializing param=encoder.layer.7.output.dense.weight]
+Loading weights:  67%|██████▋   | 133/199 [00:00<00:00, 4246.41it/s, Materializing param=encoder.layer.7.output.dense.weight]
+Loading weights:  67%|██████▋   | 134/199 [00:00<00:00, 4258.82it/s, Materializing param=encoder.layer.8.attention.output.LayerNorm.bias]
+Loading weights:  67%|██████▋   | 134/199 [00:00<00:00, 4248.10it/s, Materializing param=encoder.layer.8.attention.output.LayerNorm.bias]
+Loading weights:  68%|██████▊   | 135/199 [00:00<00:00, 4260.20it/s, Materializing param=encoder.layer.8.attention.output.LayerNorm.weight]
+Loading weights:  68%|██████▊   | 135/199 [00:00<00:00, 4249.55it/s, Materializing param=encoder.layer.8.attention.output.LayerNorm.weight]
+Loading weights:  68%|██████▊   | 136/199 [00:00<00:00, 4261.68it/s, Materializing param=encoder.layer.8.attention.output.dense.bias]      
+Loading weights:  68%|██████▊   | 136/199 [00:00<00:00, 4248.79it/s, Materializing param=encoder.layer.8.attention.output.dense.bias]
+Loading weights:  69%|██████▉   | 137/199 [00:00<00:00, 4259.88it/s, Materializing param=encoder.layer.8.attention.output.dense.weight]
+Loading weights:  69%|██████▉   | 137/199 [00:00<00:00, 4249.33it/s, Materializing param=encoder.layer.8.attention.output.dense.weight]
+Loading weights:  69%|██████▉   | 138/199 [00:00<00:00, 4261.19it/s, Materializing param=encoder.layer.8.attention.self.key.bias]      
+Loading weights:  69%|██████▉   | 138/199 [00:00<00:00, 4251.02it/s, Materializing param=encoder.layer.8.attention.self.key.bias]
+Loading weights:  70%|██████▉   | 139/199 [00:00<00:00, 4263.10it/s, Materializing param=encoder.layer.8.attention.self.key.weight]
+Loading weights:  70%|██████▉   | 139/199 [00:00<00:00, 4252.74it/s, Materializing param=encoder.layer.8.attention.self.key.weight]
+Loading weights:  70%|███████   | 140/199 [00:00<00:00, 4264.18it/s, Materializing param=encoder.layer.8.attention.self.query.bias]
+Loading weights:  70%|███████   | 140/199 [00:00<00:00, 4253.95it/s, Materializing param=encoder.layer.8.attention.self.query.bias]
+Loading weights:  71%|███████   | 141/199 [00:00<00:00, 4263.12it/s, Materializing param=encoder.layer.8.attention.self.query.weight]
+Loading weights:  71%|███████   | 141/199 [00:00<00:00, 4252.88it/s, Materializing param=encoder.layer.8.attention.self.query.weight]
+Loading weights:  71%|███████▏  | 142/199 [00:00<00:00, 4264.43it/s, Materializing param=encoder.layer.8.attention.self.value.bias]  
+Loading weights:  71%|███████▏  | 142/199 [00:00<00:00, 4254.31it/s, Materializing param=encoder.layer.8.attention.self.value.bias]
+Loading weights:  72%|███████▏  | 143/199 [00:00<00:00, 4265.84it/s, Materializing param=encoder.layer.8.attention.self.value.weight]
+Loading weights:  72%|███████▏  | 143/199 [00:00<00:00, 4255.91it/s, Materializing param=encoder.layer.8.attention.self.value.weight]
+Loading weights:  72%|███████▏  | 144/199 [00:00<00:00, 4267.32it/s, Materializing param=encoder.layer.8.intermediate.dense.bias]    
+Loading weights:  72%|███████▏  | 144/199 [00:00<00:00, 4257.34it/s, Materializing param=encoder.layer.8.intermediate.dense.bias]
+Loading weights:  73%|███████▎  | 145/199 [00:00<00:00, 4267.20it/s, Materializing param=encoder.layer.8.intermediate.dense.weight]
+Loading weights:  73%|███████▎  | 145/199 [00:00<00:00, 4256.54it/s, Materializing param=encoder.layer.8.intermediate.dense.weight]
+Loading weights:  73%|███████▎  | 146/199 [00:00<00:00, 4267.79it/s, Materializing param=encoder.layer.8.output.LayerNorm.bias]    
+Loading weights:  73%|███████▎  | 146/199 [00:00<00:00, 4256.84it/s, Materializing param=encoder.layer.8.output.LayerNorm.bias]
+Loading weights:  74%|███████▍  | 147/199 [00:00<00:00, 4267.55it/s, Materializing param=encoder.layer.8.output.LayerNorm.weight]
+Loading weights:  74%|███████▍  | 147/199 [00:00<00:00, 4257.79it/s, Materializing param=encoder.layer.8.output.LayerNorm.weight]
+Loading weights:  74%|███████▍  | 148/199 [00:00<00:00, 4269.22it/s, Materializing param=encoder.layer.8.output.dense.bias]      
+Loading weights:  74%|███████▍  | 148/199 [00:00<00:00, 4259.75it/s, Materializing param=encoder.layer.8.output.dense.bias]
+Loading weights:  75%|███████▍  | 149/199 [00:00<00:00, 4271.13it/s, Materializing param=encoder.layer.8.output.dense.weight]
+Loading weights:  75%|███████▍  | 149/199 [00:00<00:00, 4259.95it/s, Materializing param=encoder.layer.8.output.dense.weight]
+Loading weights:  75%|███████▌  | 150/199 [00:00<00:00, 4270.05it/s, Materializing param=encoder.layer.9.attention.output.LayerNorm.bias]
+Loading weights:  75%|███████▌  | 150/199 [00:00<00:00, 4260.40it/s, Materializing param=encoder.layer.9.attention.output.LayerNorm.bias]
+Loading weights:  76%|███████▌  | 151/199 [00:00<00:00, 4271.01it/s, Materializing param=encoder.layer.9.attention.output.LayerNorm.weight]
+Loading weights:  76%|███████▌  | 151/199 [00:00<00:00, 4261.47it/s, Materializing param=encoder.layer.9.attention.output.LayerNorm.weight]
+Loading weights:  76%|███████▋  | 152/199 [00:00<00:00, 4272.27it/s, Materializing param=encoder.layer.9.attention.output.dense.bias]      
+Loading weights:  76%|███████▋  | 152/199 [00:00<00:00, 4262.96it/s, Materializing param=encoder.layer.9.attention.output.dense.bias]
+Loading weights:  77%|███████▋  | 153/199 [00:00<00:00, 4273.49it/s, Materializing param=encoder.layer.9.attention.output.dense.weight]
+Loading weights:  77%|███████▋  | 153/199 [00:00<00:00, 4264.18it/s, Materializing param=encoder.layer.9.attention.output.dense.weight]
+Loading weights:  77%|███████▋  | 154/199 [00:00<00:00, 4272.40it/s, Materializing param=encoder.layer.9.attention.self.key.bias]      
+Loading weights:  77%|███████▋  | 154/199 [00:00<00:00, 4262.93it/s, Materializing param=encoder.layer.9.attention.self.key.bias]
+Loading weights:  78%|███████▊  | 155/199 [00:00<00:00, 4273.26it/s, Materializing param=encoder.layer.9.attention.self.key.weight]
+Loading weights:  78%|███████▊  | 155/199 [00:00<00:00, 4263.96it/s, Materializing param=encoder.layer.9.attention.self.key.weight]
+Loading weights:  78%|███████▊  | 156/199 [00:00<00:00, 4274.48it/s, Materializing param=encoder.layer.9.attention.self.query.bias]
+Loading weights:  78%|███████▊  | 156/199 [00:00<00:00, 4265.42it/s, Materializing param=encoder.layer.9.attention.self.query.bias]
+Loading weights:  79%|███████▉  | 157/199 [00:00<00:00, 4275.87it/s, Materializing param=encoder.layer.9.attention.self.query.weight]
+Loading weights:  79%|███████▉  | 157/199 [00:00<00:00, 4266.87it/s, Materializing param=encoder.layer.9.attention.self.query.weight]
+Loading weights:  79%|███████▉  | 158/199 [00:00<00:00, 4275.84it/s, Materializing param=encoder.layer.9.attention.self.value.bias]  
+Loading weights:  79%|███████▉  | 158/199 [00:00<00:00, 4266.15it/s, Materializing param=encoder.layer.9.attention.self.value.bias]
+Loading weights:  80%|███████▉  | 159/199 [00:00<00:00, 4275.73it/s, Materializing param=encoder.layer.9.attention.self.value.weight]
+Loading weights:  80%|███████▉  | 159/199 [00:00<00:00, 4266.70it/s, Materializing param=encoder.layer.9.attention.self.value.weight]
+Loading weights:  80%|████████  | 160/199 [00:00<00:00, 4276.63it/s, Materializing param=encoder.layer.9.intermediate.dense.bias]    
+Loading weights:  80%|████████  | 160/199 [00:00<00:00, 4266.68it/s, Materializing param=encoder.layer.9.intermediate.dense.bias]
+Loading weights:  81%|████████  | 161/199 [00:00<00:00, 4276.60it/s, Materializing param=encoder.layer.9.intermediate.dense.weight]
+Loading weights:  81%|████████  | 161/199 [00:00<00:00, 4267.76it/s, Materializing param=encoder.layer.9.intermediate.dense.weight]
+Loading weights:  81%|████████▏ | 162/199 [00:00<00:00, 4278.07it/s, Materializing param=encoder.layer.9.output.LayerNorm.bias]    
+Loading weights:  81%|████████▏ | 162/199 [00:00<00:00, 4267.62it/s, Materializing param=encoder.layer.9.output.LayerNorm.bias]
+Loading weights:  82%|████████▏ | 163/199 [00:00<00:00, 4277.12it/s, Materializing param=encoder.layer.9.output.LayerNorm.weight]
+Loading weights:  82%|████████▏ | 163/199 [00:00<00:00, 4268.44it/s, Materializing param=encoder.layer.9.output.LayerNorm.weight]
+Loading weights:  82%|████████▏ | 164/199 [00:00<00:00, 4278.89it/s, Materializing param=encoder.layer.9.output.dense.bias]      
+Loading weights:  82%|████████▏ | 164/199 [00:00<00:00, 4270.42it/s, Materializing param=encoder.layer.9.output.dense.bias]
+Loading weights:  83%|████████▎ | 165/199 [00:00<00:00, 4280.67it/s, Materializing param=encoder.layer.9.output.dense.weight]
+Loading weights:  83%|████████▎ | 165/199 [00:00<00:00, 4272.24it/s, Materializing param=encoder.layer.9.output.dense.weight]
+Loading weights:  83%|████████▎ | 166/199 [00:00<00:00, 4282.40it/s, Materializing param=encoder.layer.10.attention.output.LayerNorm.bias]
+Loading weights:  83%|████████▎ | 166/199 [00:00<00:00, 4273.68it/s, Materializing param=encoder.layer.10.attention.output.LayerNorm.bias]
+Loading weights:  84%|████████▍ | 167/199 [00:00<00:00, 4281.84it/s, Materializing param=encoder.layer.10.attention.output.LayerNorm.weight]
+Loading weights:  84%|████████▍ | 167/199 [00:00<00:00, 4272.36it/s, Materializing param=encoder.layer.10.attention.output.LayerNorm.weight]
+Loading weights:  84%|████████▍ | 168/199 [00:00<00:00, 4281.54it/s, Materializing param=encoder.layer.10.attention.output.dense.bias]      
+Loading weights:  84%|████████▍ | 168/199 [00:00<00:00, 4272.89it/s, Materializing param=encoder.layer.10.attention.output.dense.bias]
+Loading weights:  85%|████████▍ | 169/199 [00:00<00:00, 4282.72it/s, Materializing param=encoder.layer.10.attention.output.dense.weight]
+Loading weights:  85%|████████▍ | 169/199 [00:00<00:00, 4274.28it/s, Materializing param=encoder.layer.10.attention.output.dense.weight]
+Loading weights:  85%|████████▌ | 170/199 [00:00<00:00, 4283.91it/s, Materializing param=encoder.layer.10.attention.self.key.bias]      
+Loading weights:  85%|████████▌ | 170/199 [00:00<00:00, 4275.54it/s, Materializing param=encoder.layer.10.attention.self.key.bias]
+Loading weights:  86%|████████▌ | 171/199 [00:00<00:00, 4285.17it/s, Materializing param=encoder.layer.10.attention.self.key.weight]
+Loading weights:  86%|████████▌ | 171/199 [00:00<00:00, 4274.95it/s, Materializing param=encoder.layer.10.attention.self.key.weight]
+Loading weights:  86%|████████▋ | 172/199 [00:00<00:00, 4283.69it/s, Materializing param=encoder.layer.10.attention.self.query.bias]
+Loading weights:  86%|████████▋ | 172/199 [00:00<00:00, 4275.31it/s, Materializing param=encoder.layer.10.attention.self.query.bias]
+Loading weights:  87%|████████▋ | 173/199 [00:00<00:00, 4284.86it/s, Materializing param=encoder.layer.10.attention.self.query.weight]
+Loading weights:  87%|████████▋ | 173/199 [00:00<00:00, 4276.55it/s, Materializing param=encoder.layer.10.attention.self.query.weight]
+Loading weights:  87%|████████▋ | 174/199 [00:00<00:00, 4284.83it/s, Materializing param=encoder.layer.10.attention.self.value.bias]  
+Loading weights:  87%|████████▋ | 174/199 [00:00<00:00, 4276.49it/s, Materializing param=encoder.layer.10.attention.self.value.bias]
+Loading weights:  88%|████████▊ | 175/199 [00:00<00:00, 4286.05it/s, Materializing param=encoder.layer.10.attention.self.value.weight]
+Loading weights:  88%|████████▊ | 175/199 [00:00<00:00, 4277.98it/s, Materializing param=encoder.layer.10.attention.self.value.weight]
+Loading weights:  88%|████████▊ | 176/199 [00:00<00:00, 4285.14it/s, Materializing param=encoder.layer.10.intermediate.dense.bias]    
+Loading weights:  88%|████████▊ | 176/199 [00:00<00:00, 4276.83it/s, Materializing param=encoder.layer.10.intermediate.dense.bias]
+Loading weights:  89%|████████▉ | 177/199 [00:00<00:00, 4286.23it/s, Materializing param=encoder.layer.10.intermediate.dense.weight]
+Loading weights:  89%|████████▉ | 177/199 [00:00<00:00, 4278.18it/s, Materializing param=encoder.layer.10.intermediate.dense.weight]
+Loading weights:  89%|████████▉ | 178/199 [00:00<00:00, 4287.64it/s, Materializing param=encoder.layer.10.output.LayerNorm.bias]    
+Loading weights:  89%|████████▉ | 178/199 [00:00<00:00, 4279.63it/s, Materializing param=encoder.layer.10.output.LayerNorm.bias]
+Loading weights:  90%|████████▉ | 179/199 [00:00<00:00, 4288.90it/s, Materializing param=encoder.layer.10.output.LayerNorm.weight]
+Loading weights:  90%|████████▉ | 179/199 [00:00<00:00, 4280.83it/s, Materializing param=encoder.layer.10.output.LayerNorm.weight]
+Loading weights:  90%|█████████ | 180/199 [00:00<00:00, 4288.82it/s, Materializing param=encoder.layer.10.output.dense.bias]      
+Loading weights:  90%|█████████ | 180/199 [00:00<00:00, 4280.17it/s, Materializing param=encoder.layer.10.output.dense.bias]
+Loading weights:  91%|█████████ | 181/199 [00:00<00:00, 4288.92it/s, Materializing param=encoder.layer.10.output.dense.weight]
+Loading weights:  91%|█████████ | 181/199 [00:00<00:00, 4281.01it/s, Materializing param=encoder.layer.10.output.dense.weight]
+Loading weights:  91%|█████████▏| 182/199 [00:00<00:00, 4290.25it/s, Materializing param=encoder.layer.11.attention.output.LayerNorm.bias]
+Loading weights:  91%|█████████▏| 182/199 [00:00<00:00, 4282.23it/s, Materializing param=encoder.layer.11.attention.output.LayerNorm.bias]
+Loading weights:  92%|█████████▏| 183/199 [00:00<00:00, 4291.05it/s, Materializing param=encoder.layer.11.attention.output.LayerNorm.weight]
+Loading weights:  92%|█████████▏| 183/199 [00:00<00:00, 4283.15it/s, Materializing param=encoder.layer.11.attention.output.LayerNorm.weight]
+Loading weights:  92%|█████████▏| 184/199 [00:00<00:00, 4292.02it/s, Materializing param=encoder.layer.11.attention.output.dense.bias]      
+Loading weights:  92%|█████████▏| 184/199 [00:00<00:00, 4282.59it/s, Materializing param=encoder.layer.11.attention.output.dense.bias]
+Loading weights:  93%|█████████▎| 185/199 [00:00<00:00, 4290.58it/s, Materializing param=encoder.layer.11.attention.output.dense.weight]
+Loading weights:  93%|█████████▎| 185/199 [00:00<00:00, 4282.52it/s, Materializing param=encoder.layer.11.attention.output.dense.weight]
+Loading weights:  93%|█████████▎| 186/199 [00:00<00:00, 4291.18it/s, Materializing param=encoder.layer.11.attention.self.key.bias]      
+Loading weights:  93%|█████████▎| 186/199 [00:00<00:00, 4283.40it/s, Materializing param=encoder.layer.11.attention.self.key.bias]
+Loading weights:  94%|█████████▍| 187/199 [00:00<00:00, 4292.20it/s, Materializing param=encoder.layer.11.attention.self.key.weight]
+Loading weights:  94%|█████████▍| 187/199 [00:00<00:00, 4283.62it/s, Materializing param=encoder.layer.11.attention.self.key.weight]
+Loading weights:  94%|█████████▍| 188/199 [00:00<00:00, 4291.78it/s, Materializing param=encoder.layer.11.attention.self.query.bias]
+Loading weights:  94%|█████████▍| 188/199 [00:00<00:00, 4284.18it/s, Materializing param=encoder.layer.11.attention.self.query.bias]
+Loading weights:  95%|█████████▍| 189/199 [00:00<00:00, 4291.02it/s, Materializing param=encoder.layer.11.attention.self.query.weight]
+Loading weights:  95%|█████████▍| 189/199 [00:00<00:00, 4283.12it/s, Materializing param=encoder.layer.11.attention.self.query.weight]
+Loading weights:  95%|█████████▌| 190/199 [00:00<00:00, 4291.77it/s, Materializing param=encoder.layer.11.attention.self.value.bias]  
+Loading weights:  95%|█████████▌| 190/199 [00:00<00:00, 4284.11it/s, Materializing param=encoder.layer.11.attention.self.value.bias]
+Loading weights:  96%|█████████▌| 191/199 [00:00<00:00, 4292.47it/s, Materializing param=encoder.layer.11.attention.self.value.weight]
+Loading weights:  96%|█████████▌| 191/199 [00:00<00:00, 4284.85it/s, Materializing param=encoder.layer.11.attention.self.value.weight]
+Loading weights:  96%|█████████▋| 192/199 [00:00<00:00, 4293.25it/s, Materializing param=encoder.layer.11.intermediate.dense.bias]    
+Loading weights:  96%|█████████▋| 192/199 [00:00<00:00, 4285.64it/s, Materializing param=encoder.layer.11.intermediate.dense.bias]
+Loading weights:  97%|█████████▋| 193/199 [00:00<00:00, 4293.18it/s, Materializing param=encoder.layer.11.intermediate.dense.weight]
+Loading weights:  97%|█████████▋| 193/199 [00:00<00:00, 4285.07it/s, Materializing param=encoder.layer.11.intermediate.dense.weight]
+Loading weights:  97%|█████████▋| 194/199 [00:00<00:00, 4293.02it/s, Materializing param=encoder.layer.11.output.LayerNorm.bias]    
+Loading weights:  97%|█████████▋| 194/199 [00:00<00:00, 4285.61it/s, Materializing param=encoder.layer.11.output.LayerNorm.bias]
+Loading weights:  98%|█████████▊| 195/199 [00:00<00:00, 4294.28it/s, Materializing param=encoder.layer.11.output.LayerNorm.weight]
+Loading weights:  98%|█████████▊| 195/199 [00:00<00:00, 4286.95it/s, Materializing param=encoder.layer.11.output.LayerNorm.weight]
+Loading weights:  98%|█████████▊| 196/199 [00:00<00:00, 4295.47it/s, Materializing param=encoder.layer.11.output.dense.bias]      
+Loading weights:  98%|█████████▊| 196/199 [00:00<00:00, 4288.21it/s, Materializing param=encoder.layer.11.output.dense.bias]
+Loading weights:  99%|█████████▉| 197/199 [00:00<00:00, 4296.82it/s, Materializing param=encoder.layer.11.output.dense.weight]
+Loading weights:  99%|█████████▉| 197/199 [00:00<00:00, 4289.63it/s, Materializing param=encoder.layer.11.output.dense.weight]
+Loading weights:  99%|█████████▉| 198/199 [00:00<00:00, 4295.86it/s, Materializing param=pooler.dense.bias]                   
+Loading weights:  99%|█████████▉| 198/199 [00:00<00:00, 4288.74it/s, Materializing param=pooler.dense.bias]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4298.00it/s, Materializing param=pooler.dense.weight]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4291.21it/s, Materializing param=pooler.dense.weight]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4275.19it/s, Materializing param=pooler.dense.weight]
+Using 16bit Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+/media/desk16/zhiwei/miniforge3/envs/Mcxr/lib/python3.12/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+train len: 74936
+val len: 11060
+/media/desk16/zhiwei/miniforge3/envs/Mcxr/lib/python3.12/site-packages/lightning/pytorch/callbacks/model_checkpoint.py:881: Checkpoint directory /media/desk16/zhiwei/paper_code/ahgnn_project/Mcxr/Mcxr/save/mcxr exists and is not empty.
+Restoring states from the checkpoint path at /media/desk16/zhiwei/paper_code/ahgnn_project/Mcxr/Mcxr/save/mcxr/last.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loading `train_dataloader` to estimate number of stepping batches.
+/media/desk16/zhiwei/miniforge3/envs/Mcxr/lib/python3.12/site-packages/lightning/pytorch/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+/media/desk16/zhiwei/miniforge3/envs/Mcxr/lib/python3.12/site-packages/lightning/pytorch/utilities/model_summary/model_summary.py:242: Precision 16-mixed is not supported by the model summary.  Estimated model size in MB will not be accurate. Using 32 bits instead.
+┏━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name          ┃ Type                   ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ backbone      │ McxrModel           │  229 M │ train │     0 │
+│ 1 │ val_ap        │ BinaryAveragePrecision │      0 │ train │     0 │
+│ 2 │ val_auc       │ BinaryAUROC            │      0 │ train │     0 │
+│ 3 │ criterion_cls │ ASL                    │      0 │ train │     0 │
+└───┴───────────────┴────────────────────────┴────────┴───────┴───────┘
+Trainable params: 229 M                                                         
+Non-trainable params: 20.0 K                                                    
+Total params: 229 M                                                             
+Total estimated model params size (MB): 918                                     
+Modules in train mode: 960                                                      
+Modules in eval mode: 228                                                       
+Total FLOPs: 0                                                                  
+Restored all states from the checkpoint at /media/desk16/zhiwei/paper_code/ahgnn_project/Mcxr/Mcxr/save/mcxr/last.ckpt
+Atelectasis_ap: 0.25
+/media/desk16/zhiwei/miniforge3/envs/Mcxr/lib/python3.12/site-packages/torchmetrics/utilities/prints.py:43: UserWarning: No positive samples found in target, recall is undefined. Setting recall to one for all thresholds.
+  warnings.warn(*args, **kwargs)
+/media/desk16/zhiwei/miniforge3/envs/Mcxr/lib/python3.12/site-packages/torchmetrics/utilities/prints.py:43: UserWarning: No positive samples in targets, true positive value should be meaningless. Returning zero tensor in true positive score
+  warnings.warn(*args, **kwargs)
+Calcification of the Aorta_ap: -0.0
+Cardiomegaly_ap: 0.5
+Consolidation_ap: 0.20000000298023224
+Edema_ap: 0.20000000298023224
+Emphysema_ap: -0.0
+Enlarged Cardiomediastinum_ap: 0.1428571492433548
+Fibrosis_ap: -0.0
+Fracture_ap: -0.0
+Hernia_ap: -0.0
+Infiltration_ap: -0.0
+Lung Lesion_ap: -0.0
+Lung Opacity_ap: 0.7000000476837158
+Mass_ap: -0.0
+No Finding_ap: 1.0
+Nodule_ap: -0.0
+Pleural Effusion_ap: 1.0
+Pleural Other_ap: -0.0
+Pleural Thickening_ap: -0.0
+Pneumomediastinum_ap: -0.0
+Pneumonia_ap: 0.44999998807907104
+Pneumoperitoneum_ap: -0.0
+Pneumothorax_ap: -0.0
+Subcutaneous Emphysema_ap: -0.0
+Support Devices_ap: 1.0
+Tortuous Aorta_ap: -0.0
+/media/desk16/zhiwei/miniforge3/envs/Mcxr/lib/python3.12/site-packages/lightning/pytorch/loops/fit_loop.py:534: Found 228 module(s) in eval mode at the start of training. This may lead to unexpected behavior during training. If this is intentional, you can ignore this warning.
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11956832/s51879668/b682535b-ee3eeb10-b6e7192a-c4bb0634-feda62fb.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6149191856384277
+Calcification of the Aorta_ap: 0.1658610999584198
+Cardiomegaly_ap: 0.6353007555007935
+Consolidation_ap: 0.20641827583312988
+Edema_ap: 0.563136100769043
+Emphysema_ap: 0.3292854428291321
+Enlarged Cardiomediastinum_ap: 0.152917742729187
+Fibrosis_ap: 0.16827964782714844
+Fracture_ap: 0.2439672350883484
+Hernia_ap: 0.22929614782333374
+Infiltration_ap: 0.07280216366052628
+Lung Lesion_ap: 0.06133733317255974
+Lung Opacity_ap: 0.5986360311508179
+Mass_ap: 0.16794712841510773
+No Finding_ap: 0.4723965525627136
+Nodule_ap: 0.13450926542282104
+Pleural Effusion_ap: 0.8118811249732971
+Pleural Other_ap: 0.06629060953855515
+Pleural Thickening_ap: 0.08804935216903687
+Pneumomediastinum_ap: 0.12880980968475342
+Pneumonia_ap: 0.2976604104042053
+Pneumoperitoneum_ap: 0.024439606815576553
+Pneumothorax_ap: 0.479390412569046
+Subcutaneous Emphysema_ap: 0.5515937805175781
+Support Devices_ap: 0.9215853810310364
+Tortuous Aorta_ap: 0.05892453342676163
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11076033/s59208908/dffc8565-d527626a-a0b27ccf-05ac3258-4bb93319.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p10/p10161042/s55643466/61326718-1de35355-306b2e5d-740cbd9b-35b7b2c5.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6158089637756348
+Calcification of the Aorta_ap: 0.16569694876670837
+Cardiomegaly_ap: 0.637083888053894
+Consolidation_ap: 0.21161141991615295
+Edema_ap: 0.5918327569961548
+Emphysema_ap: 0.32130667567253113
+Enlarged Cardiomediastinum_ap: 0.15353438258171082
+Fibrosis_ap: 0.16737812757492065
+Fracture_ap: 0.33056479692459106
+Hernia_ap: 0.24963560700416565
+Infiltration_ap: 0.4781729280948639
+Lung Lesion_ap: 0.09957683086395264
+Lung Opacity_ap: 0.5989009141921997
+Mass_ap: 0.22793391346931458
+No Finding_ap: 0.5790828466415405
+Nodule_ap: 0.155051589012146
+Pleural Effusion_ap: 0.8121033906936646
+Pleural Other_ap: 0.08950123935937881
+Pleural Thickening_ap: 0.08750736713409424
+Pneumomediastinum_ap: 0.12561623752117157
+Pneumonia_ap: 0.671113133430481
+Pneumoperitoneum_ap: 0.023611053824424744
+Pneumothorax_ap: 0.5773406624794006
+Subcutaneous Emphysema_ap: 0.5457568764686584
+Support Devices_ap: 0.9242962002754211
+Tortuous Aorta_ap: 0.05885148420929909
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14530934/s59563307/0d4ac687-04d85e8d-b53869dc-87f60af3-55151c2e.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p13/p13030360/s57942374/b252988a-77b9f25d-a72bd6f7-ac74d0c1-6a11c0a7.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14851663/s58713762/8d3a63d3-e2ae3f7f-778b72b3-f4267375-9cd9fde2.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p12/p12462675/s57592220/9f9b3198-3cb2d3a6-aaa29c5c-e0fcdda4-8146cbc0.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14451001/s55223082/5344879b-3a53988d-09a5f2c2-f0ebecab-6b65248d.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6151455640792847
+Calcification of the Aorta_ap: 0.17350375652313232
+Cardiomegaly_ap: 0.637519121170044
+Consolidation_ap: 0.2606685161590576
+Edema_ap: 0.7368242740631104
+Emphysema_ap: 0.32335230708122253
+Enlarged Cardiomediastinum_ap: 0.15345919132232666
+Fibrosis_ap: 0.16174668073654175
+Fracture_ap: 0.5927701592445374
+Hernia_ap: 0.30638641119003296
+Infiltration_ap: 0.7473897933959961
+Lung Lesion_ap: 0.4561901390552521
+Lung Opacity_ap: 0.6008076071739197
+Mass_ap: 0.47044122219085693
+No Finding_ap: 0.621820330619812
+Nodule_ap: 0.18840664625167847
+Pleural Effusion_ap: 0.8343760967254639
+Pleural Other_ap: 0.15861575305461884
+Pleural Thickening_ap: 0.09745701402425766
+Pneumomediastinum_ap: 0.13164520263671875
+Pneumonia_ap: 0.7934483885765076
+Pneumoperitoneum_ap: 0.032907940447330475
+Pneumothorax_ap: 0.7806205749511719
+Subcutaneous Emphysema_ap: 0.5291738510131836
+Support Devices_ap: 0.934160590171814
+Tortuous Aorta_ap: 0.06576232612133026
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14968603/s53539297/c9471c56-b39708fb-38e4ac27-75f071f8-4dd9df64.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11538083/s55593107/db26f422-70ad8867-d9872e5f-2d620276-e2d18990.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6151392459869385
+Calcification of the Aorta_ap: 0.19222158193588257
+Cardiomegaly_ap: 0.6447960138320923
+Consolidation_ap: 0.4154908061027527
+Edema_ap: 0.7692590951919556
+Emphysema_ap: 0.3395526707172394
+Enlarged Cardiomediastinum_ap: 0.1564273089170456
+Fibrosis_ap: 0.1534748673439026
+Fracture_ap: 0.6027536392211914
+Hernia_ap: 0.5398771166801453
+Infiltration_ap: 0.7563793659210205
+Lung Lesion_ap: 0.6997503042221069
+Lung Opacity_ap: 0.6046593189239502
+Mass_ap: 0.5763708353042603
+No Finding_ap: 0.6334320306777954
+Nodule_ap: 0.23246660828590393
+Pleural Effusion_ap: 0.8547554016113281
+Pleural Other_ap: 0.16272500157356262
+Pleural Thickening_ap: 0.12270201742649078
+Pneumomediastinum_ap: 0.15139248967170715
+Pneumonia_ap: 0.833935022354126
+Pneumoperitoneum_ap: 0.03579689934849739
+Pneumothorax_ap: 0.816102921962738
+Subcutaneous Emphysema_ap: 0.5202900171279907
+Support Devices_ap: 0.9405370354652405
+Tortuous Aorta_ap: 0.07081010192632675
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11076033/s59208908/dffc8565-d527626a-a0b27ccf-05ac3258-4bb93319.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14530934/s59563307/0d4ac687-04d85e8d-b53869dc-87f60af3-55151c2e.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.617020308971405
+Calcification of the Aorta_ap: 0.1945267617702484
+Cardiomegaly_ap: 0.6492384672164917
+Consolidation_ap: 0.42104339599609375
+Edema_ap: 0.7729165554046631
+Emphysema_ap: 0.3476962447166443
+Enlarged Cardiomediastinum_ap: 0.1617104411125183
+Fibrosis_ap: 0.14847919344902039
+Fracture_ap: 0.6125560998916626
+Hernia_ap: 0.6242491006851196
+Infiltration_ap: 0.7724490761756897
+Lung Lesion_ap: 0.7099042534828186
+Lung Opacity_ap: 0.607619047164917
+Mass_ap: 0.5968852043151855
+No Finding_ap: 0.6427323818206787
+Nodule_ap: 0.263075053691864
+Pleural Effusion_ap: 0.8623024225234985
+Pleural Other_ap: 0.1636783480644226
+Pleural Thickening_ap: 0.13149887323379517
+Pneumomediastinum_ap: 0.24392977356910706
+Pneumonia_ap: 0.8407599925994873
+Pneumoperitoneum_ap: 0.04132438823580742
+Pneumothorax_ap: 0.8265560269355774
+Subcutaneous Emphysema_ap: 0.5257383584976196
+Support Devices_ap: 0.9430890083312988
+Tortuous Aorta_ap: 0.07420259714126587
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14968603/s53539297/c9471c56-b39708fb-38e4ac27-75f071f8-4dd9df64.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11956832/s51879668/b682535b-ee3eeb10-b6e7192a-c4bb0634-feda62fb.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p12/p12462675/s57592220/9f9b3198-3cb2d3a6-aaa29c5c-e0fcdda4-8146cbc0.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6194356679916382
+Calcification of the Aorta_ap: 0.20776239037513733
+Cardiomegaly_ap: 0.6535861492156982
+Consolidation_ap: 0.42646774649620056
+Edema_ap: 0.77509605884552
+Emphysema_ap: 0.3546583652496338
+Enlarged Cardiomediastinum_ap: 0.17270344495773315
+Fibrosis_ap: 0.15601542592048645
+Fracture_ap: 0.6189906597137451
+Hernia_ap: 0.6349020004272461
+Infiltration_ap: 0.7692919969558716
+Lung Lesion_ap: 0.7402111291885376
+Lung Opacity_ap: 0.6174514293670654
+Mass_ap: 0.6099090576171875
+No Finding_ap: 0.6482685804367065
+Nodule_ap: 0.2837028503417969
+Pleural Effusion_ap: 0.8632089495658875
+Pleural Other_ap: 0.1886405497789383
+Pleural Thickening_ap: 0.13080145418643951
+Pneumomediastinum_ap: 0.33165228366851807
+Pneumonia_ap: 0.8432238101959229
+Pneumoperitoneum_ap: 0.05429689586162567
+Pneumothorax_ap: 0.8324072957038879
+Subcutaneous Emphysema_ap: 0.5310084819793701
+Support Devices_ap: 0.9446535110473633
+Tortuous Aorta_ap: 0.07172412425279617
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p10/p10161042/s55643466/61326718-1de35355-306b2e5d-740cbd9b-35b7b2c5.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14451001/s55223082/5344879b-3a53988d-09a5f2c2-f0ebecab-6b65248d.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6240800023078918
+Calcification of the Aorta_ap: 0.21607893705368042
+Cardiomegaly_ap: 0.6581766605377197
+Consolidation_ap: 0.4305371344089508
+Edema_ap: 0.7782796621322632
+Emphysema_ap: 0.3778102695941925
+Enlarged Cardiomediastinum_ap: 0.18873606622219086
+Fibrosis_ap: 0.16086095571517944
+Fracture_ap: 0.6204829812049866
+Hernia_ap: 0.6371772289276123
+Infiltration_ap: 0.7779483795166016
+Lung Lesion_ap: 0.7497822642326355
+Lung Opacity_ap: 0.6271559000015259
+Mass_ap: 0.6154265403747559
+No Finding_ap: 0.661056399345398
+Nodule_ap: 0.29622408747673035
+Pleural Effusion_ap: 0.8648554086685181
+Pleural Other_ap: 0.172087162733078
+Pleural Thickening_ap: 0.117682084441185
+Pneumomediastinum_ap: 0.4640612006187439
+Pneumonia_ap: 0.8450990915298462
+Pneumoperitoneum_ap: 0.0599963441491127
+Pneumothorax_ap: 0.8380979895591736
+Subcutaneous Emphysema_ap: 0.5456210970878601
+Support Devices_ap: 0.9473892450332642
+Tortuous Aorta_ap: 0.08521978557109833
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p13/p13030360/s57942374/b252988a-77b9f25d-a72bd6f7-ac74d0c1-6a11c0a7.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11538083/s55593107/db26f422-70ad8867-d9872e5f-2d620276-e2d18990.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14851663/s58713762/8d3a63d3-e2ae3f7f-778b72b3-f4267375-9cd9fde2.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6295104026794434
+Calcification of the Aorta_ap: 0.21424630284309387
+Cardiomegaly_ap: 0.6608682870864868
+Consolidation_ap: 0.4353344440460205
+Edema_ap: 0.7831319570541382
+Emphysema_ap: 0.39026159048080444
+Enlarged Cardiomediastinum_ap: 0.21436205506324768
+Fibrosis_ap: 0.18527691066265106
+Fracture_ap: 0.6310248970985413
+Hernia_ap: 0.6543056964874268
+Infiltration_ap: 0.8066003322601318
+Lung Lesion_ap: 0.7626569271087646
+Lung Opacity_ap: 0.6343721151351929
+Mass_ap: 0.6228070259094238
+No Finding_ap: 0.6668202877044678
+Nodule_ap: 0.3073233366012573
+Pleural Effusion_ap: 0.8656405210494995
+Pleural Other_ap: 0.15785223245620728
+Pleural Thickening_ap: 0.12153635919094086
+Pneumomediastinum_ap: 0.48830142617225647
+Pneumonia_ap: 0.8470408320426941
+Pneumoperitoneum_ap: 0.09903961420059204
+Pneumothorax_ap: 0.8395422101020813
+Subcutaneous Emphysema_ap: 0.5466614961624146
+Support Devices_ap: 0.9488389492034912
+Tortuous Aorta_ap: 0.10079885274171829
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11538083/s55593107/db26f422-70ad8867-d9872e5f-2d620276-e2d18990.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11956832/s51879668/b682535b-ee3eeb10-b6e7192a-c4bb0634-feda62fb.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p10/p10161042/s55643466/61326718-1de35355-306b2e5d-740cbd9b-35b7b2c5.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p12/p12462675/s57592220/9f9b3198-3cb2d3a6-aaa29c5c-e0fcdda4-8146cbc0.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p11/p11076033/s59208908/dffc8565-d527626a-a0b27ccf-05ac3258-4bb93319.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6353710293769836
+Calcification of the Aorta_ap: 0.21248753368854523
+Cardiomegaly_ap: 0.6622172594070435
+Consolidation_ap: 0.4395720064640045
+Edema_ap: 0.7849223613739014
+Emphysema_ap: 0.4034508466720581
+Enlarged Cardiomediastinum_ap: 0.23433977365493774
+Fibrosis_ap: 0.20662373304367065
+Fracture_ap: 0.6342282295227051
+Hernia_ap: 0.6547327041625977
+Infiltration_ap: 0.8564244508743286
+Lung Lesion_ap: 0.7629057168960571
+Lung Opacity_ap: 0.6382980346679688
+Mass_ap: 0.6209601163864136
+No Finding_ap: 0.6719601154327393
+Nodule_ap: 0.30564868450164795
+Pleural Effusion_ap: 0.867050290107727
+Pleural Other_ap: 0.18020647764205933
+Pleural Thickening_ap: 0.12217584252357483
+Pneumomediastinum_ap: 0.524204432964325
+Pneumonia_ap: 0.8487722873687744
+Pneumoperitoneum_ap: 0.14314663410186768
+Pneumothorax_ap: 0.8433208465576172
+Subcutaneous Emphysema_ap: 0.5356878638267517
+Support Devices_ap: 0.9492790699005127
+Tortuous Aorta_ap: 0.12884116172790527
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p13/p13030360/s57942374/b252988a-77b9f25d-a72bd6f7-ac74d0c1-6a11c0a7.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14530934/s59563307/0d4ac687-04d85e8d-b53869dc-87f60af3-55151c2e.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6440171003341675
+Calcification of the Aorta_ap: 0.2097192406654358
+Cardiomegaly_ap: 0.664920449256897
+Consolidation_ap: 0.44752588868141174
+Edema_ap: 0.7875895500183105
+Emphysema_ap: 0.41820573806762695
+Enlarged Cardiomediastinum_ap: 0.2465149462223053
+Fibrosis_ap: 0.22309856116771698
+Fracture_ap: 0.635377049446106
+Hernia_ap: 0.6527339816093445
+Infiltration_ap: 0.8835335969924927
+Lung Lesion_ap: 0.7634021043777466
+Lung Opacity_ap: 0.6430962085723877
+Mass_ap: 0.6232708692550659
+No Finding_ap: 0.6780599355697632
+Nodule_ap: 0.311785489320755
+Pleural Effusion_ap: 0.8677830696105957
+Pleural Other_ap: 0.174689382314682
+Pleural Thickening_ap: 0.11324520409107208
+Pneumomediastinum_ap: 0.5326115489006042
+Pneumonia_ap: 0.8519456386566162
+Pneumoperitoneum_ap: 0.1569596379995346
+Pneumothorax_ap: 0.8443594574928284
+Subcutaneous Emphysema_ap: 0.5397173166275024
+Support Devices_ap: 0.9495688676834106
+Tortuous Aorta_ap: 0.13340897858142853
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14851663/s58713762/8d3a63d3-e2ae3f7f-778b72b3-f4267375-9cd9fde2.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.651129424571991
+Calcification of the Aorta_ap: 0.22690492868423462
+Cardiomegaly_ap: 0.6666876673698425
+Consolidation_ap: 0.4498787224292755
+Edema_ap: 0.7882886528968811
+Emphysema_ap: 0.42033451795578003
+Enlarged Cardiomediastinum_ap: 0.25195640325546265
+Fibrosis_ap: 0.2401653528213501
+Fracture_ap: 0.6373100280761719
+Hernia_ap: 0.6513777375221252
+Infiltration_ap: 0.8861851692199707
+Lung Lesion_ap: 0.7643291354179382
+Lung Opacity_ap: 0.6461158990859985
+Mass_ap: 0.6234140396118164
+No Finding_ap: 0.6774664521217346
+Nodule_ap: 0.3204755485057831
+Pleural Effusion_ap: 0.8682096600532532
+Pleural Other_ap: 0.19163808226585388
+Pleural Thickening_ap: 0.11809360235929489
+Pneumomediastinum_ap: 0.5268795490264893
+Pneumonia_ap: 0.8518079519271851
+Pneumoperitoneum_ap: 0.17649371922016144
+Pneumothorax_ap: 0.8449890613555908
+Subcutaneous Emphysema_ap: 0.5447260141372681
+Support Devices_ap: 0.9500495195388794
+Tortuous Aorta_ap: 0.1402549147605896
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14968603/s53539297/c9471c56-b39708fb-38e4ac27-75f071f8-4dd9df64.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14451001/s55223082/5344879b-3a53988d-09a5f2c2-f0ebecab-6b65248d.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+Atelectasis_ap: 0.6584022045135498
+Calcification of the Aorta_ap: 0.2387707531452179
+Cardiomegaly_ap: 0.6673911213874817
+Consolidation_ap: 0.4595029950141907
+Edema_ap: 0.797799289226532
+Emphysema_ap: 0.4360882043838501
+Enlarged Cardiomediastinum_ap: 0.2609075605869293
+Fibrosis_ap: 0.295558899641037
+Fracture_ap: 0.6488133668899536
+Hernia_ap: 0.6594346165657043
+Infiltration_ap: 0.8836029767990112
+Lung Lesion_ap: 0.7728543877601624
+Lung Opacity_ap: 0.649039626121521
+Mass_ap: 0.635477602481842
+No Finding_ap: 0.6816883087158203
+Nodule_ap: 0.3158678412437439
+Pleural Effusion_ap: 0.8711096048355103
+Pleural Other_ap: 0.17783325910568237
+Pleural Thickening_ap: 0.12421579658985138
+Pneumomediastinum_ap: 0.5371162295341492
+Pneumonia_ap: 0.8582862615585327
+Pneumoperitoneum_ap: 0.17078858613967896
+Pneumothorax_ap: 0.8474594950675964
+Subcutaneous Emphysema_ap: 0.544784665107727
+Support Devices_ap: 0.9503767490386963
+Tortuous Aorta_ap: 0.15832842886447906
+Warning: Failed to load image /media/desk16/zhiwei/paper_code/ahgnn_project/physionetJPG/physionet.org/files/mimic-cxr-jpg/2.1.0/files/p14/p14451001/s55223082/5344879b-3a53988d-09a5f2c2-f0ebecab-6b65248d.jpg, skipping. Error: tjDecompress2() failed with error -1 and error string Premature end of JPEG file
+[rank: 0] Received SIGTERM: 15
+Epoch 18/29 ━╸              4227/37468 0:29:55 •       2.44it/s v_num: 22.000   
+                                       3:47:14                  loss: 0.023     
+                                                                val_loss: 0.050 
+                                                                val_ap: 0.550   
+                                                                val_auroc: 0.904
+                                                                val_head_ap:    
+                                                                0.767           
+                                                                val_medium_ap:  
+                                                                0.539           
+                                                                val_tail_ap:    
+                                                                0.348           
+                                                                train_loss:     
+                                                                0.049           

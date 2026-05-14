@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the presence of a soft tissue mass on the frontal chest X-ray (Figure 1a) and confirm its location relative to anatomical landmarks on the lateral chest X-ray (Figure 1b). Next, the agent should compare the size and position of the mass with the normal cardiomediastinal contour and diaphragm silhouette to reason about its anatomical origin. The agent must then synthesize these findings to formulate the most likely diagnosis based on the radiographic appearance and location, considering the clinical history of right shoulder pain and the absence of pulmonary symptoms. Finally, the agent should explain the rationale behind attributing the mass to a pericardial cyst and why this diagnosis fits better than other mediastinal masses or lung pathology.",
+  "question": "Based on the chest X-rays presented in Figure 1a and Figure 1b, which of the following statements best characterizes the findings and supports the diagnosis?\n\nA) A large well-defined soft tissue mass is present in the right lower lung zone, merging with the right heart border on the frontal view and silhouetting the right hemidiaphragm anteriorly on the lateral view, consistent with a pericardial cyst; the mass\u2019s position and shape explain the incidental nature of the patient\u2019s right shoulder pain.\n\nB) The chest X-rays show no evidence of a soft tissue mass; the right cardiophrenic angle is clear on both frontal and lateral views, making a pericardial cyst unlikely and suggesting the shoulder pain has a musculoskeletal origin.\n\nC) A homogeneous soft tissue opacity is seen in the right lower zone on the frontal view, but it is located posteriorly on the lateral view, indicating a posterior mediastinal mass such as a neurogenic tumor rather than a pericardial cyst.\n\nD) The mass is located in the right cardiophrenic angle with clear fat planes separating it from the pericardium and diaphragm, which is characteristic of a bronchogenic cyst rather than a pericardial cyst.\n\nE) The frontal chest X-ray shows a poorly defined opacity at the right heart border with associated lung infiltration; the lateral view confirms the mass is intrapulmonary and likely infectious, ruling out a pericardial cyst.\n\nF) A large cystic lesion is seen in the right upper lung zone, unrelated to the heart border or diaphragm silhouette, which suggests a thymic cyst rather than a pericardial cyst.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The presence of a well-defined mass in the right lower zone merging with the right heart border on the frontal view (Figure 1a) and silhouetting the right hemidiaphragm anteriorly on the lateral view (Figure 1b) directly supports the classification of a pericardial cyst located at the right cardiophrenic angle. The other options either contradict the imaging findings or incorrectly localize the mass, making them inconsistent with the provided X-ray images and clinical context.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 1198,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

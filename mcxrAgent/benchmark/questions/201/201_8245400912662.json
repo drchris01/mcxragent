@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first localize the hyper-transradiant area with vascular attenuation on the chest radiograph (Figure 1). Next, it should compare the vascular markings and lung zones to assess which lung is affected and the extent of oligemia. Then, it should reason about the relationship of these findings to classical signs of acute pulmonary embolism, such as Westermark\u2019s sign (oligemia beyond the occluded vessel). The agent will need to integrate these observations to determine which radiographic sign is most consistent with massive pulmonary embolism and understand why these changes occur, linking the radiological appearance to the physiological impact of embolism (vascular obstruction causing oligemia and hyperlucency). This question requires segmentation or grounding of the abnormal lung zone, classification of vascular attenuation, and reasoning about the pathophysiology underlying these imaging findings.",
+  "question": "Based on Figure 1, which of the following best describes the localization, comparative size, and clinical significance of the radiographic finding in this chest X-ray in a 32-week pregnant patient presenting with collapse?\n\nA) Hyper-transradiant left upper lung zone with marked attenuation of vascular markings indicating oligemia consistent with Westermark sign, suggesting a left-sided pulmonary artery occlusion causing decreased perfusion to the left lung.\n\nB) Hyper-transradiant right upper lung zone with increased vascular markings indicating compensatory hyperemia secondary to left lung infarction.\n\nC) Bilateral diffuse increase in lung lucency with preserved vascular markings suggesting early pulmonary edema rather than embolism.\n\nD) Left lower lung zone consolidation with air bronchograms consistent with Hampton\u2019s hump indicating pulmonary infarction.\n\nE) Normal lung fields with equal vascular markings bilaterally, excluding pulmonary embolism based on this chest radiograph.\n\nF) Right middle lung zone discoid atelectasis causing localized hypertransradiancy and vascular attenuation unrelated to pulmonary embolism.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The question is verifiable by direct observation of the chest radiograph in Figure 1, which shows a hyper-transradiant left upper zone with attenuation of vascular markings. This corresponds to oligemia (Westermark sign) in the left lung, consistent with a left pulmonary arterial obstruction and decreased perfusion typical of massive pulmonary embolism. Other options describe findings not present or inconsistent with the image provided.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 201,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

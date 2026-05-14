@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first perform classification to confirm the presence of hyperlucency and bronchiectasis on the left lung from the chest X-ray (Figure 1a). Then, it should characterize the mass in the anterior mediastinum seen on the lateral chest radiograph (Figure 1b) in terms of location and probable nature. Next, the agent must integrate these findings to reason about the diagnosis of Mac-Leod syndrome with an associated bronchogenic cyst. The reasoning should include understanding the implications of hyperlucency and bronchiectasis as indicators of obstructive pathology and hypoplasia, as well as the significance of a mediastinal mass compressing adjacent structures. This requires multi-step analysis combining classification, characterization, and diagnostic reasoning solely from the chest X-rays.",
+  "question": "Based on the conventional chest radiographs shown in Figures 1a and 1b, which of the following statements best describes the findings and supports the diagnosis of Mac-Leod syndrome associated with a bronchogenic cyst in this 8-year-old patient?\n\nA) Figure 1a demonstrates a hyperlucent right lung with diffuse bronchiectasis, and Figure 1b shows a posterior mediastinal mass consistent with a neurogenic tumor.\n\nB) Figure 1a shows a hyperlucent left lung with localized bronchiectasis in the inferior left lobe, while Figure 1b reveals an anterior mediastinal mass likely representing a bronchogenic cyst compressing adjacent mediastinal structures.\n\nC) Figure 1a reveals a diffuse bilateral hyperlucency without bronchiectasis, and Figure 1b depicts a mediastinal mass with calcifications suggestive of lymphoma.\n\nD) Figure 1a demonstrates a hyperdense left lung with bronchiectasis, and Figure 1b shows a large anterior mediastinal mass consistent with thymoma.\n\nE) Figure 1a shows normal lung lucency with no evidence of bronchiectasis, and Figure 1b reveals a cystic mass in the middle mediastinum unrelated to bronchogenic cysts.\n\nF) Figure 1a displays hyperlucency of the left lung without bronchiectasis, and Figure 1b shows a posterior mediastinal mass compressing the esophagus.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "This question is answerable exclusively by analyzing the chest X-rays in Figures 1a and 1b. Figure 1a clearly shows a hyperlucent left lung with bronchiectasis localized to the inferior left lobe, which supports the diagnosis of Mac-Leod syndrome. Figure 1b confirms the presence of a mass in the anterior mediastinum consistent with a bronchogenic cyst, given its location and characteristics. The other choices confuse laterality, lung density, and mediastinal mass location or suggest differential diagnoses inconsistent with the chest X-ray findings. The agent must classify abnormalities, characterize the mass, and integrate findings to select the best diagnostic statement.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 3359,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

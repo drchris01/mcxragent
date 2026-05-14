@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first use classification tools to confirm presence or absence of key findings on the chest X-rays, such as hyperlucency of the right hemithorax and abnormalities of the ribs and pectoral muscles. Then, it must characterize these findings precisely (e.g., the shape and location of hyperlucency, rib hypoplasia). The agent should correlate these findings with the congenital deformity and musculoskeletal abnormalities described, requiring multi-step reasoning linking radiographic features to Poland\u2019s syndrome diagnosis. It should also reason why these findings support the diagnosis and exclude other differential diagnoses. The question will require synthesis of visual data and clinical reasoning to choose the best treatment approach based on these radiologic features.",
+  "question": "Based on the chest X-ray findings presented in Figures 1 and 2, which combination of the following statements is correct regarding the radiologic features and their clinical implications in this patient with suspected Poland\u2019s syndrome?\n\nA) Figure 1 shows hyperlucency of the right hemithorax consistent with absence of the right pectoralis muscle, while Figure 2 confirms hypoplasia of the underlying ribs; these findings explain the esthetic deformity and support a diagnosis of Poland\u2019s syndrome, which primarily requires surgical reconstruction of the chest wall and hand anomalies.\n\nB) Figure 1 depicts hyperlucency of the right hemithorax due to air bubbles seen within the upper pole of the left kidney, unrelated to the thoracic abnormalities; Figure 2 demonstrates absence of the right pectoralis muscle and rib hypoplasia, confirming Poland\u2019s syndrome and indicating the need for genetic testing given its hereditary nature.\n\nC) Figure 1 reveals hyperlucency of the right hemithorax reflecting air bubbles from a renal abnormality, while Figure 2 shows absence of the right pectoralis muscle with rib hypoplasia; these features confirm Poland\u2019s syndrome and suggest that the primary treatment should focus on managing potential associated malignancies rather than esthetic correction.\n\nD) Figure 1 shows hyperlucency of the right hemithorax due to partial lung collapse, and Figure 2 illustrates hypoplasia of the right ribs without pectoralis muscle absence, which excludes Poland\u2019s syndrome and suggests a diagnosis of post-traumatic chest wall deformity requiring conservative management.\n\nE) Figure 1 demonstrates hyperlucency of the right hemithorax related to absence of the pectoralis muscle, and Figure 2 confirms rib hypoplasia on the same side; these findings correlate with the congenital right thoracic deformity and ipsilateral hand hypoplasia seen in Figure 3, confirming Poland\u2019s syndrome and guiding combined orthopedic and reconstructive treatment.\n\nF) Figure 1 shows hyperlucency of the right hemithorax from air bubbles in the left kidney, while Figure 2 shows normal pectoralis muscles and ribs; these findings exclude Poland\u2019s syndrome and suggest an isolated renal anomaly requiring urological follow-up.",
+  "figures": "[\"Figure 1\", \"Figure 2\", \"Figure 3\"]",
+  "explanation": "The correct answer must integrate the chest X-ray findings of right hemithorax hyperlucency and absence of the right pectoralis muscle with rib hypoplasia, as described in Figures 1 and 2, linking them to the clinical presentation of Poland\u2019s syndrome with ipsilateral hand anomalies (Figure 3). The agent must reason that these congenital musculoskeletal abnormalities explain the esthetic deformity and confirm the diagnosis. The answer should also reflect the clinical implications of these findings, excluding unrelated renal or traumatic causes and emphasizing the appropriate treatment approach.",
+  "answer": "E",
+  "metadata": {
+    "case_id": 957,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

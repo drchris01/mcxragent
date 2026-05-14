@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence and characteristics of pulmonary nodules on the chest radiograph (Figure 1). It should carefully measure or estimate the size of the nodules and note their distribution and margins. Then, the agent needs to compare the nodules\u2019 size and location relative to typical patterns seen in differential diagnoses such as malignancy, sarcoidosis, or tuberculosis, considering the absence of calcifications and lymphadenopathy. Next, the agent should synthesize these imaging features with the clinical history (chest pain, non-productive cough, diabetes) and lab results (normal renal function, negative tuberculin test) to reason towards the diagnosis of necrotizing sarcoid granulomatosis (NSG). Finally, the agent should explain why corticosteroid therapy is appropriate based on the imaging and clinical findings.",
+  "question": "Based on the chest radiograph shown in Figure 1, which of the following statements best characterizes the pulmonary nodules and supports the diagnosis of necrotizing sarcoid granulomatosis (NSG) in this patient with chest pain and non-productive cough?\n\nA) The nodules are solitary, well-circumscribed, predominantly in the upper lung zones, with evidence of central calcification suggesting healed granulomas; this pattern is typical of NSG and excludes malignancy.\n\nB) Multiple, well-defined, non-calcified nodules up to 3 cm in diameter are predominantly located in the lower lung zones; the absence of pleural effusion or lymphadenopathy on the radiograph supports NSG over sarcoidosis or tuberculosis.\n\nC) Diffuse bilateral reticulonodular opacities without distinct nodules, mainly in the middle lung zones, consistent with pulmonary sarcoidosis; this pattern explains the symptoms better than NSG.\n\nD) Large, irregular nodules with spiculated margins in both lungs accompanied by mediastinal lymphadenopathy, indicating malignancy rather than NSG.\n\nE) Presence of multiple cavitary nodules with surrounding consolidation predominantly in the upper lobes, which is typical of pulmonary tuberculosis and inconsistent with NSG.\n\nF) Single large pulmonary mass with homogenous density and smooth borders in the right lower lobe; this finding is characteristic of a benign tumor and rules out NSG.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The correct answer can be verified by direct observation of the chest radiograph (Figure 1), which shows multiple well-defined nodules up to 3 cm in diameter predominantly in the lower lung zones, without calcifications. The absence of pleural effusion or lymphadenopathy on the radiograph supports NSG over other differential diagnoses. The clinical history and negative tuberculin test further support this diagnosis.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 919,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to first classify the presence or absence of key radiographic signs of pulmonary embolism on the chest X-ray (Figure 1), such as hypertransradiancy and attenuation of vascular markings. It should then compare the size or position of the pulmonary vascular markings in the affected left upper zone relative to the contralateral side, considering the Westermark sign (oligemia distal to the occlusion). Next, the agent must integrate these findings with the clinical history of collapse and pregnancy to reason towards the diagnosis of massive pulmonary embolism. The rationale involves understanding how pulmonary embolism affects vascular markings and lung perfusion and how these manifest radiographically. The agent\u2019s tools like classification, segmentation (to delineate vascular markings), and visual question answering will be needed to identify subtle changes and reason about their significance.",
+  "question": "In Figure 1, which of the following best describes the radiographic findings in the left upper lung zone, and what is the most likely clinical diagnosis based on these findings and the patient\u2019s presentation of collapse at 32 weeks gestation?  \nA) Normal vascular markings with no hypertransradiancy; diagnosis unlikely pulmonary embolism  \nB) Hypertransradiant left upper zone with attenuation of vascular markings consistent with Westermark sign; diagnosis of massive pulmonary embolism  \nC) Left upper zone consolidation with air bronchograms indicating pneumonia; diagnosis of infectious pneumonia  \nD) Pleural effusion causing homogenous opacity in left upper zone; diagnosis of parapneumonic effusion  \nE) Enlarged left main pulmonary artery causing mediastinal widening; diagnosis of pulmonary hypertension  \nF) Bilateral diffuse hazy opacities with no focal attenuation; diagnosis of acute respiratory distress syndrome (ARDS)",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest X-ray in Figure 1 shows a hypertransradiant (more lucent) left upper lung zone with attenuation (reduction) of vascular markings, which corresponds to the Westermark sign, a classic but often subtle indicator of pulmonary embolism. Given the clinical context of collapse at 32 weeks pregnancy and the known diagnosis of massive pulmonary embolism, these findings support option B. Other options describe findings not evident in the image or inconsistent with the case\u2019s clinical and radiographic context.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 201,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

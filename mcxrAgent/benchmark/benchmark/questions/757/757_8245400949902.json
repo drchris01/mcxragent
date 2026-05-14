@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first classify the presence and extent of subcutaneous emphysema (Figure 1) and mediastinal emphysema including the exact site of tracheal wall disruption (Figure 2). Next, it must characterize the location and margins of the tracheal interruption, differentiating it from other causes of mediastinal emphysema. The agent should then reason about how these findings correlate with the clinical presentation of retrosternal pain, dyspnea, and crepitation, to confirm the diagnosis of iatrogenic tracheal rupture. The question requires integrating classification, localization, and morphological characterization tools, followed by diagnostic reasoning to select the appropriate treatment approach based on lesion size and location.",
+  "question": "Based on the chest X-rays shown in Figure 1 and Figure 2, which of the following statements best describes the findings, diagnosis, and appropriate management plan for this patient?\n\nA) Figure 1 shows limited subcutaneous emphysema confined to the neck; Figure 2 reveals a large, irregular tracheal wall defect in the anterior trachea with extensive mediastinal emphysema; diagnosis is spontaneous tracheal rupture; conservative management with observation is recommended.\n\nB) Figure 1 demonstrates extensive subcutaneous emphysema extending from the neck to the upper chest; Figure 2 reveals a well-defined right posterior tracheal wall interruption with mediastinal emphysema; diagnosis is iatrogenic tracheal rupture; urgent surgical repair via right thoracotomy is indicated.\n\nC) Figure 1 reveals subcutaneous emphysema limited to the supraclavicular area; Figure 2 shows no evident tracheal wall disruption but diffuse mediastinal air; diagnosis is pneumomediastinum secondary to alveolar rupture; supportive care with oxygen therapy is sufficient.\n\nD) Figure 1 shows diffuse subcutaneous emphysema involving face, neck, and chest wall; Figure 2 shows a small anterior tracheal mucosal tear without full-thickness rupture and minimal mediastinal emphysema; diagnosis is minor tracheal injury; conservative treatment with close monitoring is appropriate.\n\nE) Figure 1 shows no subcutaneous emphysema; Figure 2 demonstrates posterior tracheal wall thickening without disruption; diagnosis is tracheal edema post-intubation; corticosteroid therapy is recommended.\n\nF) Figure 1 shows subcutaneous emphysema limited to the neck; Figure 2 reveals right posterior tracheal wall interruption with associated pneumothorax; diagnosis is iatrogenic tracheal rupture complicated by pneumothorax; immediate chest tube insertion and surgical repair are necessary.",
+  "figures": "[\"Figure 1\", \"Figure 2\"]",
+  "explanation": "The answer is verifiable because Figure 1 explicitly shows subcutaneous emphysema extending to the neck (and possibly chest), and Figure 2 clearly demonstrates mediastinal emphysema with a right posterior tracheal wall interruption, consistent with iatrogenic tracheal rupture. The description of lesion size and location supports the need for surgical repair. The presence or absence of pneumothorax and the extent of emphysema are directly observable in the figures and clinical context.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 757,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

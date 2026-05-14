@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence of indirect signs of tracheal rupture such as pneumomediastinum, pneumopericardium, subcutaneous emphysema, and pneumoperitoneum on the chest X-rays (Figures 1a and 1b). Next, it should compare the extent and distribution of these air collections and emphysema to assess severity and localization. Then, the agent must synthesize these imaging findings to arrive at the diagnosis of blunt tracheal rupture and reason why these findings support this diagnosis rather than other differential diagnoses like isolated pneumothorax or simple contusions. This requires multi-step reasoning using classification, segmentation or grounding to precisely locate air collections, and visual question answering to integrate findings and clinical context.",
+  "question": "Based on the chest X-ray findings in Figures 1a and 1b, which of the following best characterizes the radiologic features supporting the diagnosis of a blunt tracheal rupture in this 61-year-old male patient after a high-speed deceleration traffic accident?\n\nA) Presence of bilateral pulmonary contusions and isolated left-sided pneumothorax without pneumomediastinum or subcutaneous emphysema, indicating lung parenchymal injury only.  \nB) Severe cervical, subcutaneous, and muscular emphysema with pneumopericardium visible on the frontal chest X-ray (Figure 1a), accompanied by anterior pneumomediastinum and pneumoperitoneum clearly separated by the diaphragm on the lateral chest X-ray (Figure 1b), consistent with air leak from a tracheal rupture.  \nC) Moderate subcutaneous emphysema with no evidence of pneumopericardium or pneumoperitoneum, and a mediastinal shift towards the right side, suggesting isolated hemothorax without tracheal injury.  \nD) Widened mediastinum with bilateral pulmonary contusions and absence of subcutaneous emphysema or pneumomediastinum, indicating aortic injury rather than tracheal rupture.  \nE) Presence of right-sided tension pneumothorax with lung collapse and absence of pneumopericardium or subcutaneous emphysema, consistent with isolated bronchial injury distal to the carina.  \nF) Normal chest X-rays with only minimal soft tissue swelling and no air collections, ruling out tracheo-bronchial injury.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The correct answer is verifiable by careful observation of Figures 1a and 1b where severe subcutaneous emphysema, pneumopericardium, anterior pneumomediastinum, and pneumoperitoneum are clearly demonstrated. These findings are indirect signs of tracheal rupture due to air leaking from the airway into these spaces. The question requires classification of findings, comparison of air collections on frontal and lateral views, and reasoning to distinguish tracheal rupture from other differential diagnoses such as isolated pneumothorax, hemothorax, or aortic injury.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 562,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

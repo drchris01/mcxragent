@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the presence of a calcified lesion on the chest X-ray (Figure 1). Next, it needs to precisely measure and compare the size and location of the lesion relative to the chest wall and adjacent anatomical structures. The agent should then reason about the likely diagnosis based on the lesion\u2019s appearance, size, location, and associated findings such as pleural effusion and chest asymmetry. The agent must also integrate clinical reasoning to differentiate this lesion from other possible diagnoses (e.g., malignancy, other masses) by analyzing the calcification pattern and soft tissue components. Finally, the agent should recommend an appropriate treatment or management plan derived from the radiographic findings and clinical context. Tools such as classification, segmentation (to delineate lesion borders), and visual question answering will be essential.",
+  "question": "Based on Figure 1 (Chest X-ray), which of the following statements best characterizes the lesion and supports the most appropriate diagnosis and management plan for this 52-year-old woman with a history of Heimlich manoeuvre?\n\nA) The lesion is a large, well-circumscribed calcified mass measuring approximately 14cm x 8cm in the right lateral chest wall, associated with a small right-sided pleural effusion; these findings, along with chest wall asymmetry, strongly suggest a partially calcified intrathoracic haematoma likely secondary to traumatic injury, warranting conservative management and monitoring.\n\nB) The lesion is a poorly defined, non-calcified soft tissue mass in the right lower lung field with no associated pleural effusion, indicative of a malignant neoplasm requiring urgent biopsy and oncologic referral.\n\nC) The lesion is a small, sharply marginated calcified nodule less than 2cm located centrally in the right middle lung zone, consistent with a healed granuloma, requiring no further intervention.\n\nD) The chest X-ray shows no evidence of a calcified lesion but reveals a large right pleural effusion with mediastinal shift, suggesting a complicated parapneumonic effusion that needs immediate thoracentesis.\n\nE) The lesion is a large homogenous soft tissue mass without calcification occupying the right upper lung zone, suggestive of a lipoma, and the pleural space is clear, indicating no acute complication.\n\nF) The lesion is a diffuse, bilateral patchy calcification involving the lung parenchyma consistent with metastatic pulmonary calcification requiring systemic chemotherapy.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The correct answer (A) is verifiable by direct observation of Figure 1, which shows a large, partially calcified lesion in the right lateral chest wall measuring about 14cm by 8cm, associated with a small right pleural effusion and asymmetry of the right hemithorax. These radiographic features, combined with the clinical context of trauma from the Heimlich manoeuvre, support the diagnosis of a partially calcified intrathoracic haematoma. Other options describe findings or diagnoses inconsistent with the image and clinical scenario.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 6109,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "To accurately answer this question, the agent must first classify whether specific radiographic signs of tracheal abnormality are present on the chest X-ray figures, such as tracheal wall thickening, nodular lesions, or blurring of adjacent spaces. It must then characterize these findings by describing their shape, location, density, and margins to differentiate between a primary tracheal lesion and other possible causes. The agent should integrate these observations with clinical reasoning about the likelihood of tracheal squamous cell carcinoma given the patient\u2019s history and imaging features, and exclude other differential diagnoses. This requires multi-step reasoning combining classification, characterization, grounding the findings to anatomical landmarks, and diagnostic inference.",
+  "question": "Considering the chest X-ray findings in the provided figures and the clinical context of a non-smoker patient with acute dysphonia and history of alcohol abuse, which of the following statements best characterizes the radiographic features and supports the diagnosis of primary tracheal squamous cell carcinoma?\n\nA) Figure 1 shows a well-defined, sharply marginated tracheal nodule with no adjacent tissue involvement, consistent with a benign tracheal polyp.  \nB) Figure 2a and 2b demonstrate an anterolateral tracheal nodule with irregular margins and associated left tracheal wall thickening, suggesting a malignant infiltrative process.  \nC) Figure 3 reveals a smooth, focal endoluminal mass confined to the posterior tracheal wall without evidence of tracheal wall thickening or adjacent tissue invasion, favoring adenoid cystic carcinoma.  \nD) Figure 1 shows clear delineation of the tracheoesophageal interface, excluding invasion of adjacent structures and arguing against malignancy.  \nE) Figures 2a and 3 depict multiple well-circumscribed nodules bilaterally within the lung parenchyma, indicative of metastatic disease rather than primary tracheal tumor.  \nF) Figure 2b shows a homogenous, low-density lesion within the tracheal lumen without enhancement or wall thickening, consistent with an inflammatory pseudotumor.",
+  "figures": "[\"Figure 1\", \"Figure 2a\", \"Figure 2b\", \"Figure 3\"]",
+  "explanation": "The correct answer (B) is verifiable because Figure 2a and 2b clearly show an anterolateral tracheal nodule with irregular margins and associated tracheal wall thickening on the left side, consistent with malignant infiltration. Figure 3 corroborates these findings by displaying contrast-enhanced nodularity and thickening of the left tracheal wall. Figure 1 shows blurring of the space between the trachea and esophagus, which is a sign of local invasion but does not exclude tracheal origin. These imaging features, combined with the clinical history and pathology, support the diagnosis of primary tracheal squamous cell carcinoma.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 6066,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence and progression of lymphadenopathy and parenchymal opacifications by comparing the two chest X-rays (Figure 1a and 1b). It should characterize the distribution, density, and presence of cavitation signs on the right upper lobe. Next, it must diagnose the underlying cause of hemoptysis based solely on these X-ray findings and clinical context, ruling out infectious or malignant causes given the absence of such findings on bronchoscopy and BAL. The reasoning must integrate how changes in lymphadenopathy severity and parenchymal patterns relate to necrotizing sarcoidosis and explain why corticosteroid therapy would lead to improvement. The question challenges the agent to perform classification (findings present/absent), characterization (morphology and distribution), diagnosis (necrotizing sarcoidosis), and reasoning (linking imaging findings to clinical presentation and treatment response).",
+  "question": "Based on the comparison between the chest X-rays in Figure 1a (from 1997) and Figure 1b (at presentation with hemoptysis), which of the following statements most accurately describes the radiological changes and their clinical implications in this 43-year-old patient with known sarcoidosis?\n\nA) Figure 1b shows resolution of the previously noted reticulonodular pattern and absence of lymphadenopathy, indicating remission of sarcoidosis and making infection unlikely as cause of hemoptysis.\n\nB) Figure 1b demonstrates progression to severe bilateral hilar lymphadenopathy with new cavitary lesions in the right upper lobe, consistent with necrotizing sarcoidosis as the cause of hemoptysis, explaining the clinical improvement after corticosteroid therapy.\n\nC) Figure 1b reveals new unilateral right hilar lymphadenopathy and ground-glass opacities without cavitation, suggesting pulmonary tuberculosis as the cause of hemoptysis requiring antimicrobial treatment.\n\nD) Figure 1b shows diffuse bilateral reticulonodular infiltrates with no evidence of lymphadenopathy or cavitation, pointing towards an exacerbation of interstitial lung disease unrelated to sarcoidosis.\n\nE) Figure 1b demonstrates stable lymphadenopathy with increased pleural effusions bilaterally, indicating progression to congestive heart failure as cause of hemoptysis.\n\nF) Figure 1b shows extensive bilateral consolidations with cavitation and calcified lymph nodes, suggesting an opportunistic fungal infection complicating sarcoidosis that requires antifungal therapy.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\", \"Figure 4\"]",
+  "explanation": "The question relies solely on the chest X-rays (Figures 1a and 1b) for classification of lymphadenopathy and parenchymal changes, specifically presence of cavitation in the right upper lobe. The clinical context excludes infection or malignancy by bronchoscopy/BAL, supporting necrotizing sarcoidosis diagnosis. Figure 4 confirms improvement after corticosteroids, reinforcing the interpretation that worsening lymphadenopathy and cavitary consolidation caused hemoptysis and responded to therapy.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 793,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

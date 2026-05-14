@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first detect and localize pulmonary nodules in multiple chest X-rays, comparing size, number, and distribution over time. Then, the agent should classify the presence or absence of pleural effusion and pleural-based masses. Next, it must analyze the relationship between the progression of nodular lesions and pleural abnormalities, including the development of a pleural effusion and a pleural-based mass. Finally, the agent must reason medically about how these radiographic features correlate with the natural history of primary pulmonary nodular AL amyloidosis, including potential complications such as pleural involvement or secondary pleural effusion, and differentiate these from other causes such as malignancy or infection.",
+  "question": "Considering the chest X-rays presented in Figures 1 through 8, which of the following statements best describes the progression and relationship of pulmonary and pleural findings in this patient with primary pulmonary nodular amyloidosis?\n\nA) The nodules remain solitary and stable in size throughout the series, with no pleural effusion or pleural-based masses developing.\n\nB) Bilateral pulmonary nodules progressively increase in number and size, with a subsequent development of a large left-sided pleural effusion and a pleural-based mass, suggesting local amyloid involvement of the pleura.\n\nC) Pulmonary nodules decrease in size over time, coinciding with the resolution of a small pleural effusion seen early in the series.\n\nD) Multiple pulmonary nodules are initially present but are replaced by cavitary lesions and extensive pleural thickening without effusion.\n\nE) Nodular lesions remain stable, but a large right-sided pleural effusion develops in later images without associated pleural-based masses.\n\nF) Bilateral nodular lesions are stable, but hyperlucency of the left lung increases progressively without pleural abnormalities.",
+  "figures": "[\"Figure 1\", \"Figure 2\", \"Figure 3\", \"Figure 4\", \"Figure 5a\", \"Figure 5b\", \"Figure 7\", \"Figure 8\"]",
+  "explanation": "The agent can verify the progressive increase in number and size of bilateral pulmonary nodules from Figures 1 to 4, then identify the development of a large left-sided pleural effusion and pleural-based mass in Figures 5b, 7, and 8. This pattern aligns with local pleural amyloid involvement complicating the pulmonary nodular amyloidosis. The presence and resolution of pleural effusion, along with persistent nodular and pleural masses, are all directly observable in the provided chest X-rays, allowing for unambiguous verification.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 1147,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

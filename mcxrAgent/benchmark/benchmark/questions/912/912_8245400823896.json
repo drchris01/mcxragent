@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify whether cavities with fluid levels are present on the chest radiograph (Figure 1). Next, it should characterize these cavities by their size, wall thickness, and sharp demarcation from normal parenchyma. Then, the agent must reason about how these radiographic features correlate with the diagnosis of intralobar pulmonary sequestration, considering the typical location and appearance described in the clinical context. Finally, it needs to integrate the reasoning to select the correct clinical interpretation and management implication based solely on the chest X-ray findings.",
+  "question": "Based on Figure 1, which of the following best describes the radiographic features and their diagnostic implications for this patient\u2019s pulmonary condition?\n\nA) Multiple thick-walled cavities with poorly defined margins scattered throughout both lungs, suggesting a diffuse infectious process requiring broad-spectrum antibiotics.\n\nB) Large thin-walled cavities with sharp margins and air-fluid levels localized to the left lower lobe, consistent with intralobar pulmonary sequestration, indicating the need for surgical resection.\n\nC) Single large homogeneous opacity without cavitation in the left lower lobe, suggestive of lobar pneumonia treatable with antibiotics alone.\n\nD) Diffuse bilateral reticulonodular infiltrates without cavitation, consistent with interstitial lung disease requiring immunosuppressive therapy.\n\nE) Multiple small nodular opacities with cavitation in the right upper lobe, raising suspicion for active tuberculosis necessitating anti-tuberculous treatment.\n\nF) Normal chest radiograph with no evident abnormalities, indicating no pulmonary pathology.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest radiograph in Figure 1 clearly shows large thin-walled cavities with sharp demarcation localized to the left lower lobe, some containing fluid levels. This is characteristic of intralobar pulmonary sequestration as described in the clinical case, making option B the correct answer. Other options describe findings or locations inconsistent with the radiograph and clinical context.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 912,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

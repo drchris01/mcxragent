@@ -1,0 +1,1607 @@
+nohup: ignoring input
+
+---
+Found 675 cases with X-ray mentions
+---
+
+{'case_id': 16798,
+ 'title': 'A round atelectasis developing a squamous lung cance',
+ 'section': 'Chest imaging',
+ 'age': '79',
+ 'gender': 'male',
+ 'diagnosis': 'Lung cancer',
+ 'history': 'An elderly gentleman of 79 years suffering from diabetes and COPD '
+            'with asbestos exposure and smoking history, and previous '
+            'malignant melanoma from which he had been declared healthy. He '
+            'complains about weight loss and declining wellbeing. He had '
+            'palpable cervical lymph nodes and pain in one rib dorsolateral on '
+            'the right side.',
+ 'image_finding': 'Figure 1 and 2. Chest X-Ray, AP and lateral\n'
+                  'A big rounded tumour in the right lower lobe with '
+                  'cavitation. Calcified pleural plaque bilaterally and '
+                  'findings of COPD.\n'
+                  'Figure 3 and 4. CT Chest with iv contrast\n'
+                  'Subpleural round tumour measuring 8 cm in diameter in the '
+                  'right lower lobe with well-defined borders and parts of low '
+                  'attenuation and cavitation in keeping with necrosis. '
+                  'Pleural involvement with a small amount of right-sided '
+                  'pleural effusion. Enlarged lymph nodes in the right hilum '
+                  'and mediastinum and metastasis with bone destruction in '
+                  'costa X on the right side. Bilateral calcified plaque with '
+                  'distribution suggesting asbestos exposure. Moderate '
+                  'emphysema.\n'
+                  'Figure 5 and 6.\n'
+                  'Papanicolaou staining of cytological material from '
+                  'endobronchial ultrasound-guided fine-needle aspiration '
+                  'showing keratinising squamous cell carcinoma.\n'
+                  'Figure 7, 8 and 9. CT Chest with iv contrast performed '
+                  'three years previously\n'
+                  'A round atelectasis in the right lower lobe where the '
+                  'tumour is present now. It is defined by its subpleural '
+                  'localisation adjacent to thickened pleura, wedge-shaped '
+                  'mass and curvilinear vessels and bronchi entering the mass '
+                  '(“comet sign”).',
+ 'discussion': 'Round atelectasis (RA) also known as folded lung, Blesovsky '
+               'syndrome or atelectatic pseudotumour is a form of chronic '
+               'pleuro-pulmonary disease. It emerges due to pleural disease '
+               'with thickening, usually pleural fibrosis causing adhesions to '
+               'the adjacent lung. The lung is trapped and over time gradually '
+               'folded, probably facilitated by retraction of the pleura [1]. '
+               'There are certain imaging findings such as subpleural '
+               'location, pleural thickening of the adjacent pleura (88%), '
+               'converging bronchovascular markings extending towards the '
+               'hilum, associated ipsilateral pleural fluid (60%), and small '
+               'calcifications (32%), more commonly men (88%) and most often '
+               'found in the lower lobes [1,2]. In a series of 50 patients, '
+               'the follow up stretching to 126 months 88% stayed stable or '
+               'decreased in size (88%) [2]. If up filling the criteria the '
+               'diagnosis of RA is straight forward. Sometimes there is a need '
+               'for verification with a biopsy. On PET it shows increased '
+               'uptake making it difficult to differ from malignancy.\n'
+               'RA is commonly associated with asbestos-related pleural '
+               'disease but has more often other causes such as infections, '
+               'uremic or congestive heart disease pleuritic effusion and '
+               'benign pleural exudates e.g. as in congestive heart disease '
+               '(25% are exudate) or systemic diseases with serositis [3]. '
+               'They can be associated with mesothelioma if asbestos-related. '
+               'Lung cancer can also occur in RA although very rare since '
+               'there are only two reported cases, one of them probably being '
+               'coincidental [4]. It is unknown if RA itself is a risk factor '
+               'for developing lung cancer or if it is coincidental. The '
+               'coexistence is rare [5] and if present other risk factors such '
+               'as smoking and asbestos exposure are more significant [6]. '
+               'Given the rareness, RA as a risk factor itself is not likely. '
+               'Nonetheless, the finding of a RA should always be put in a '
+               'clinical context and preferably followed up. If any diagnostic '
+               'doubt extensive investigation is mandatory. Regarding the '
+               'timeline for the follow up, there are no recommendations.\n'
+               'This patient developed a squamous cell lung carcinoma in a RA. '
+               'Unfortunately, he fell out from the follow up after the first '
+               'chest CT and returned with advanced lung cancer and limited '
+               'treatment options. He passed away within months of the '
+               'diagnosis. This would be the third reported case with lung '
+               'cancer in a RA.',
+ 'differential_diagnosis': 'Lung, cancer, Metastasis, Organising, Pneumonia, '
+                           'Granulomatous, Polyangitis, Infection',
+ 'figures': [{'number': 'Figure 1',
+              'subfigures': [{'number': 'Figure 1',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_1_1.png?itok=LrFzr3h5',
+                              'caption': 'A big rounded tumor in the right '
+                                         'lower lobe with cavitation. '
+                                         'Calcified pleural plaque bilaterally '
+                                         'and findings of COPD.'}]},
+             {'number': 'Figure 2',
+              'subfigures': [{'number': 'Figure 2',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_2_1.png?itok=bei6eoF0',
+                              'caption': 'A big rounded tumor in the right '
+                                         'lower lobe with cavitation. '
+                                         'Calcified pleural plaque bilaterally '
+                                         'and findings of COPD.'}]},
+             {'number': 'Figure 3',
+              'subfigures': [{'number': 'Figure 3',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_3_1.png?itok=ABDowrdZ',
+                              'caption': 'Subpleural round tumor measuring 8 '
+                                         'cm in diameter in the right lower '
+                                         'lobe with well-defined borders and '
+                                         'parts of low attenuation and '
+                                         'cavitation in keeping with necrosis. '
+                                         'Pleural involvement with a small '
+                                         'amount of right sided pleural '
+                                         'effusion. Enlarged lymph nodes in '
+                                         'the right hilum and mediastinum and '
+                                         'a metastasis with bone destruction '
+                                         'in costa X on the right side. '
+                                         'Bilateral calcified plaque with '
+                                         'distribution suggesting asbestos '
+                                         'exposure. Moderate emphysema.'}]},
+             {'number': 'Figure 4',
+              'subfigures': [{'number': 'Figure 4',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_4_1.png?itok=vNk9kye6',
+                              'caption': 'Subpleural round tumor measuring 8 '
+                                         'cm in diameter in the right lower '
+                                         'lobe with well-defined borders and '
+                                         'parts of low attenuation and '
+                                         'cavitation in keeping with necrosis. '
+                                         'Pleural involvement with a small '
+                                         'amount of right sided pleural '
+                                         'effusion. Enlarged lymph nodes in '
+                                         'the right hilum and mediastinum and '
+                                         'a metastasis with bone destruction '
+                                         'in costa X on the right side. '
+                                         'Bilateral calcified plaque with '
+                                         'distribution suggesting asbestos '
+                                         'exposure. Moderate emphysema.'}]},
+             {'number': 'Figure 5',
+              'subfigures': [{'number': 'Figure 5',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_5_1.png?itok=Qj2KuPrP',
+                              'caption': 'Papanicolaou staining of cytological '
+                                         'material from endobronchial '
+                                         'ultrasound-guided fine-needle '
+                                         'aspiration showing keratinizing '
+                                         'squamous cell carcinoma.'}]},
+             {'number': 'Figure 6',
+              'subfigures': [{'number': 'Figure 6',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_6_1.png?itok=9ewQz9Wk',
+                              'caption': 'Papanicolaou staining of cytological '
+                                         'material from endobronchial '
+                                         'ultrasound-guided fine-needle '
+                                         'aspiration showing keratinizing '
+                                         'squamous cell carcinoma.'}]},
+             {'number': 'Figure 7',
+              'subfigures': [{'number': 'Figure 7',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_7_1.png?itok=9KmXiPRv',
+                              'caption': 'A round atelectasis in the right '
+                                         'lower lobe where the tumor is '
+                                         'present now. It is defined by its '
+                                         'subpleural localization adjacent to '
+                                         'thickened pleura, wedge-shaped mass '
+                                         'and curvilinear vessels and bronchi '
+                                         'entering the mass (“comet sign”).'}]},
+             {'number': 'Figure 8',
+              'subfigures': [{'number': 'Figure 8',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_8_1.png?itok=L7Ry6Lhc',
+                              'caption': 'A round atelectasis in the right '
+                                         'lower lobe where the tumor is '
+                                         'present now. It is defined by its '
+                                         'subpleural localization adjacent to '
+                                         'thickened pleura, wedge-shaped mass '
+                                         'and curvilinear vessels and bronchi '
+                                         'entering the mass (“comet sign”).'}]},
+             {'number': 'Figure 9',
+              'subfigures': [{'number': 'Figure 9',
+                              'url': 'https://www.eurorad.org/sites/default/files/styles/figure_image_teaser_large/public/figure_image/2020-06//16798_9_1.png?itok=lm2yzpZF',
+                              'caption': 'A round atelectasis in the right '
+                                         'lower lobe where the tumor is '
+                                         'present now. It is defined by its '
+                                         'subpleural localization adjacent to '
+                                         'thickened pleura, wedge-shaped mass '
+                                         'and curvilinear vessels and bronchi '
+                                         'entering the mass (“comet '
+                                         'sign”).'}]}],
+ 'area_of_interest': ['Oncology', 'Thorax'],
+ 'imaging_technique': ['Conventional radiography', 'CT'],
+ 'link': 'https://www.eurorad.org/case/16798',
+ 'time': '22.06.2020'}
+Processing cases:   0%|          | 0/575 [00:00<?, ?it/s]
+Categories for case 189:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 189:  20%|██        | 1/5 [00:09<00:36,  9.09s/it][A
+Categories for case 189:  40%|████      | 2/5 [00:20<00:31, 10.53s/it][A
+Categories for case 189:  60%|██████    | 3/5 [00:30<00:20, 10.04s/it][A
+Categories for case 189:  80%|████████  | 4/5 [00:39<00:09,  9.60s/it][A
+Categories for case 189: 100%|██████████| 5/5 [00:49<00:00,  9.75s/it][ACategories for case 189: 100%|██████████| 5/5 [00:49<00:00,  9.81s/it]
+Processing cases:   0%|          | 1/575 [00:49<7:49:01, 49.03s/it]
+Categories for case 201:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 201:  20%|██        | 1/5 [00:09<00:36,  9.18s/it][A
+Categories for case 201:  40%|████      | 2/5 [00:16<00:23,  7.80s/it][A
+Categories for case 201:  60%|██████    | 3/5 [00:23<00:15,  7.51s/it][A
+Categories for case 201:  80%|████████  | 4/5 [00:29<00:07,  7.04s/it][A
+Categories for case 201: 100%|██████████| 5/5 [00:38<00:00,  7.88s/it][ACategories for case 201: 100%|██████████| 5/5 [00:38<00:00,  7.77s/it]
+Processing cases:   0%|          | 2/575 [01:27<6:51:10, 43.05s/it]
+Categories for case 528:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 528:  20%|██        | 1/5 [00:09<00:37,  9.39s/it][A
+Categories for case 528:  40%|████      | 2/5 [00:18<00:28,  9.36s/it][A
+Categories for case 528:  60%|██████    | 3/5 [00:29<00:19,  9.81s/it][A
+Categories for case 528:  80%|████████  | 4/5 [00:36<00:08,  8.82s/it][A
+Categories for case 528: 100%|██████████| 5/5 [00:50<00:00, 10.72s/it][ACategories for case 528: 100%|██████████| 5/5 [00:50<00:00, 10.09s/it]
+Processing cases:   1%|          | 3/575 [02:18<7:22:44, 46.44s/it]
+Categories for case 544:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 544:  20%|██        | 1/5 [00:41<02:46, 41.73s/it][A
+Categories for case 544:  40%|████      | 2/5 [00:50<01:07, 22.33s/it][A
+Categories for case 544:  60%|██████    | 3/5 [01:00<00:33, 16.86s/it][A
+Categories for case 544:  80%|████████  | 4/5 [01:11<00:14, 14.53s/it][A
+Categories for case 544: 100%|██████████| 5/5 [01:16<00:00, 11.15s/it][ACategories for case 544: 100%|██████████| 5/5 [01:16<00:00, 15.39s/it]
+Processing cases:   1%|          | 4/575 [03:35<9:16:32, 58.48s/it]
+Categories for case 546:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 546:  20%|██        | 1/5 [00:05<00:21,  5.39s/it][A
+Categories for case 546:  40%|████      | 2/5 [00:19<00:31, 10.53s/it][A
+Categories for case 546:  60%|██████    | 3/5 [00:42<00:32, 16.27s/it][A
+Categories for case 546:  80%|████████  | 4/5 [00:54<00:14, 14.65s/it][A
+Categories for case 546: 100%|██████████| 5/5 [01:05<00:00, 13.40s/it][ACategories for case 546: 100%|██████████| 5/5 [01:05<00:00, 13.19s/it]
+Processing cases:   1%|          | 5/575 [04:41<9:41:12, 61.18s/it]
+Categories for case 547:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 547:  20%|██        | 1/5 [00:09<00:38,  9.63s/it][A
+Categories for case 547:  40%|████      | 2/5 [00:14<00:21,  7.04s/it][A
+Categories for case 547:  60%|██████    | 3/5 [00:20<00:12,  6.36s/it][A
+Categories for case 547:  80%|████████  | 4/5 [00:38<00:10, 10.95s/it][A
+Categories for case 547: 100%|██████████| 5/5 [00:48<00:00, 10.79s/it][ACategories for case 547: 100%|██████████| 5/5 [00:48<00:00,  9.78s/it]
+Processing cases:   1%|          | 6/575 [05:30<9:00:32, 57.00s/it]
+Categories for case 548:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 548:  20%|██        | 1/5 [00:08<00:32,  8.08s/it][A
+Categories for case 548:  40%|████      | 2/5 [00:17<00:26,  8.98s/it][A
+Categories for case 548:  60%|██████    | 3/5 [00:23<00:14,  7.41s/it][A
+Categories for case 548:  80%|████████  | 4/5 [00:30<00:07,  7.22s/it][A
+Categories for case 548: 100%|██████████| 5/5 [00:39<00:00,  8.04s/it][ACategories for case 548: 100%|██████████| 5/5 [00:39<00:00,  7.93s/it]
+Processing cases:   1%|          | 7/575 [06:09<8:05:55, 51.33s/it]
+Categories for case 561:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 561:  20%|██        | 1/5 [00:10<00:43, 10.81s/it][A
+Categories for case 561:  40%|████      | 2/5 [00:21<00:32, 10.89s/it][A
+Categories for case 561:  60%|██████    | 3/5 [00:33<00:22, 11.17s/it][A
+Categories for case 561:  80%|████████  | 4/5 [00:45<00:11, 11.65s/it][A
+Categories for case 561: 100%|██████████| 5/5 [00:50<00:00,  9.35s/it][ACategories for case 561: 100%|██████████| 5/5 [00:50<00:00, 10.18s/it]
+Processing cases:   1%|▏         | 8/575 [07:00<8:03:49, 51.20s/it]
+Categories for case 562:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 562:  20%|██        | 1/5 [00:07<00:31,  7.89s/it][A
+Categories for case 562:  40%|████      | 2/5 [00:20<00:31, 10.64s/it][A
+Categories for case 562:  60%|██████    | 3/5 [00:30<00:20, 10.19s/it][A
+Categories for case 562:  80%|████████  | 4/5 [00:38<00:09,  9.47s/it][A
+Categories for case 562: 100%|██████████| 5/5 [00:49<00:00,  9.89s/it][ACategories for case 562: 100%|██████████| 5/5 [00:49<00:00,  9.82s/it]
+Processing cases:   2%|▏         | 9/575 [07:49<7:56:50, 50.55s/it]
+Categories for case 564:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 564:  20%|██        | 1/5 [00:07<00:31,  7.98s/it][A
+Categories for case 564:  40%|████      | 2/5 [00:14<00:22,  7.36s/it][A
+Categories for case 564:  60%|██████    | 3/5 [00:32<00:23, 11.88s/it][A
+Categories for case 564:  80%|████████  | 4/5 [00:39<00:10, 10.22s/it][A
+Categories for case 564: 100%|██████████| 5/5 [00:51<00:00, 10.92s/it][ACategories for case 564: 100%|██████████| 5/5 [00:51<00:00, 10.40s/it]
+Processing cases:   2%|▏         | 10/575 [08:41<8:00:11, 50.99s/it]
+Categories for case 565:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 565:  20%|██        | 1/5 [00:06<00:27,  6.97s/it][A
+Categories for case 565:  40%|████      | 2/5 [00:15<00:23,  7.97s/it][A
+Categories for case 565:  60%|██████    | 3/5 [00:26<00:18,  9.26s/it][A
+Categories for case 565:  80%|████████  | 4/5 [00:36<00:09,  9.68s/it][A
+Categories for case 565: 100%|██████████| 5/5 [00:51<00:00, 11.41s/it][ACategories for case 565: 100%|██████████| 5/5 [00:51<00:00, 10.25s/it]
+Processing cases:   2%|▏         | 11/575 [09:33<8:00:03, 51.07s/it]
+Categories for case 568:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 568:  20%|██        | 1/5 [00:13<00:53, 13.36s/it][A
+Categories for case 568:  40%|████      | 2/5 [00:20<00:29,  9.88s/it][A
+Categories for case 568:  60%|██████    | 3/5 [00:31<00:20, 10.12s/it][A
+Categories for case 568:  80%|████████  | 4/5 [00:41<00:10, 10.36s/it][A
+Categories for case 568: 100%|██████████| 5/5 [00:53<00:00, 10.89s/it][ACategories for case 568: 100%|██████████| 5/5 [00:53<00:00, 10.75s/it]
+Processing cases:   2%|▏         | 12/575 [10:26<8:06:52, 51.89s/it]
+Categories for case 590:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 590:  20%|██        | 1/5 [00:14<00:56, 14.18s/it][A
+Categories for case 590:  40%|████      | 2/5 [00:27<00:41, 13.81s/it][A
+Categories for case 590:  60%|██████    | 3/5 [00:37<00:24, 12.12s/it][A
+Categories for case 590:  80%|████████  | 4/5 [00:52<00:13, 13.18s/it][A
+Categories for case 590: 100%|██████████| 5/5 [01:00<00:00, 11.14s/it][ACategories for case 590: 100%|██████████| 5/5 [01:00<00:00, 12.04s/it]
+Processing cases:   2%|▏         | 13/575 [11:27<8:29:33, 54.40s/it]
+Categories for case 606:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 606:  20%|██        | 1/5 [00:08<00:32,  8.12s/it][A
+Categories for case 606:  40%|████      | 2/5 [00:16<00:24,  8.04s/it][A
+Categories for case 606:  60%|██████    | 3/5 [00:24<00:16,  8.02s/it][A
+Categories for case 606:  80%|████████  | 4/5 [00:33<00:08,  8.59s/it][A
+Categories for case 606: 100%|██████████| 5/5 [00:43<00:00,  9.14s/it][ACategories for case 606: 100%|██████████| 5/5 [00:43<00:00,  8.74s/it]
+Processing cases:   2%|▏         | 14/575 [12:10<7:58:23, 51.16s/it]
+Categories for case 612:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 612:  20%|██        | 1/5 [00:12<00:48, 12.02s/it][A
+Categories for case 612:  40%|████      | 2/5 [00:31<00:48, 16.29s/it][A
+Categories for case 612:  60%|██████    | 3/5 [00:50<00:35, 17.51s/it][A
+Categories for case 612:  80%|████████  | 4/5 [01:01<00:14, 14.97s/it][A
+Categories for case 612: 100%|██████████| 5/5 [01:10<00:00, 12.95s/it][ACategories for case 612: 100%|██████████| 5/5 [01:10<00:00, 14.14s/it]
+Processing cases:   3%|▎         | 15/575 [13:21<8:52:31, 57.06s/it]
+Categories for case 682:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 682:  20%|██        | 1/5 [00:08<00:33,  8.39s/it][A
+Categories for case 682:  40%|████      | 2/5 [01:07<01:54, 38.18s/it][A
+Categories for case 682:  60%|██████    | 3/5 [01:20<00:53, 26.60s/it][A
+Categories for case 682:  80%|████████  | 4/5 [01:25<00:18, 18.11s/it][A
+Categories for case 682: 100%|██████████| 5/5 [01:37<00:00, 15.90s/it][ACategories for case 682: 100%|██████████| 5/5 [01:37<00:00, 19.46s/it]
+Processing cases:   3%|▎         | 16/575 [14:58<10:44:27, 69.17s/it]
+Categories for case 722:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 722:  20%|██        | 1/5 [00:11<00:44, 11.02s/it][A
+Categories for case 722:  40%|████      | 2/5 [00:21<00:31, 10.65s/it][A
+Categories for case 722:  60%|██████    | 3/5 [01:24<01:09, 34.59s/it][A
+Categories for case 722:  80%|████████  | 4/5 [01:36<00:25, 25.48s/it][A
+Categories for case 722: 100%|██████████| 5/5 [01:42<00:00, 18.77s/it][ACategories for case 722: 100%|██████████| 5/5 [01:42<00:00, 20.58s/it]
+Processing cases:   3%|▎         | 17/575 [16:41<12:17:35, 79.31s/it]
+Categories for case 724:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 724:  20%|██        | 1/5 [00:09<00:36,  9.10s/it][A
+Categories for case 724:  40%|████      | 2/5 [00:26<00:41, 13.84s/it][A
+Categories for case 724:  60%|██████    | 3/5 [00:36<00:24, 12.22s/it][A
+Categories for case 724:  80%|████████  | 4/5 [00:43<00:10, 10.07s/it][A
+Categories for case 724: 100%|██████████| 5/5 [00:50<00:00,  8.98s/it][ACategories for case 724: 100%|██████████| 5/5 [00:50<00:00, 10.07s/it]
+Processing cases:   3%|▎         | 18/575 [17:31<10:55:31, 70.61s/it]
+Categories for case 727:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 727:  20%|██        | 1/5 [00:10<00:42, 10.56s/it][A
+Categories for case 727:  40%|████      | 2/5 [00:21<00:32, 10.77s/it][A
+Categories for case 727:  60%|██████    | 3/5 [00:29<00:19,  9.71s/it][A
+Categories for case 727:  80%|████████  | 4/5 [00:36<00:08,  8.60s/it][A
+Categories for case 727: 100%|██████████| 5/5 [00:47<00:00,  9.17s/it][ACategories for case 727: 100%|██████████| 5/5 [00:47<00:00,  9.40s/it]
+Processing cases:   3%|▎         | 19/575 [18:18<9:48:39, 63.52s/it] 
+Categories for case 734:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 734:  20%|██        | 1/5 [00:08<00:34,  8.64s/it][A
+Categories for case 734:  40%|████      | 2/5 [00:15<00:23,  7.75s/it][A
+Categories for case 734:  60%|██████    | 3/5 [00:25<00:17,  8.73s/it][A
+Categories for case 734:  80%|████████  | 4/5 [00:32<00:07,  7.93s/it][A
+Categories for case 734: 100%|██████████| 5/5 [00:39<00:00,  7.79s/it][ACategories for case 734: 100%|██████████| 5/5 [00:39<00:00,  7.98s/it]
+Processing cases:   3%|▎         | 20/575 [18:58<8:41:58, 56.43s/it]
+Categories for case 740:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 740:  20%|██        | 1/5 [00:08<00:33,  8.42s/it][A
+Categories for case 740:  40%|████      | 2/5 [00:19<00:30, 10.06s/it][A
+Categories for case 740:  60%|██████    | 3/5 [00:30<00:21, 10.59s/it][A
+Categories for case 740:  80%|████████  | 4/5 [00:42<00:11, 11.04s/it][A
+Categories for case 740: 100%|██████████| 5/5 [00:48<00:00,  9.26s/it][ACategories for case 740: 100%|██████████| 5/5 [00:48<00:00,  9.74s/it]
+Processing cases:   4%|▎         | 21/575 [19:47<8:19:34, 54.10s/it]
+Categories for case 757:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 757:  20%|██        | 1/5 [00:09<00:36,  9.08s/it][A
+Categories for case 757:  40%|████      | 2/5 [00:18<00:28,  9.47s/it][A
+Categories for case 757:  60%|██████    | 3/5 [00:31<00:22, 11.15s/it][A
+Categories for case 757:  80%|████████  | 4/5 [00:44<00:11, 11.56s/it][A
+Categories for case 757: 100%|██████████| 5/5 [01:00<00:00, 13.14s/it][ACategories for case 757: 100%|██████████| 5/5 [01:00<00:00, 12.02s/it]
+Processing cases:   4%|▍         | 22/575 [20:47<8:35:15, 55.91s/it]
+Categories for case 766:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 766:  20%|██        | 1/5 [00:07<00:30,  7.60s/it][A
+Categories for case 766:  40%|████      | 2/5 [00:17<00:26,  8.73s/it][A
+Categories for case 766:  60%|██████    | 3/5 [00:25<00:17,  8.79s/it][A
+Categories for case 766:  80%|████████  | 4/5 [00:36<00:09,  9.58s/it][A
+Categories for case 766: 100%|██████████| 5/5 [00:49<00:00, 10.77s/it][ACategories for case 766: 100%|██████████| 5/5 [00:49<00:00,  9.93s/it]
+Processing cases:   4%|▍         | 23/575 [21:37<8:17:05, 54.03s/it]
+Categories for case 793:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 793:  20%|██        | 1/5 [00:14<00:57, 14.48s/it][A
+Categories for case 793:  40%|████      | 2/5 [00:28<00:42, 14.16s/it][A
+Categories for case 793:  60%|██████    | 3/5 [00:44<00:30, 15.01s/it][A
+Categories for case 793:  80%|████████  | 4/5 [00:54<00:12, 12.86s/it][A
+Categories for case 793: 100%|██████████| 5/5 [01:08<00:00, 13.30s/it][ACategories for case 793: 100%|██████████| 5/5 [01:08<00:00, 13.62s/it]
+Processing cases:   4%|▍         | 24/575 [22:45<8:54:56, 58.25s/it]
+Categories for case 794:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 794:  20%|██        | 1/5 [00:15<01:01, 15.30s/it][A
+Categories for case 794:  40%|████      | 2/5 [00:29<00:43, 14.43s/it][A
+Categories for case 794:  60%|██████    | 3/5 [00:42<00:27, 13.93s/it][A
+Categories for case 794:  80%|████████  | 4/5 [00:52<00:12, 12.55s/it][A
+Categories for case 794: 100%|██████████| 5/5 [01:04<00:00, 12.07s/it][ACategories for case 794: 100%|██████████| 5/5 [01:04<00:00, 12.82s/it]
+Processing cases:   4%|▍         | 25/575 [23:49<9:10:04, 60.01s/it]
+Categories for case 795:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 795:  20%|██        | 1/5 [00:20<01:22, 20.55s/it][A
+Categories for case 795:  40%|████      | 2/5 [00:35<00:50, 16.99s/it][A
+Categories for case 795:  60%|██████    | 3/5 [00:52<00:34, 17.14s/it][A
+Categories for case 795:  80%|████████  | 4/5 [01:07<00:16, 16.32s/it][A
+Categories for case 795: 100%|██████████| 5/5 [02:07<00:00, 31.94s/it][ACategories for case 795: 100%|██████████| 5/5 [02:07<00:00, 25.41s/it]
+Processing cases:   5%|▍         | 26/575 [25:56<12:13:09, 80.13s/it]
+Categories for case 797:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 797:  20%|██        | 1/5 [00:10<00:43, 10.87s/it][A
+Categories for case 797:  40%|████      | 2/5 [00:20<00:29,  9.93s/it][A
+Categories for case 797:  60%|██████    | 3/5 [00:29<00:19,  9.68s/it][A
+Categories for case 797:  80%|████████  | 4/5 [00:36<00:08,  8.76s/it][A
+Categories for case 797: 100%|██████████| 5/5 [00:52<00:00, 11.36s/it][ACategories for case 797: 100%|██████████| 5/5 [00:52<00:00, 10.57s/it]
+Processing cases:   5%|▍         | 27/575 [26:49<10:57:01, 71.94s/it]
+Categories for case 806:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 806:  20%|██        | 1/5 [00:11<00:46, 11.59s/it][A
+Categories for case 806:  40%|████      | 2/5 [00:21<00:31, 10.65s/it][A
+Categories for case 806:  60%|██████    | 3/5 [00:31<00:20, 10.41s/it][A
+Categories for case 806:  80%|████████  | 4/5 [00:44<00:11, 11.34s/it][A
+Categories for case 806: 100%|██████████| 5/5 [00:55<00:00, 11.36s/it][ACategories for case 806: 100%|██████████| 5/5 [00:55<00:00, 11.17s/it]
+Processing cases:   5%|▍         | 28/575 [27:45<10:11:52, 67.12s/it]
+Categories for case 813:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 813:  20%|██        | 1/5 [00:08<00:34,  8.58s/it][A
+Categories for case 813:  40%|████      | 2/5 [00:15<00:22,  7.45s/it][A
+Categories for case 813:  60%|██████    | 3/5 [00:23<00:15,  7.74s/it][A
+Categories for case 813:  80%|████████  | 4/5 [00:33<00:08,  8.54s/it][A
+Categories for case 813: 100%|██████████| 5/5 [00:45<00:00, 10.10s/it][ACategories for case 813: 100%|██████████| 5/5 [00:45<00:00,  9.19s/it]
+Processing cases:   5%|▌         | 29/575 [28:31<9:12:59, 60.77s/it] 
+Categories for case 816:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 816:  20%|██        | 1/5 [00:11<00:47, 11.94s/it][A
+Categories for case 816:  40%|████      | 2/5 [00:21<00:32, 10.74s/it][A
+Categories for case 816:  60%|██████    | 3/5 [00:30<00:19,  9.83s/it][A
+Categories for case 816:  80%|████████  | 4/5 [00:42<00:10, 10.71s/it][A
+Categories for case 816: 100%|██████████| 5/5 [00:50<00:00,  9.78s/it][ACategories for case 816: 100%|██████████| 5/5 [00:50<00:00, 10.15s/it]
+Processing cases:   5%|▌         | 30/575 [29:22<8:44:44, 57.77s/it]
+Categories for case 881:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 881:  20%|██        | 1/5 [00:09<00:38,  9.52s/it][A
+Categories for case 881:  40%|████      | 2/5 [00:15<00:23,  7.68s/it][A
+Categories for case 881:  60%|██████    | 3/5 [00:29<00:21, 10.54s/it][A
+Categories for case 881:  80%|████████  | 4/5 [00:40<00:10, 10.42s/it][A
+Categories for case 881: 100%|██████████| 5/5 [00:49<00:00, 10.12s/it][ACategories for case 881: 100%|██████████| 5/5 [00:49<00:00,  9.94s/it]
+Processing cases:   5%|▌         | 31/575 [30:11<8:21:47, 55.34s/it]
+Categories for case 896:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 896:  20%|██        | 1/5 [00:09<00:38,  9.58s/it][A
+Categories for case 896:  40%|████      | 2/5 [00:22<00:35, 11.77s/it][A
+Categories for case 896:  60%|██████    | 3/5 [00:33<00:22, 11.34s/it][A
+Categories for case 896:  80%|████████  | 4/5 [00:45<00:11, 11.39s/it][A
+Categories for case 896: 100%|██████████| 5/5 [00:54<00:00, 10.71s/it][ACategories for case 896: 100%|██████████| 5/5 [00:54<00:00, 10.94s/it]
+Processing cases:   6%|▌         | 32/575 [31:06<8:19:06, 55.15s/it]
+Categories for case 912:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 912:  20%|██        | 1/5 [00:06<00:26,  6.60s/it][A
+Categories for case 912:  40%|████      | 2/5 [00:12<00:19,  6.42s/it][A
+Categories for case 912:  60%|██████    | 3/5 [00:22<00:16,  8.09s/it][A
+Categories for case 912:  80%|████████  | 4/5 [00:31<00:08,  8.38s/it][A
+Categories for case 912: 100%|██████████| 5/5 [00:39<00:00,  8.07s/it][ACategories for case 912: 100%|██████████| 5/5 [00:39<00:00,  7.86s/it]
+Processing cases:   6%|▌         | 33/575 [31:45<7:35:15, 50.40s/it]
+Categories for case 919:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 919:  20%|██        | 1/5 [00:09<00:37,  9.48s/it][A
+Categories for case 919:  40%|████      | 2/5 [00:19<00:29,  9.88s/it][A
+Categories for case 919:  60%|██████    | 3/5 [00:28<00:18,  9.22s/it][A
+Categories for case 919:  80%|████████  | 4/5 [00:43<00:11, 11.70s/it][A
+Categories for case 919: 100%|██████████| 5/5 [00:49<00:00,  9.77s/it][ACategories for case 919: 100%|██████████| 5/5 [00:49<00:00,  9.98s/it]
+Processing cases:   6%|▌         | 34/575 [32:35<7:33:07, 50.25s/it]
+Categories for case 934:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 934:  20%|██        | 1/5 [00:11<00:46, 11.61s/it][A
+Categories for case 934:  40%|████      | 2/5 [00:23<00:35, 11.95s/it][A
+Categories for case 934:  60%|██████    | 3/5 [00:34<00:23, 11.52s/it][A
+Categories for case 934:  80%|████████  | 4/5 [00:42<00:09,  9.83s/it][A
+Categories for case 934: 100%|██████████| 5/5 [00:51<00:00,  9.75s/it][ACategories for case 934: 100%|██████████| 5/5 [00:51<00:00, 10.33s/it]
+Processing cases:   6%|▌         | 35/575 [33:27<7:36:03, 50.67s/it]
+Categories for case 940:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 940:  20%|██        | 1/5 [00:09<00:36,  9.04s/it][A
+Categories for case 940:  40%|████      | 2/5 [00:15<00:23,  7.78s/it][A
+Categories for case 940:  60%|██████    | 3/5 [00:24<00:16,  8.25s/it][A
+Categories for case 940:  80%|████████  | 4/5 [00:35<00:09,  9.04s/it][A
+Categories for case 940: 100%|██████████| 5/5 [00:44<00:00,  9.33s/it][ACategories for case 940: 100%|██████████| 5/5 [00:44<00:00,  8.97s/it]
+Processing cases:   6%|▋         | 36/575 [34:12<7:19:30, 48.93s/it]
+Categories for case 943:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 943:  20%|██        | 1/5 [00:33<02:15, 33.78s/it][A
+Categories for case 943:  40%|████      | 2/5 [00:41<00:55, 18.57s/it][A
+Categories for case 943:  60%|██████    | 3/5 [00:47<00:25, 12.89s/it][A
+Categories for case 943:  80%|████████  | 4/5 [00:52<00:09,  9.83s/it][A
+Categories for case 943: 100%|██████████| 5/5 [01:01<00:00,  9.45s/it][ACategories for case 943: 100%|██████████| 5/5 [01:01<00:00, 12.35s/it]
+Processing cases:   6%|▋         | 37/575 [35:13<7:53:10, 52.77s/it]
+Categories for case 947:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 947:  20%|██        | 1/5 [00:09<00:38,  9.50s/it][A
+Categories for case 947:  40%|████      | 2/5 [00:14<00:21,  7.15s/it][A
+Categories for case 947:  60%|██████    | 3/5 [00:25<00:17,  8.60s/it][A
+Categories for case 947:  80%|████████  | 4/5 [00:34<00:08,  8.65s/it][A
+Categories for case 947: 100%|██████████| 5/5 [00:39<00:00,  7.53s/it][ACategories for case 947: 100%|██████████| 5/5 [00:39<00:00,  7.92s/it]
+Processing cases:   7%|▋         | 38/575 [35:53<7:16:55, 48.82s/it]
+Categories for case 957:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 957:  20%|██        | 1/5 [00:11<00:47, 11.96s/it][A
+Categories for case 957:  40%|████      | 2/5 [00:25<00:37, 12.61s/it][A
+Categories for case 957:  60%|██████    | 3/5 [00:39<00:26, 13.41s/it][A
+Categories for case 957:  80%|████████  | 4/5 [00:51<00:13, 13.03s/it][A
+Categories for case 957: 100%|██████████| 5/5 [01:27<00:00, 21.32s/it][ACategories for case 957: 100%|██████████| 5/5 [01:27<00:00, 17.57s/it]
+Processing cases:   7%|▋         | 39/575 [37:21<9:00:41, 60.53s/it]
+Categories for case 1025:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1025:  20%|██        | 1/5 [00:08<00:34,  8.66s/it][A
+Categories for case 1025:  40%|████      | 2/5 [00:16<00:25,  8.43s/it][A
+Categories for case 1025:  60%|██████    | 3/5 [00:31<00:22, 11.31s/it][A
+Categories for case 1025:  80%|████████  | 4/5 [00:41<00:10, 10.60s/it][A
+Categories for case 1025: 100%|██████████| 5/5 [00:50<00:00, 10.20s/it][ACategories for case 1025: 100%|██████████| 5/5 [00:50<00:00, 10.13s/it]
+Processing cases:   7%|▋         | 40/575 [38:11<8:33:19, 57.57s/it]
+Categories for case 1147:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1147:  20%|██        | 1/5 [00:13<00:54, 13.54s/it][A
+Categories for case 1147:  40%|████      | 2/5 [00:22<00:32, 10.70s/it][A
+Categories for case 1147:  60%|██████    | 3/5 [00:30<00:19,  9.75s/it][A
+Categories for case 1147:  80%|████████  | 4/5 [00:39<00:09,  9.23s/it][A
+Categories for case 1147: 100%|██████████| 5/5 [00:49<00:00,  9.66s/it][ACategories for case 1147: 100%|██████████| 5/5 [00:49<00:00,  9.94s/it]
+Processing cases:   7%|▋         | 41/575 [39:01<8:11:24, 55.21s/it]
+Categories for case 1198:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1198:  20%|██        | 1/5 [00:14<00:58, 14.66s/it][A
+Categories for case 1198:  40%|████      | 2/5 [00:24<00:34, 11.58s/it][A
+Categories for case 1198:  60%|██████    | 3/5 [00:34<00:22, 11.18s/it][A
+Categories for case 1198:  80%|████████  | 4/5 [00:45<00:11, 11.00s/it][A
+Categories for case 1198: 100%|██████████| 5/5 [01:05<00:00, 14.11s/it][ACategories for case 1198: 100%|██████████| 5/5 [01:05<00:00, 13.03s/it]
+Processing cases:   7%|▋         | 42/575 [40:06<8:36:55, 58.19s/it]
+Categories for case 1223:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1223:  20%|██        | 1/5 [00:09<00:38,  9.68s/it][A
+Categories for case 1223:  40%|████      | 2/5 [00:17<00:26,  8.82s/it][A
+Categories for case 1223:  60%|██████    | 3/5 [00:26<00:17,  8.88s/it][A
+Categories for case 1223:  80%|████████  | 4/5 [00:36<00:09,  9.03s/it][A
+Categories for case 1223: 100%|██████████| 5/5 [00:51<00:00, 11.45s/it][ACategories for case 1223: 100%|██████████| 5/5 [00:51<00:00, 10.37s/it]
+Processing cases:   7%|▋         | 43/575 [40:58<8:19:06, 56.29s/it]
+Categories for case 1281:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1281:  20%|██        | 1/5 [00:07<00:30,  7.61s/it][A
+Categories for case 1281:  40%|████      | 2/5 [00:17<00:26,  8.72s/it][A
+Categories for case 1281:  60%|██████    | 3/5 [00:27<00:18,  9.39s/it][A
+Categories for case 1281:  80%|████████  | 4/5 [00:37<00:09,  9.88s/it][A
+Categories for case 1281: 100%|██████████| 5/5 [00:45<00:00,  8.97s/it][ACategories for case 1281: 100%|██████████| 5/5 [00:45<00:00,  9.05s/it]
+Processing cases:   8%|▊         | 44/575 [41:43<7:48:54, 52.98s/it]
+Categories for case 1329:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1329:  20%|██        | 1/5 [00:06<00:24,  6.24s/it][A
+Categories for case 1329:  40%|████      | 2/5 [00:17<00:27,  9.12s/it][A
+Categories for case 1329:  60%|██████    | 3/5 [00:28<00:19,  9.99s/it][A
+Categories for case 1329:  80%|████████  | 4/5 [00:35<00:09,  9.04s/it][A
+Categories for case 1329: 100%|██████████| 5/5 [00:42<00:00,  8.26s/it][ACategories for case 1329: 100%|██████████| 5/5 [00:42<00:00,  8.58s/it]
+Processing cases:   8%|▊         | 45/575 [42:26<7:21:14, 49.95s/it]
+Categories for case 1343:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1343:  20%|██        | 1/5 [00:06<00:26,  6.58s/it][A
+Categories for case 1343:  40%|████      | 2/5 [00:13<00:19,  6.65s/it][A
+Categories for case 1343:  60%|██████    | 3/5 [00:23<00:16,  8.12s/it][A
+Categories for case 1343:  80%|████████  | 4/5 [00:35<00:09,  9.85s/it][A
+Categories for case 1343: 100%|██████████| 5/5 [00:41<00:00,  8.50s/it][ACategories for case 1343: 100%|██████████| 5/5 [00:41<00:00,  8.35s/it]
+Processing cases:   8%|▊         | 46/575 [43:08<6:58:43, 47.49s/it]
+Categories for case 1373:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1373:  20%|██        | 1/5 [00:11<00:46, 11.66s/it][A
+Categories for case 1373:  40%|████      | 2/5 [00:22<00:33, 11.28s/it][A
+Categories for case 1373:  60%|██████    | 3/5 [00:44<00:32, 16.21s/it][A
+Categories for case 1373:  80%|████████  | 4/5 [00:55<00:13, 13.98s/it][A
+Categories for case 1373: 100%|██████████| 5/5 [01:09<00:00, 14.19s/it][ACategories for case 1373: 100%|██████████| 5/5 [01:09<00:00, 13.97s/it]
+Processing cases:   8%|▊         | 47/575 [44:18<7:57:00, 54.21s/it]
+Categories for case 1389:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1389:  20%|██        | 1/5 [00:15<01:00, 15.16s/it][A
+Categories for case 1389:  40%|████      | 2/5 [00:26<00:38, 12.70s/it][A
+Categories for case 1389:  60%|██████    | 3/5 [00:37<00:23, 11.87s/it][A
+Categories for case 1389:  80%|████████  | 4/5 [00:49<00:12, 12.06s/it][A
+Categories for case 1389: 100%|██████████| 5/5 [01:00<00:00, 11.78s/it][ACategories for case 1389: 100%|██████████| 5/5 [01:00<00:00, 12.13s/it]
+Processing cases:   8%|▊         | 48/575 [45:19<8:13:07, 56.14s/it]
+Categories for case 1402:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1402:  20%|██        | 1/5 [00:10<00:40, 10.01s/it][A
+Categories for case 1402:  40%|████      | 2/5 [00:19<00:28,  9.61s/it][A
+Categories for case 1402:  60%|██████    | 3/5 [00:46<00:35, 17.62s/it][A
+Categories for case 1402:  80%|████████  | 4/5 [00:55<00:14, 14.27s/it][A
+Categories for case 1402: 100%|██████████| 5/5 [01:03<00:00, 11.82s/it][ACategories for case 1402: 100%|██████████| 5/5 [01:03<00:00, 12.62s/it]
+Processing cases:   9%|▊         | 49/575 [46:22<8:30:29, 58.23s/it]
+Categories for case 1437:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1437:  20%|██        | 1/5 [00:09<00:37,  9.27s/it][A
+Categories for case 1437:  40%|████      | 2/5 [00:16<00:24,  8.21s/it][A
+Categories for case 1437:  60%|██████    | 3/5 [00:25<00:16,  8.39s/it][A
+Categories for case 1437:  80%|████████  | 4/5 [00:31<00:07,  7.31s/it][A
+Categories for case 1437: 100%|██████████| 5/5 [00:38<00:00,  7.26s/it][ACategories for case 1437: 100%|██████████| 5/5 [00:38<00:00,  7.64s/it]
+Processing cases:   9%|▊         | 50/575 [47:00<7:36:52, 52.21s/it]
+Categories for case 1461:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1461:  20%|██        | 1/5 [00:05<00:22,  5.68s/it][A
+Categories for case 1461:  40%|████      | 2/5 [00:13<00:21,  7.13s/it][A
+Categories for case 1461:  60%|██████    | 3/5 [00:24<00:17,  8.85s/it][A
+Categories for case 1461:  80%|████████  | 4/5 [00:33<00:08,  8.98s/it][A
+Categories for case 1461: 100%|██████████| 5/5 [00:40<00:00,  8.00s/it][ACategories for case 1461: 100%|██████████| 5/5 [00:40<00:00,  8.03s/it]
+Processing cases:   9%|▉         | 51/575 [47:40<7:04:27, 48.60s/it]
+Categories for case 1483:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1483:  20%|██        | 1/5 [00:09<00:38,  9.66s/it][A
+Categories for case 1483:  40%|████      | 2/5 [00:17<00:25,  8.54s/it][A
+Categories for case 1483:  60%|██████    | 3/5 [00:25<00:17,  8.54s/it][A
+Categories for case 1483:  80%|████████  | 4/5 [00:34<00:08,  8.37s/it][A
+Categories for case 1483: 100%|██████████| 5/5 [00:59<00:00, 14.50s/it][ACategories for case 1483: 100%|██████████| 5/5 [00:59<00:00, 11.88s/it]
+Processing cases:   9%|▉         | 52/575 [48:40<7:31:57, 51.85s/it]
+Categories for case 1568:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1568:  20%|██        | 1/5 [00:16<01:07, 16.79s/it][A
+Categories for case 1568:  40%|████      | 2/5 [00:29<00:42, 14.25s/it][A
+Categories for case 1568:  60%|██████    | 3/5 [00:47<00:32, 16.03s/it][A
+Categories for case 1568:  80%|████████  | 4/5 [01:00<00:14, 15.00s/it][A
+Categories for case 1568: 100%|██████████| 5/5 [01:13<00:00, 14.23s/it][ACategories for case 1568: 100%|██████████| 5/5 [01:13<00:00, 14.74s/it]
+Processing cases:   9%|▉         | 53/575 [49:53<8:28:05, 58.40s/it]
+Categories for case 1583:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1583:  20%|██        | 1/5 [00:11<00:44, 11.23s/it][A
+Categories for case 1583:  40%|████      | 2/5 [00:25<00:38, 12.78s/it][A
+Categories for case 1583:  60%|██████    | 3/5 [00:34<00:22, 11.26s/it][A
+Categories for case 1583:  80%|████████  | 4/5 [00:49<00:12, 12.55s/it][A
+Categories for case 1583: 100%|██████████| 5/5 [00:57<00:00, 11.18s/it][ACategories for case 1583: 100%|██████████| 5/5 [00:57<00:00, 11.56s/it]
+Processing cases:   9%|▉         | 54/575 [50:51<8:25:35, 58.23s/it]
+Categories for case 1606:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1606:  20%|██        | 1/5 [00:07<00:30,  7.51s/it][A
+Categories for case 1606:  40%|████      | 2/5 [00:15<00:22,  7.51s/it][A
+Categories for case 1606:  60%|██████    | 3/5 [00:22<00:15,  7.56s/it][A
+Categories for case 1606:  80%|████████  | 4/5 [00:27<00:06,  6.67s/it][A
+Categories for case 1606: 100%|██████████| 5/5 [00:36<00:00,  7.18s/it][ACategories for case 1606: 100%|██████████| 5/5 [00:36<00:00,  7.20s/it]
+Processing cases:  10%|▉         | 55/575 [51:27<7:26:53, 51.56s/it]
+Categories for case 1618:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1618:  20%|██        | 1/5 [00:08<00:35,  8.85s/it][A
+Categories for case 1618:  40%|████      | 2/5 [00:20<00:30, 10.25s/it][A
+Categories for case 1618:  60%|██████    | 3/5 [00:28<00:18,  9.27s/it][A
+Categories for case 1618:  80%|████████  | 4/5 [00:40<00:10, 10.38s/it][A
+Categories for case 1618: 100%|██████████| 5/5 [00:48<00:00,  9.63s/it][ACategories for case 1618: 100%|██████████| 5/5 [00:48<00:00,  9.72s/it]
+Processing cases:  10%|▉         | 56/575 [52:16<7:18:17, 50.67s/it]
+Categories for case 1637:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1637:  20%|██        | 1/5 [00:09<00:38,  9.68s/it][A
+Categories for case 1637:  40%|████      | 2/5 [00:20<00:31, 10.40s/it][A
+Categories for case 1637:  60%|██████    | 3/5 [00:33<00:23, 11.51s/it][A
+Categories for case 1637:  80%|████████  | 4/5 [00:42<00:10, 10.51s/it][A
+Categories for case 1637: 100%|██████████| 5/5 [00:55<00:00, 11.40s/it][ACategories for case 1637: 100%|██████████| 5/5 [00:55<00:00, 11.07s/it]
+Processing cases:  10%|▉         | 57/575 [53:11<7:29:36, 52.08s/it]
+Categories for case 1653:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1653:  20%|██        | 1/5 [00:10<00:42, 10.50s/it][A
+Categories for case 1653:  40%|████      | 2/5 [00:18<00:27,  9.13s/it][A
+Categories for case 1653:  60%|██████    | 3/5 [00:28<00:18,  9.25s/it][A
+Categories for case 1653:  80%|████████  | 4/5 [01:01<00:18, 18.94s/it][A
+Categories for case 1653: 100%|██████████| 5/5 [01:12<00:00, 16.07s/it][ACategories for case 1653: 100%|██████████| 5/5 [01:12<00:00, 14.57s/it]
+Processing cases:  10%|█         | 58/575 [54:24<8:22:24, 58.31s/it]
+Categories for case 1673:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1673:  20%|██        | 1/5 [00:07<00:29,  7.46s/it][A
+Categories for case 1673:  40%|████      | 2/5 [00:15<00:22,  7.57s/it][A
+Categories for case 1673:  60%|██████    | 3/5 [00:27<00:19,  9.79s/it][A
+Categories for case 1673:  80%|████████  | 4/5 [00:37<00:10, 10.05s/it][A
+Categories for case 1673: 100%|██████████| 5/5 [00:49<00:00, 10.58s/it][ACategories for case 1673: 100%|██████████| 5/5 [00:49<00:00,  9.90s/it]
+Processing cases:  10%|█         | 59/575 [55:13<7:58:45, 55.67s/it]
+Categories for case 1676:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1676:  20%|██        | 1/5 [00:12<00:49, 12.43s/it][A
+Categories for case 1676:  40%|████      | 2/5 [00:19<00:27,  9.28s/it][A
+Categories for case 1676:  60%|██████    | 3/5 [00:30<00:19,  9.96s/it][A
+Categories for case 1676:  80%|████████  | 4/5 [00:36<00:08,  8.58s/it][A
+Categories for case 1676: 100%|██████████| 5/5 [00:45<00:00,  8.54s/it][ACategories for case 1676: 100%|██████████| 5/5 [00:45<00:00,  9.04s/it]
+Processing cases:  10%|█         | 60/575 [55:59<7:30:53, 52.53s/it]
+Categories for case 1678:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1678:  20%|██        | 1/5 [00:08<00:33,  8.36s/it][A
+Categories for case 1678:  40%|████      | 2/5 [00:22<00:35, 11.81s/it][A
+Categories for case 1678:  60%|██████    | 3/5 [00:35<00:24, 12.39s/it][A
+Categories for case 1678:  80%|████████  | 4/5 [00:42<00:10, 10.10s/it][A
+Categories for case 1678: 100%|██████████| 5/5 [00:55<00:00, 11.21s/it][ACategories for case 1678: 100%|██████████| 5/5 [00:55<00:00, 11.09s/it]
+Processing cases:  11%|█         | 61/575 [56:54<7:37:28, 53.40s/it]
+Categories for case 1701:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1701:  20%|██        | 1/5 [00:09<00:38,  9.61s/it][A
+Categories for case 1701:  40%|████      | 2/5 [00:19<00:29,  9.81s/it][A
+Categories for case 1701:  60%|██████    | 3/5 [00:34<00:24, 12.08s/it][A
+Categories for case 1701:  80%|████████  | 4/5 [00:40<00:09,  9.85s/it][A
+Categories for case 1701: 100%|██████████| 5/5 [00:49<00:00,  9.60s/it][ACategories for case 1701: 100%|██████████| 5/5 [00:49<00:00,  9.99s/it]
+Processing cases:  11%|█         | 62/575 [57:44<7:27:41, 52.36s/it]
+Categories for case 1720:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1720:  20%|██        | 1/5 [00:07<00:29,  7.28s/it][A
+Categories for case 1720:  40%|████      | 2/5 [00:13<00:19,  6.66s/it][A
+Categories for case 1720:  60%|██████    | 3/5 [00:25<00:18,  9.10s/it][A
+Categories for case 1720:  80%|████████  | 4/5 [00:34<00:09,  9.03s/it][A
+Categories for case 1720: 100%|██████████| 5/5 [00:40<00:00,  7.87s/it][ACategories for case 1720: 100%|██████████| 5/5 [00:40<00:00,  8.05s/it]
+Processing cases:  11%|█         | 63/575 [58:24<6:55:49, 48.73s/it]
+Categories for case 1767:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1767:  20%|██        | 1/5 [00:05<00:20,  5.16s/it][A
+Categories for case 1767:  40%|████      | 2/5 [00:12<00:19,  6.56s/it][A
+Categories for case 1767:  60%|██████    | 3/5 [00:20<00:14,  7.17s/it][A
+Categories for case 1767:  80%|████████  | 4/5 [00:34<00:09,  9.67s/it][A
+Categories for case 1767: 100%|██████████| 5/5 [00:41<00:00,  8.94s/it][ACategories for case 1767: 100%|██████████| 5/5 [00:41<00:00,  8.35s/it]
+Processing cases:  11%|█         | 64/575 [59:06<6:37:11, 46.64s/it]
+Categories for case 1801:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1801:  20%|██        | 1/5 [00:07<00:29,  7.38s/it][A
+Categories for case 1801:  40%|████      | 2/5 [00:19<00:29,  9.89s/it][A
+Categories for case 1801:  60%|██████    | 3/5 [00:33<00:24, 12.05s/it][A
+Categories for case 1801:  80%|████████  | 4/5 [00:42<00:10, 10.70s/it][A
+Categories for case 1801: 100%|██████████| 5/5 [00:59<00:00, 13.10s/it][ACategories for case 1801: 100%|██████████| 5/5 [00:59<00:00, 11.92s/it]
+Processing cases:  11%|█▏        | 65/575 [1:00:06<7:09:32, 50.53s/it]
+Categories for case 1822:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1822:  20%|██        | 1/5 [00:14<00:57, 14.42s/it][A
+Categories for case 1822:  40%|████      | 2/5 [00:20<00:27,  9.22s/it][A
+Categories for case 1822:  60%|██████    | 3/5 [00:25<00:15,  7.74s/it][A
+Categories for case 1822:  80%|████████  | 4/5 [00:35<00:08,  8.38s/it][A
+Categories for case 1822: 100%|██████████| 5/5 [00:46<00:00,  9.31s/it][ACategories for case 1822: 100%|██████████| 5/5 [00:46<00:00,  9.26s/it]
+Processing cases:  11%|█▏        | 66/575 [1:00:52<6:57:54, 49.26s/it]
+Categories for case 1833:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1833:  20%|██        | 1/5 [00:07<00:29,  7.34s/it][A
+Categories for case 1833:  40%|████      | 2/5 [00:12<00:18,  6.32s/it][A
+Categories for case 1833:  60%|██████    | 3/5 [00:24<00:17,  8.80s/it][A
+Categories for case 1833:  80%|████████  | 4/5 [00:37<00:10, 10.26s/it][A
+Categories for case 1833: 100%|██████████| 5/5 [00:45<00:00,  9.60s/it][ACategories for case 1833: 100%|██████████| 5/5 [00:45<00:00,  9.12s/it]
+Processing cases:  12%|█▏        | 67/575 [1:01:37<6:47:51, 48.17s/it]
+Categories for case 1847:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1847:  20%|██        | 1/5 [00:05<00:23,  5.80s/it][A
+Categories for case 1847:  40%|████      | 2/5 [00:12<00:19,  6.57s/it][A
+Categories for case 1847:  60%|██████    | 3/5 [00:21<00:15,  7.63s/it][A
+Categories for case 1847:  80%|████████  | 4/5 [00:28<00:07,  7.25s/it][A
+Categories for case 1847: 100%|██████████| 5/5 [00:34<00:00,  6.65s/it][ACategories for case 1847: 100%|██████████| 5/5 [00:34<00:00,  6.81s/it]
+Processing cases:  12%|█▏        | 68/575 [1:02:12<6:11:18, 43.94s/it]
+Categories for case 1882:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1882:  20%|██        | 1/5 [00:10<00:42, 10.73s/it][A
+Categories for case 1882:  40%|████      | 2/5 [00:19<00:28,  9.65s/it][A
+Categories for case 1882:  60%|██████    | 3/5 [00:27<00:17,  8.68s/it][A
+Categories for case 1882:  80%|████████  | 4/5 [00:32<00:07,  7.55s/it][A
+Categories for case 1882: 100%|██████████| 5/5 [00:43<00:00,  8.77s/it][ACategories for case 1882: 100%|██████████| 5/5 [00:43<00:00,  8.78s/it]
+Processing cases:  12%|█▏        | 69/575 [1:02:55<6:10:27, 43.93s/it]
+Categories for case 1885:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1885:  20%|██        | 1/5 [00:08<00:34,  8.61s/it][A
+Categories for case 1885:  40%|████      | 2/5 [00:16<00:24,  8.14s/it][A
+Categories for case 1885:  60%|██████    | 3/5 [00:23<00:15,  7.71s/it][A
+Categories for case 1885:  80%|████████  | 4/5 [00:30<00:07,  7.26s/it][A
+Categories for case 1885: 100%|██████████| 5/5 [00:38<00:00,  7.65s/it][ACategories for case 1885: 100%|██████████| 5/5 [00:38<00:00,  7.70s/it]
+Processing cases:  12%|█▏        | 70/575 [1:03:34<5:56:03, 42.30s/it]
+Categories for case 1895:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1895:  20%|██        | 1/5 [00:05<00:22,  5.54s/it][A
+Categories for case 1895:  40%|████      | 2/5 [00:12<00:19,  6.50s/it][A
+Categories for case 1895:  60%|██████    | 3/5 [00:21<00:14,  7.41s/it][A
+Categories for case 1895:  80%|████████  | 4/5 [00:27<00:06,  6.91s/it][A
+Categories for case 1895: 100%|██████████| 5/5 [00:34<00:00,  7.12s/it][ACategories for case 1895: 100%|██████████| 5/5 [00:34<00:00,  6.97s/it]
+Processing cases:  12%|█▏        | 71/575 [1:04:09<5:36:31, 40.06s/it]
+Categories for case 1904:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1904:  20%|██        | 1/5 [00:09<00:37,  9.31s/it][A
+Categories for case 1904:  40%|████      | 2/5 [00:17<00:26,  8.76s/it][A
+Categories for case 1904:  60%|██████    | 3/5 [00:26<00:17,  8.77s/it][A
+Categories for case 1904:  80%|████████  | 4/5 [00:33<00:07,  7.99s/it][A
+Categories for case 1904: 100%|██████████| 5/5 [00:39<00:00,  7.45s/it][ACategories for case 1904: 100%|██████████| 5/5 [00:39<00:00,  7.95s/it]
+Processing cases:  13%|█▎        | 72/575 [1:04:49<5:35:04, 39.97s/it]
+Categories for case 1910:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1910:  20%|██        | 1/5 [00:07<00:31,  7.99s/it][A
+Categories for case 1910:  40%|████      | 2/5 [00:16<00:25,  8.36s/it][A
+Categories for case 1910:  60%|██████    | 3/5 [00:24<00:16,  8.14s/it][A
+Categories for case 1910:  80%|████████  | 4/5 [00:33<00:08,  8.32s/it][A
+Categories for case 1910: 100%|██████████| 5/5 [00:42<00:00,  8.60s/it][ACategories for case 1910: 100%|██████████| 5/5 [00:42<00:00,  8.44s/it]
+Processing cases:  13%|█▎        | 73/575 [1:05:31<5:39:57, 40.63s/it]
+Categories for case 1968:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1968:  20%|██        | 1/5 [00:09<00:36,  9.13s/it][A
+Categories for case 1968:  40%|████      | 2/5 [00:19<00:29,  9.92s/it][A
+Categories for case 1968:  60%|██████    | 3/5 [00:27<00:17,  8.96s/it][A
+Categories for case 1968:  80%|████████  | 4/5 [00:39<00:10, 10.31s/it][A
+Categories for case 1968: 100%|██████████| 5/5 [00:51<00:00, 10.71s/it][ACategories for case 1968: 100%|██████████| 5/5 [00:51<00:00, 10.24s/it]
+Processing cases:  13%|█▎        | 74/575 [1:06:22<6:05:48, 43.81s/it]
+Categories for case 1975:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1975:  20%|██        | 1/5 [00:09<00:37,  9.50s/it][A
+Categories for case 1975:  40%|████      | 2/5 [00:16<00:24,  8.26s/it][A
+Categories for case 1975:  60%|██████    | 3/5 [00:52<00:41, 20.97s/it][A
+Categories for case 1975:  80%|████████  | 4/5 [01:01<00:15, 15.91s/it][A
+Categories for case 1975: 100%|██████████| 5/5 [01:08<00:00, 12.78s/it][ACategories for case 1975: 100%|██████████| 5/5 [01:08<00:00, 13.67s/it]
+Processing cases:  13%|█▎        | 75/575 [1:07:30<7:06:27, 51.18s/it]
+Categories for case 1978:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 1978:  20%|██        | 1/5 [00:10<00:42, 10.69s/it][A
+Categories for case 1978:  40%|████      | 2/5 [00:26<00:41, 13.68s/it][A
+Categories for case 1978:  60%|██████    | 3/5 [00:40<00:27, 13.78s/it][A
+Categories for case 1978:  80%|████████  | 4/5 [00:49<00:12, 12.05s/it][A
+Categories for case 1978: 100%|██████████| 5/5 [00:59<00:00, 11.39s/it][ACategories for case 1978: 100%|██████████| 5/5 [00:59<00:00, 11.99s/it]
+Processing cases:  13%|█▎        | 76/575 [1:08:30<7:27:33, 53.82s/it]
+Categories for case 2006:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2006:  20%|██        | 1/5 [00:13<00:52, 13.20s/it][A
+Categories for case 2006:  40%|████      | 2/5 [00:20<00:29,  9.89s/it][A
+Categories for case 2006:  60%|██████    | 3/5 [00:33<00:21, 10.98s/it][A
+Categories for case 2006:  80%|████████  | 4/5 [00:44<00:10, 10.98s/it][A
+Categories for case 2006: 100%|██████████| 5/5 [00:52<00:00, 10.10s/it][ACategories for case 2006: 100%|██████████| 5/5 [00:52<00:00, 10.51s/it]
+Processing cases:  13%|█▎        | 77/575 [1:09:23<7:23:34, 53.44s/it]
+Categories for case 2024:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2024:  20%|██        | 1/5 [00:07<00:28,  7.14s/it][A
+Categories for case 2024:  40%|████      | 2/5 [00:15<00:22,  7.64s/it][A
+Categories for case 2024:  60%|██████    | 3/5 [00:24<00:16,  8.43s/it][A
+Categories for case 2024:  80%|████████  | 4/5 [00:33<00:08,  8.48s/it][A
+Categories for case 2024: 100%|██████████| 5/5 [00:43<00:00,  9.15s/it][ACategories for case 2024: 100%|██████████| 5/5 [00:43<00:00,  8.68s/it]
+Processing cases:  14%|█▎        | 78/575 [1:10:06<6:57:42, 50.43s/it]
+Categories for case 2038:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2038:  20%|██        | 1/5 [00:08<00:35,  9.00s/it][A
+Categories for case 2038:  40%|████      | 2/5 [00:20<00:31, 10.62s/it][A
+Categories for case 2038:  60%|██████    | 3/5 [00:28<00:18,  9.38s/it][A
+Categories for case 2038:  80%|████████  | 4/5 [00:43<00:11, 11.63s/it][A
+Categories for case 2038: 100%|██████████| 5/5 [00:50<00:00,  9.99s/it][ACategories for case 2038: 100%|██████████| 5/5 [00:50<00:00, 10.17s/it]
+Processing cases:  14%|█▎        | 79/575 [1:10:57<6:57:52, 50.55s/it]
+Categories for case 2046:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2046:  20%|██        | 1/5 [00:10<00:43, 10.89s/it][A
+Categories for case 2046:  40%|████      | 2/5 [00:20<00:29,  9.90s/it][A
+Categories for case 2046:  60%|██████    | 3/5 [00:35<00:24, 12.36s/it][A
+Categories for case 2046:  80%|████████  | 4/5 [00:56<00:15, 15.90s/it][A
+Categories for case 2046: 100%|██████████| 5/5 [01:13<00:00, 16.12s/it][ACategories for case 2046: 100%|██████████| 5/5 [01:13<00:00, 14.64s/it]
+Processing cases:  14%|█▍        | 80/575 [1:12:10<7:53:08, 57.35s/it]
+Categories for case 2093:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2093:  20%|██        | 1/5 [00:09<00:37,  9.45s/it][A
+Categories for case 2093:  40%|████      | 2/5 [00:16<00:24,  8.07s/it][A
+Categories for case 2093:  60%|██████    | 3/5 [00:25<00:16,  8.31s/it][A
+Categories for case 2093:  80%|████████  | 4/5 [00:31<00:07,  7.69s/it][A
+Categories for case 2093: 100%|██████████| 5/5 [00:39<00:00,  7.72s/it][ACategories for case 2093: 100%|██████████| 5/5 [00:39<00:00,  7.93s/it]
+Processing cases:  14%|█▍        | 81/575 [1:12:50<7:08:30, 52.05s/it]
+Categories for case 2124:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2124:  20%|██        | 1/5 [00:08<00:32,  8.14s/it][A
+Categories for case 2124:  40%|████      | 2/5 [00:16<00:24,  8.29s/it][A
+Categories for case 2124:  60%|██████    | 3/5 [00:37<00:28, 14.08s/it][A
+Categories for case 2124:  80%|████████  | 4/5 [00:52<00:14, 14.36s/it][A
+Categories for case 2124: 100%|██████████| 5/5 [01:03<00:00, 13.22s/it][ACategories for case 2124: 100%|██████████| 5/5 [01:03<00:00, 12.70s/it]
+Processing cases:  14%|█▍        | 82/575 [1:13:53<7:35:50, 55.48s/it]
+Categories for case 2180:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2180:  20%|██        | 1/5 [00:23<01:32, 23.20s/it][A
+Categories for case 2180:  40%|████      | 2/5 [00:35<00:49, 16.56s/it][A
+Categories for case 2180:  60%|██████    | 3/5 [00:56<00:37, 18.59s/it][A
+Categories for case 2180:  80%|████████  | 4/5 [01:07<00:15, 15.55s/it][A
+Categories for case 2180: 100%|██████████| 5/5 [01:22<00:00, 15.68s/it][ACategories for case 2180: 100%|██████████| 5/5 [01:22<00:00, 16.58s/it]
+Processing cases:  14%|█▍        | 83/575 [1:15:16<8:42:23, 63.71s/it]
+Categories for case 2206:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2206:  20%|██        | 1/5 [00:19<01:16, 19.03s/it][A
+Categories for case 2206:  40%|████      | 2/5 [00:32<00:46, 15.56s/it][A
+Categories for case 2206:  60%|██████    | 3/5 [00:44<00:28, 14.15s/it][A
+Categories for case 2206:  80%|████████  | 4/5 [00:53<00:12, 12.05s/it][A
+Categories for case 2206: 100%|██████████| 5/5 [01:05<00:00, 12.02s/it][ACategories for case 2206: 100%|██████████| 5/5 [01:05<00:00, 13.09s/it]
+Processing cases:  15%|█▍        | 84/575 [1:16:22<8:45:36, 64.23s/it]
+Categories for case 2243:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2243:  20%|██        | 1/5 [00:06<00:27,  6.75s/it][A
+Categories for case 2243:  40%|████      | 2/5 [00:15<00:23,  7.87s/it][A
+Categories for case 2243:  60%|██████    | 3/5 [00:23<00:16,  8.13s/it][A
+Categories for case 2243:  80%|████████  | 4/5 [01:09<00:22, 23.00s/it][A
+Categories for case 2243: 100%|██████████| 5/5 [01:17<00:00, 17.61s/it][ACategories for case 2243: 100%|██████████| 5/5 [01:17<00:00, 15.54s/it]
+Processing cases:  15%|█▍        | 85/575 [1:17:40<9:17:31, 68.27s/it]
+Categories for case 2275:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2275:  20%|██        | 1/5 [00:13<00:54, 13.58s/it][A
+Categories for case 2275:  40%|████      | 2/5 [00:20<00:28,  9.53s/it][A
+Categories for case 2275:  60%|██████    | 3/5 [00:27<00:17,  8.55s/it][A
+Categories for case 2275:  80%|████████  | 4/5 [00:34<00:07,  7.88s/it][A
+Categories for case 2275: 100%|██████████| 5/5 [00:42<00:00,  8.04s/it][ACategories for case 2275: 100%|██████████| 5/5 [00:42<00:00,  8.57s/it]
+Processing cases:  15%|█▍        | 86/575 [1:18:22<8:14:11, 60.64s/it]
+Categories for case 2364:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2364:  20%|██        | 1/5 [00:08<00:32,  8.10s/it][A
+Categories for case 2364:  40%|████      | 2/5 [00:17<00:27,  9.14s/it][A
+Categories for case 2364:  60%|██████    | 3/5 [00:29<00:20, 10.21s/it][A
+Categories for case 2364:  80%|████████  | 4/5 [00:38<00:09,  9.81s/it][A
+Categories for case 2364: 100%|██████████| 5/5 [00:46<00:00,  9.22s/it][ACategories for case 2364: 100%|██████████| 5/5 [00:46<00:00,  9.37s/it]
+Processing cases:  15%|█▌        | 87/575 [1:19:09<7:39:29, 56.49s/it]
+Categories for case 2417:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2417:  20%|██        | 1/5 [00:08<00:32,  8.17s/it][A
+Categories for case 2417:  40%|████      | 2/5 [00:16<00:25,  8.37s/it][A
+Categories for case 2417:  60%|██████    | 3/5 [00:25<00:17,  8.71s/it][A
+Categories for case 2417:  80%|████████  | 4/5 [00:34<00:08,  8.74s/it][A
+Categories for case 2417: 100%|██████████| 5/5 [00:44<00:00,  9.22s/it][ACategories for case 2417: 100%|██████████| 5/5 [00:44<00:00,  8.93s/it]
+Processing cases:  15%|█▌        | 88/575 [1:19:54<7:09:42, 52.94s/it]
+Categories for case 2424:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2424:  20%|██        | 1/5 [00:09<00:38,  9.57s/it][A
+Categories for case 2424:  40%|████      | 2/5 [00:22<00:34, 11.37s/it][A
+Categories for case 2424:  60%|██████    | 3/5 [00:40<00:28, 14.39s/it][A
+Categories for case 2424:  80%|████████  | 4/5 [01:02<00:17, 17.53s/it][A
+Categories for case 2424: 100%|██████████| 5/5 [01:23<00:00, 18.72s/it][ACategories for case 2424: 100%|██████████| 5/5 [01:23<00:00, 16.67s/it]
+Processing cases:  15%|█▌        | 89/575 [1:21:17<8:22:41, 62.06s/it]
+Categories for case 2457:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2457:  20%|██        | 1/5 [00:11<00:44, 11.04s/it][A
+Categories for case 2457:  40%|████      | 2/5 [00:20<00:29,  9.82s/it][A
+Categories for case 2457:  60%|██████    | 3/5 [00:32<00:22, 11.05s/it][A
+Categories for case 2457:  80%|████████  | 4/5 [00:46<00:12, 12.01s/it][A
+Categories for case 2457: 100%|██████████| 5/5 [01:17<00:00, 19.18s/it][ACategories for case 2457: 100%|██████████| 5/5 [01:17<00:00, 15.58s/it]
+Processing cases:  16%|█▌        | 90/575 [1:22:35<9:00:02, 66.81s/it]
+Categories for case 2465:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2465:  20%|██        | 1/5 [00:11<00:45, 11.43s/it][A
+Categories for case 2465:  40%|████      | 2/5 [00:21<00:31, 10.41s/it][A
+Categories for case 2465:  60%|██████    | 3/5 [00:31<00:20, 10.41s/it][A
+Categories for case 2465:  80%|████████  | 4/5 [00:42<00:10, 10.54s/it][A
+Categories for case 2465: 100%|██████████| 5/5 [00:49<00:00,  9.52s/it][ACategories for case 2465: 100%|██████████| 5/5 [00:49<00:00, 10.00s/it]
+Processing cases:  16%|█▌        | 91/575 [1:23:25<8:18:12, 61.76s/it]
+Categories for case 2490:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2490:  20%|██        | 1/5 [00:11<00:47, 11.96s/it][A
+Categories for case 2490:  40%|████      | 2/5 [00:24<00:36, 12.23s/it][A
+Categories for case 2490:  60%|██████    | 3/5 [00:37<00:25, 12.59s/it][A
+Categories for case 2490:  80%|████████  | 4/5 [00:48<00:12, 12.01s/it][A
+Categories for case 2490: 100%|██████████| 5/5 [00:57<00:00, 10.88s/it][ACategories for case 2490: 100%|██████████| 5/5 [00:57<00:00, 11.48s/it]
+Processing cases:  16%|█▌        | 92/575 [1:24:22<8:06:38, 60.45s/it]
+Categories for case 2626:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2626:  20%|██        | 1/5 [00:11<00:44, 11.07s/it][A
+Categories for case 2626:  40%|████      | 2/5 [00:22<00:34, 11.57s/it][A
+Categories for case 2626:  60%|██████    | 3/5 [00:35<00:24, 12.01s/it][A
+Categories for case 2626:  80%|████████  | 4/5 [00:44<00:10, 10.92s/it][A
+Categories for case 2626: 100%|██████████| 5/5 [00:54<00:00, 10.41s/it][ACategories for case 2626: 100%|██████████| 5/5 [00:54<00:00, 10.86s/it]
+Processing cases:  16%|█▌        | 93/575 [1:25:17<7:50:46, 58.60s/it]
+Categories for case 2665:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2665:  20%|██        | 1/5 [00:09<00:37,  9.34s/it][A
+Categories for case 2665:  40%|████      | 2/5 [00:22<00:35, 11.86s/it][A
+Categories for case 2665:  60%|██████    | 3/5 [00:35<00:24, 12.31s/it][A
+Categories for case 2665:  80%|████████  | 4/5 [00:42<00:10, 10.03s/it][A
+Categories for case 2665: 100%|██████████| 5/5 [00:51<00:00,  9.84s/it][ACategories for case 2665: 100%|██████████| 5/5 [00:51<00:00, 10.37s/it]
+Processing cases:  16%|█▋        | 94/575 [1:26:09<7:33:31, 56.57s/it]
+Categories for case 2819:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2819:  20%|██        | 1/5 [00:07<00:31,  8.00s/it][A
+Categories for case 2819:  40%|████      | 2/5 [00:13<00:20,  6.70s/it][A
+Categories for case 2819:  60%|██████    | 3/5 [00:21<00:14,  7.10s/it][A
+Categories for case 2819:  80%|████████  | 4/5 [00:28<00:07,  7.30s/it][A
+Categories for case 2819: 100%|██████████| 5/5 [00:35<00:00,  7.03s/it][ACategories for case 2819: 100%|██████████| 5/5 [00:35<00:00,  7.10s/it]
+Processing cases:  17%|█▋        | 95/575 [1:26:44<6:42:02, 50.26s/it]
+Categories for case 2847:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2847:  20%|██        | 1/5 [00:09<00:39,  9.79s/it][A
+Categories for case 2847:  40%|████      | 2/5 [00:21<00:33, 11.05s/it][A
+Categories for case 2847:  60%|██████    | 3/5 [00:37<00:26, 13.38s/it][A
+Categories for case 2847:  80%|████████  | 4/5 [00:50<00:13, 13.19s/it][A
+Categories for case 2847: 100%|██████████| 5/5 [01:01<00:00, 12.15s/it][ACategories for case 2847: 100%|██████████| 5/5 [01:01<00:00, 12.22s/it]
+Processing cases:  17%|█▋        | 96/575 [1:27:45<7:07:08, 53.50s/it]
+Categories for case 2908:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2908:  20%|██        | 1/5 [00:06<00:27,  6.97s/it][A
+Categories for case 2908:  40%|████      | 2/5 [00:15<00:24,  8.15s/it][A
+Categories for case 2908:  60%|██████    | 3/5 [00:22<00:15,  7.50s/it][A
+Categories for case 2908:  80%|████████  | 4/5 [00:29<00:07,  7.06s/it][A
+Categories for case 2908: 100%|██████████| 5/5 [00:39<00:00,  8.17s/it][ACategories for case 2908: 100%|██████████| 5/5 [00:39<00:00,  7.84s/it]
+Processing cases:  17%|█▋        | 97/575 [1:28:24<6:32:04, 49.22s/it]
+Categories for case 2919:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2919:  20%|██        | 1/5 [00:12<00:51, 12.92s/it][A
+Categories for case 2919:  40%|████      | 2/5 [00:20<00:29, 10.00s/it][A
+Categories for case 2919:  60%|██████    | 3/5 [00:30<00:19,  9.75s/it][A
+Categories for case 2919:  80%|████████  | 4/5 [00:38<00:09,  9.27s/it][A
+Categories for case 2919: 100%|██████████| 5/5 [00:47<00:00,  8.93s/it][ACategories for case 2919: 100%|██████████| 5/5 [00:47<00:00,  9.44s/it]
+Processing cases:  17%|█▋        | 98/575 [1:29:12<6:26:27, 48.61s/it]
+Categories for case 2944:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2944:  20%|██        | 1/5 [00:07<00:29,  7.37s/it][A
+Categories for case 2944:  40%|████      | 2/5 [00:15<00:23,  7.72s/it][A
+Categories for case 2944:  60%|██████    | 3/5 [00:42<00:33, 16.79s/it][A
+Categories for case 2944:  80%|████████  | 4/5 [00:51<00:13, 13.52s/it][A
+Categories for case 2944: 100%|██████████| 5/5 [00:59<00:00, 11.51s/it][ACategories for case 2944: 100%|██████████| 5/5 [00:59<00:00, 11.88s/it]
+Processing cases:  17%|█▋        | 99/575 [1:30:11<6:51:16, 51.84s/it]
+Categories for case 2981:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 2981:  20%|██        | 1/5 [00:09<00:39,  9.81s/it][A
+Categories for case 2981:  40%|████      | 2/5 [00:21<00:33, 11.11s/it][A
+Categories for case 2981:  60%|██████    | 3/5 [00:32<00:21, 10.80s/it][A
+Categories for case 2981:  80%|████████  | 4/5 [00:40<00:09,  9.75s/it][A
+Categories for case 2981: 100%|██████████| 5/5 [00:48<00:00,  9.06s/it][ACategories for case 2981: 100%|██████████| 5/5 [00:48<00:00,  9.65s/it]
+Processing cases:  17%|█▋        | 100/575 [1:30:59<6:41:50, 50.76s/it]
+Categories for case 3028:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3028:  20%|██        | 1/5 [00:07<00:30,  7.56s/it][A
+Categories for case 3028:  40%|████      | 2/5 [00:18<00:28,  9.45s/it][A
+Categories for case 3028:  60%|██████    | 3/5 [00:29<00:20, 10.33s/it][A
+Categories for case 3028:  80%|████████  | 4/5 [00:38<00:09,  9.83s/it][A
+Categories for case 3028: 100%|██████████| 5/5 [00:48<00:00,  9.73s/it][ACategories for case 3028: 100%|██████████| 5/5 [00:48<00:00,  9.67s/it]
+Processing cases:  18%|█▊        | 101/575 [1:31:48<6:35:14, 50.03s/it]
+Categories for case 3129:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3129:  20%|██        | 1/5 [00:07<00:30,  7.58s/it][A
+Categories for case 3129:  40%|████      | 2/5 [00:12<00:17,  5.96s/it][A
+Categories for case 3129:  60%|██████    | 3/5 [00:19<00:12,  6.32s/it][A
+Categories for case 3129:  80%|████████  | 4/5 [00:26<00:06,  6.61s/it][A
+Categories for case 3129: 100%|██████████| 5/5 [00:34<00:00,  7.04s/it][ACategories for case 3129: 100%|██████████| 5/5 [00:34<00:00,  6.80s/it]
+Processing cases:  18%|█▊        | 102/575 [1:32:22<5:56:31, 45.22s/it]
+Categories for case 3148:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3148:  20%|██        | 1/5 [00:10<00:43, 10.80s/it][A
+Categories for case 3148:  40%|████      | 2/5 [00:22<00:34, 11.43s/it][A
+Categories for case 3148:  60%|██████    | 3/5 [00:31<00:20, 10.38s/it][A
+Categories for case 3148:  80%|████████  | 4/5 [00:39<00:09,  9.25s/it][A
+Categories for case 3148: 100%|██████████| 5/5 [00:46<00:00,  8.50s/it][ACategories for case 3148: 100%|██████████| 5/5 [00:46<00:00,  9.30s/it]
+Processing cases:  18%|█▊        | 103/575 [1:33:08<5:58:46, 45.61s/it]
+Categories for case 3205:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3205:  20%|██        | 1/5 [00:13<00:54, 13.72s/it][A
+Categories for case 3205:  40%|████      | 2/5 [00:22<00:32, 10.96s/it][A
+Categories for case 3205:  60%|██████    | 3/5 [00:29<00:17,  8.94s/it][A
+Categories for case 3205:  80%|████████  | 4/5 [00:36<00:08,  8.17s/it][A
+Categories for case 3205: 100%|██████████| 5/5 [00:47<00:00,  9.28s/it][ACategories for case 3205: 100%|██████████| 5/5 [00:47<00:00,  9.50s/it]
+Processing cases:  18%|█▊        | 104/575 [1:33:56<6:02:31, 46.18s/it]
+Categories for case 3241:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3241:  20%|██        | 1/5 [00:08<00:34,  8.60s/it][A
+Categories for case 3241:  40%|████      | 2/5 [00:15<00:23,  7.80s/it][A
+Categories for case 3241:  60%|██████    | 3/5 [00:23<00:15,  7.62s/it][A
+Categories for case 3241:  80%|████████  | 4/5 [00:33<00:08,  8.77s/it][A
+Categories for case 3241: 100%|██████████| 5/5 [00:42<00:00,  8.80s/it][ACategories for case 3241: 100%|██████████| 5/5 [00:42<00:00,  8.53s/it]
+Processing cases:  18%|█▊        | 105/575 [1:34:38<5:53:26, 45.12s/it]
+Categories for case 3313:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3313:  20%|██        | 1/5 [00:06<00:27,  6.75s/it][A
+Categories for case 3313:  40%|████      | 2/5 [00:15<00:23,  7.96s/it][A
+Categories for case 3313:  60%|██████    | 3/5 [00:24<00:16,  8.41s/it][A
+Categories for case 3313:  80%|████████  | 4/5 [00:33<00:08,  8.63s/it][A
+Categories for case 3313: 100%|██████████| 5/5 [00:42<00:00,  8.67s/it][ACategories for case 3313: 100%|██████████| 5/5 [00:42<00:00,  8.44s/it]
+Processing cases:  18%|█▊        | 106/575 [1:35:20<5:45:50, 44.24s/it]
+Categories for case 3359:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3359:  20%|██        | 1/5 [00:16<01:05, 16.28s/it][A
+Categories for case 3359:  40%|████      | 2/5 [00:26<00:37, 12.53s/it][A
+Categories for case 3359:  60%|██████    | 3/5 [00:36<00:22, 11.49s/it][A
+Categories for case 3359:  80%|████████  | 4/5 [00:48<00:11, 11.59s/it][A
+Categories for case 3359: 100%|██████████| 5/5 [00:56<00:00, 10.46s/it][ACategories for case 3359: 100%|██████████| 5/5 [00:56<00:00, 11.33s/it]
+Processing cases:  19%|█▊        | 107/575 [1:36:17<6:14:06, 47.96s/it]
+Categories for case 3375:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3375:  20%|██        | 1/5 [00:10<00:41, 10.36s/it][A
+Categories for case 3375:  40%|████      | 2/5 [00:19<00:29,  9.69s/it][A
+Categories for case 3375:  60%|██████    | 3/5 [00:29<00:19,  9.85s/it][A
+Categories for case 3375:  80%|████████  | 4/5 [00:40<00:10, 10.25s/it][A
+Categories for case 3375: 100%|██████████| 5/5 [00:54<00:00, 11.68s/it][ACategories for case 3375: 100%|██████████| 5/5 [00:54<00:00, 10.94s/it]
+Processing cases:  19%|█▉        | 108/575 [1:37:12<6:29:02, 49.98s/it]
+Categories for case 3378:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3378:  20%|██        | 1/5 [00:10<00:40, 10.04s/it][A
+Categories for case 3378:  40%|████      | 2/5 [00:18<00:26,  8.97s/it][A
+Categories for case 3378:  60%|██████    | 3/5 [00:26<00:17,  8.54s/it][A
+Categories for case 3378:  80%|████████  | 4/5 [00:39<00:10, 10.20s/it][A
+Categories for case 3378: 100%|██████████| 5/5 [00:47<00:00,  9.55s/it][ACategories for case 3378: 100%|██████████| 5/5 [00:47<00:00,  9.49s/it]
+Processing cases:  19%|█▉        | 109/575 [1:37:59<6:22:16, 49.22s/it]
+Categories for case 3397:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3397:  20%|██        | 1/5 [00:10<00:41, 10.48s/it][A
+Categories for case 3397:  40%|████      | 2/5 [00:21<00:31, 10.64s/it][A
+Categories for case 3397:  60%|██████    | 3/5 [00:30<00:20, 10.17s/it][A
+Categories for case 3397:  80%|████████  | 4/5 [00:39<00:09,  9.68s/it][A
+Categories for case 3397: 100%|██████████| 5/5 [00:49<00:00,  9.64s/it][ACategories for case 3397: 100%|██████████| 5/5 [00:49<00:00,  9.87s/it]
+Processing cases:  19%|█▉        | 110/575 [1:38:48<6:21:43, 49.25s/it]
+Categories for case 3436:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3436:  20%|██        | 1/5 [00:09<00:37,  9.48s/it][A
+Categories for case 3436:  40%|████      | 2/5 [00:18<00:27,  9.21s/it][A
+Categories for case 3436:  60%|██████    | 3/5 [00:26<00:17,  8.79s/it][A
+Categories for case 3436:  80%|████████  | 4/5 [01:04<00:20, 20.11s/it][A
+Categories for case 3436: 100%|██████████| 5/5 [01:21<00:00, 19.05s/it][ACategories for case 3436: 100%|██████████| 5/5 [01:21<00:00, 16.28s/it]
+Processing cases:  19%|█▉        | 111/575 [1:40:10<7:35:31, 58.90s/it]
+Categories for case 3546:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3546:  20%|██        | 1/5 [00:05<00:22,  5.58s/it][A
+Categories for case 3546:  40%|████      | 2/5 [00:15<00:24,  8.03s/it][A
+Categories for case 3546:  60%|██████    | 3/5 [00:22<00:15,  7.87s/it][A
+Categories for case 3546:  80%|████████  | 4/5 [00:31<00:08,  8.07s/it][A
+Categories for case 3546: 100%|██████████| 5/5 [00:37<00:00,  7.53s/it][ACategories for case 3546: 100%|██████████| 5/5 [00:37<00:00,  7.59s/it]
+Processing cases:  19%|█▉        | 112/575 [1:40:48<6:46:01, 52.62s/it]
+Categories for case 3561:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3561:  20%|██        | 1/5 [00:05<00:21,  5.26s/it][A
+Categories for case 3561:  40%|████      | 2/5 [00:15<00:24,  8.09s/it][A
+Categories for case 3561:  60%|██████    | 3/5 [00:23<00:16,  8.10s/it][A
+Categories for case 3561:  80%|████████  | 4/5 [00:32<00:08,  8.32s/it][A
+Categories for case 3561: 100%|██████████| 5/5 [00:40<00:00,  8.40s/it][ACategories for case 3561: 100%|██████████| 5/5 [00:40<00:00,  8.13s/it]
+Processing cases:  20%|█▉        | 113/575 [1:41:29<6:17:30, 49.03s/it]
+Categories for case 3686:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3686:  20%|██        | 1/5 [00:06<00:24,  6.19s/it][A
+Categories for case 3686:  40%|████      | 2/5 [00:13<00:20,  6.74s/it][A
+Categories for case 3686:  60%|██████    | 3/5 [00:20<00:14,  7.08s/it][A
+Categories for case 3686:  80%|████████  | 4/5 [00:27<00:06,  6.95s/it][A
+Categories for case 3686: 100%|██████████| 5/5 [00:36<00:00,  7.57s/it][ACategories for case 3686: 100%|██████████| 5/5 [00:36<00:00,  7.25s/it]
+Processing cases:  20%|█▉        | 114/575 [1:42:05<5:47:11, 45.19s/it]
+Categories for case 3703:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3703:  20%|██        | 1/5 [00:04<00:16,  4.05s/it][A
+Categories for case 3703:  40%|████      | 2/5 [00:11<00:18,  6.02s/it][A
+Categories for case 3703:  60%|██████    | 3/5 [00:17<00:12,  6.05s/it][A
+Categories for case 3703:  80%|████████  | 4/5 [00:23<00:05,  5.97s/it][A
+Categories for case 3703: 100%|██████████| 5/5 [00:31<00:00,  6.60s/it][ACategories for case 3703: 100%|██████████| 5/5 [00:31<00:00,  6.22s/it]
+Processing cases:  20%|██        | 115/575 [1:42:36<5:14:01, 40.96s/it]
+Categories for case 3831:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3831:  20%|██        | 1/5 [00:15<01:02, 15.52s/it][A
+Categories for case 3831:  40%|████      | 2/5 [00:23<00:32, 10.92s/it][A
+Categories for case 3831:  60%|██████    | 3/5 [00:29<00:17,  8.69s/it][A
+Categories for case 3831:  80%|████████  | 4/5 [00:36<00:08,  8.07s/it][A
+Categories for case 3831: 100%|██████████| 5/5 [00:43<00:00,  7.85s/it][ACategories for case 3831: 100%|██████████| 5/5 [00:43<00:00,  8.77s/it]
+Processing cases:  20%|██        | 116/575 [1:43:20<5:19:56, 41.82s/it]
+Categories for case 3834:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3834:  20%|██        | 1/5 [00:07<00:28,  7.11s/it][A
+Categories for case 3834:  40%|████      | 2/5 [00:14<00:21,  7.13s/it][A
+Categories for case 3834:  60%|██████    | 3/5 [00:23<00:16,  8.15s/it][A
+Categories for case 3834:  80%|████████  | 4/5 [00:32<00:08,  8.40s/it][A
+Categories for case 3834: 100%|██████████| 5/5 [00:39<00:00,  7.89s/it][ACategories for case 3834: 100%|██████████| 5/5 [00:39<00:00,  7.88s/it]
+Processing cases:  20%|██        | 117/575 [1:43:59<5:13:38, 41.09s/it]
+Categories for case 3842:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3842:  20%|██        | 1/5 [00:06<00:25,  6.41s/it][A
+Categories for case 3842:  40%|████      | 2/5 [00:14<00:21,  7.30s/it][A
+Categories for case 3842:  60%|██████    | 3/5 [00:21<00:14,  7.14s/it][A
+Categories for case 3842:  80%|████████  | 4/5 [00:27<00:06,  6.92s/it][A
+Categories for case 3842: 100%|██████████| 5/5 [00:34<00:00,  6.90s/it][ACategories for case 3842: 100%|██████████| 5/5 [00:34<00:00,  6.95s/it]
+Processing cases:  21%|██        | 118/575 [1:44:34<4:58:25, 39.18s/it]
+Categories for case 3890:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3890:  20%|██        | 1/5 [00:07<00:29,  7.35s/it][A
+Categories for case 3890:  40%|████      | 2/5 [00:24<00:39, 13.01s/it][A
+Categories for case 3890:  60%|██████    | 3/5 [00:33<00:22, 11.18s/it][A
+Categories for case 3890:  80%|████████  | 4/5 [00:39<00:09,  9.13s/it][A
+Categories for case 3890: 100%|██████████| 5/5 [00:46<00:00,  8.32s/it][ACategories for case 3890: 100%|██████████| 5/5 [00:46<00:00,  9.24s/it]
+Processing cases:  21%|██        | 119/575 [1:45:20<5:13:45, 41.28s/it]
+Categories for case 3918:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3918:  20%|██        | 1/5 [00:15<01:02, 15.53s/it][A
+Categories for case 3918:  40%|████      | 2/5 [00:27<00:40, 13.57s/it][A
+Categories for case 3918:  60%|██████    | 3/5 [00:41<00:26, 13.47s/it][A
+Categories for case 3918:  80%|████████  | 4/5 [00:53<00:13, 13.08s/it][A
+Categories for case 3918: 100%|██████████| 5/5 [01:03<00:00, 11.78s/it][ACategories for case 3918: 100%|██████████| 5/5 [01:03<00:00, 12.61s/it]
+Processing cases:  21%|██        | 120/575 [1:46:23<6:02:33, 47.81s/it]
+Categories for case 3927:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 3927:  20%|██        | 1/5 [00:12<00:51, 12.92s/it][A
+Categories for case 3927:  40%|████      | 2/5 [00:20<00:29,  9.95s/it][A
+Categories for case 3927:  60%|██████    | 3/5 [00:31<00:20, 10.20s/it][A
+Categories for case 3927:  80%|████████  | 4/5 [00:38<00:08,  8.98s/it][A
+Categories for case 3927: 100%|██████████| 5/5 [00:44<00:00,  7.87s/it][ACategories for case 3927: 100%|██████████| 5/5 [00:44<00:00,  8.86s/it]
+Processing cases:  21%|██        | 121/575 [1:47:07<5:53:47, 46.76s/it]
+Categories for case 4005:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4005:  20%|██        | 1/5 [00:05<00:21,  5.47s/it][A
+Categories for case 4005:  40%|████      | 2/5 [00:11<00:16,  5.52s/it][A
+Categories for case 4005:  60%|██████    | 3/5 [00:18<00:13,  6.60s/it][A
+Categories for case 4005:  80%|████████  | 4/5 [00:28<00:07,  7.62s/it][A
+Categories for case 4005: 100%|██████████| 5/5 [00:35<00:00,  7.61s/it][ACategories for case 4005: 100%|██████████| 5/5 [00:35<00:00,  7.13s/it]
+Processing cases:  21%|██        | 122/575 [1:47:43<5:27:54, 43.43s/it]
+Categories for case 4068:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4068:  20%|██        | 1/5 [00:08<00:34,  8.67s/it][A
+Categories for case 4068:  40%|████      | 2/5 [00:17<00:26,  8.83s/it][A
+Categories for case 4068:  60%|██████    | 3/5 [00:26<00:17,  8.85s/it][A
+Categories for case 4068:  80%|████████  | 4/5 [00:36<00:09,  9.29s/it][A
+Categories for case 4068: 100%|██████████| 5/5 [00:49<00:00, 10.73s/it][ACategories for case 4068: 100%|██████████| 5/5 [00:49<00:00,  9.95s/it]
+Processing cases:  21%|██▏       | 123/575 [1:48:33<5:41:25, 45.32s/it]
+Categories for case 4092:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4092:  20%|██        | 1/5 [00:08<00:33,  8.38s/it][A
+Categories for case 4092:  40%|████      | 2/5 [00:17<00:25,  8.66s/it][A
+Categories for case 4092:  60%|██████    | 3/5 [00:27<00:19,  9.56s/it][A
+Categories for case 4092:  80%|████████  | 4/5 [00:38<00:09,  9.98s/it][A
+Categories for case 4092: 100%|██████████| 5/5 [00:49<00:00, 10.38s/it][ACategories for case 4092: 100%|██████████| 5/5 [00:49<00:00,  9.91s/it]
+Processing cases:  22%|██▏       | 124/575 [1:49:22<5:50:15, 46.60s/it]
+Categories for case 4113:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4113:  20%|██        | 1/5 [00:07<00:31,  7.92s/it][A
+Categories for case 4113:  40%|████      | 2/5 [00:22<00:36, 12.05s/it][A
+Categories for case 4113:  60%|██████    | 3/5 [00:39<00:28, 14.27s/it][A
+Categories for case 4113:  80%|████████  | 4/5 [00:52<00:13, 13.52s/it][A
+Categories for case 4113: 100%|██████████| 5/5 [01:00<00:00, 11.78s/it][ACategories for case 4113: 100%|██████████| 5/5 [01:00<00:00, 12.17s/it]
+Processing cases:  22%|██▏       | 125/575 [1:50:23<6:21:30, 50.87s/it]
+Categories for case 4118:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4118:  20%|██        | 1/5 [00:10<00:43, 10.98s/it][A
+Categories for case 4118:  40%|████      | 2/5 [00:20<00:31, 10.41s/it][A
+Categories for case 4118:  60%|██████    | 3/5 [00:32<00:22, 11.14s/it][A
+Categories for case 4118:  80%|████████  | 4/5 [00:39<00:09,  9.45s/it][A
+Categories for case 4118: 100%|██████████| 5/5 [00:47<00:00,  8.84s/it][ACategories for case 4118: 100%|██████████| 5/5 [00:47<00:00,  9.52s/it]
+Processing cases:  22%|██▏       | 126/575 [1:51:11<6:13:22, 49.89s/it]
+Categories for case 4124:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4124:  20%|██        | 1/5 [00:16<01:07, 16.91s/it][A
+Categories for case 4124:  40%|████      | 2/5 [00:27<00:39, 13.09s/it][A
+Categories for case 4124:  60%|██████    | 3/5 [01:22<01:04, 32.35s/it][A
+Categories for case 4124:  80%|████████  | 4/5 [01:32<00:23, 23.37s/it][A
+Categories for case 4124: 100%|██████████| 5/5 [01:42<00:00, 18.76s/it][ACategories for case 4124: 100%|██████████| 5/5 [01:42<00:00, 20.56s/it]
+Processing cases:  22%|██▏       | 127/575 [1:52:54<8:11:00, 65.76s/it]
+Categories for case 4131:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4131:  20%|██        | 1/5 [00:12<00:50, 12.61s/it][A
+Categories for case 4131:  40%|████      | 2/5 [00:22<00:32, 10.79s/it][A
+Categories for case 4131:  60%|██████    | 3/5 [00:37<00:25, 12.95s/it][A
+Categories for case 4131:  80%|████████  | 4/5 [00:43<00:10, 10.25s/it][A
+Categories for case 4131: 100%|██████████| 5/5 [00:52<00:00,  9.83s/it][ACategories for case 4131: 100%|██████████| 5/5 [00:52<00:00, 10.57s/it]
+Processing cases:  22%|██▏       | 128/575 [1:53:46<7:41:03, 61.89s/it]
+Categories for case 4295:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4295:  20%|██        | 1/5 [00:07<00:29,  7.32s/it][A
+Categories for case 4295:  40%|████      | 2/5 [00:14<00:21,  7.09s/it][A
+Categories for case 4295:  60%|██████    | 3/5 [00:22<00:15,  7.70s/it][A
+Categories for case 4295:  80%|████████  | 4/5 [00:30<00:07,  7.88s/it][A
+Categories for case 4295: 100%|██████████| 5/5 [00:39<00:00,  8.16s/it][ACategories for case 4295: 100%|██████████| 5/5 [00:39<00:00,  7.90s/it]
+Processing cases:  22%|██▏       | 129/575 [1:54:26<6:50:04, 55.17s/it]
+Categories for case 4379:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4379:  20%|██        | 1/5 [00:10<00:43, 10.85s/it][A
+Categories for case 4379:  40%|████      | 2/5 [00:16<00:22,  7.61s/it][A
+Categories for case 4379:  60%|██████    | 3/5 [00:32<00:23, 11.76s/it][A
+Categories for case 4379:  80%|████████  | 4/5 [00:41<00:10, 10.39s/it][A
+Categories for case 4379: 100%|██████████| 5/5 [00:52<00:00, 10.62s/it][ACategories for case 4379: 100%|██████████| 5/5 [00:52<00:00, 10.44s/it]
+Processing cases:  23%|██▎       | 130/575 [1:55:18<6:42:34, 54.28s/it]
+Categories for case 4469:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4469:  20%|██        | 1/5 [00:09<00:37,  9.42s/it][A
+Categories for case 4469:  40%|████      | 2/5 [00:14<00:19,  6.63s/it][A
+Categories for case 4469:  60%|██████    | 3/5 [00:29<00:21, 10.68s/it][A
+Categories for case 4469:  80%|████████  | 4/5 [00:45<00:12, 12.56s/it][A
+Categories for case 4469: 100%|██████████| 5/5 [00:56<00:00, 12.01s/it][ACategories for case 4469: 100%|██████████| 5/5 [00:56<00:00, 11.22s/it]
+Processing cases:  23%|██▎       | 131/575 [1:56:14<6:45:39, 54.82s/it]
+Categories for case 4473:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4473:  20%|██        | 1/5 [00:11<00:46, 11.64s/it][A
+Categories for case 4473:  40%|████      | 2/5 [00:28<00:44, 14.82s/it][A
+Categories for case 4473:  60%|██████    | 3/5 [00:41<00:27, 13.69s/it][A
+Categories for case 4473:  80%|████████  | 4/5 [00:50<00:12, 12.11s/it][A
+Categories for case 4473: 100%|██████████| 5/5 [00:59<00:00, 11.01s/it][ACategories for case 4473: 100%|██████████| 5/5 [00:59<00:00, 11.96s/it]
+Processing cases:  23%|██▎       | 132/575 [1:57:14<6:55:44, 56.31s/it]
+Categories for case 4491:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4491:  20%|██        | 1/5 [00:06<00:27,  6.87s/it][A
+Categories for case 4491:  40%|████      | 2/5 [00:13<00:20,  6.93s/it][A
+Categories for case 4491:  60%|██████    | 3/5 [00:24<00:16,  8.49s/it][A
+Categories for case 4491:  80%|████████  | 4/5 [00:30<00:07,  7.62s/it][A
+Categories for case 4491: 100%|██████████| 5/5 [00:41<00:00,  9.00s/it][ACategories for case 4491: 100%|██████████| 5/5 [00:41<00:00,  8.39s/it]
+Processing cases:  23%|██▎       | 133/575 [1:57:56<6:23:01, 51.99s/it]
+Categories for case 4493:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4493:  20%|██        | 1/5 [00:08<00:33,  8.47s/it][A
+Categories for case 4493:  40%|████      | 2/5 [00:16<00:24,  8.31s/it][A
+Categories for case 4493:  60%|██████    | 3/5 [00:24<00:16,  8.21s/it][A
+Categories for case 4493:  80%|████████  | 4/5 [00:33<00:08,  8.30s/it][A
+Categories for case 4493: 100%|██████████| 5/5 [00:40<00:00,  8.01s/it][ACategories for case 4493: 100%|██████████| 5/5 [00:40<00:00,  8.14s/it]
+Processing cases:  23%|██▎       | 134/575 [1:58:37<5:57:14, 48.60s/it]
+Categories for case 4494:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4494:  20%|██        | 1/5 [00:16<01:05, 16.47s/it][A
+Categories for case 4494:  40%|████      | 2/5 [00:27<00:40, 13.37s/it][A
+Categories for case 4494:  60%|██████    | 3/5 [00:35<00:22, 11.03s/it][A
+Categories for case 4494:  80%|████████  | 4/5 [01:10<00:20, 20.18s/it][A
+Categories for case 4494: 100%|██████████| 5/5 [01:20<00:00, 16.58s/it][ACategories for case 4494: 100%|██████████| 5/5 [01:20<00:00, 16.06s/it]
+Processing cases:  23%|██▎       | 135/575 [1:59:57<7:06:12, 58.12s/it]
+Categories for case 4510:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4510:  20%|██        | 1/5 [00:09<00:37,  9.27s/it][A
+Categories for case 4510:  40%|████      | 2/5 [00:19<00:29,  9.71s/it][A
+Categories for case 4510:  60%|██████    | 3/5 [00:33<00:23, 11.82s/it][A
+Categories for case 4510:  80%|████████  | 4/5 [00:41<00:10, 10.45s/it][A
+Categories for case 4510: 100%|██████████| 5/5 [00:52<00:00, 10.62s/it][ACategories for case 4510: 100%|██████████| 5/5 [00:52<00:00, 10.58s/it]
+Processing cases:  24%|██▎       | 136/575 [2:00:50<6:53:45, 56.55s/it]
+Categories for case 4516:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4516:  20%|██        | 1/5 [00:07<00:30,  7.59s/it][A
+Categories for case 4516:  40%|████      | 2/5 [00:15<00:22,  7.58s/it][A
+Categories for case 4516:  60%|██████    | 3/5 [00:24<00:16,  8.24s/it][A
+Categories for case 4516:  80%|████████  | 4/5 [00:33<00:08,  8.72s/it][A
+Categories for case 4516: 100%|██████████| 5/5 [00:46<00:00, 10.19s/it][ACategories for case 4516: 100%|██████████| 5/5 [00:46<00:00,  9.29s/it]
+Processing cases:  24%|██▍       | 137/575 [2:01:36<6:30:39, 53.52s/it]
+Categories for case 4594:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4594:  20%|██        | 1/5 [00:08<00:34,  8.74s/it][A
+Categories for case 4594:  40%|████      | 2/5 [00:16<00:24,  8.12s/it][A
+Categories for case 4594:  60%|██████    | 3/5 [00:26<00:17,  8.97s/it][A
+Categories for case 4594:  80%|████████  | 4/5 [00:34<00:08,  8.80s/it][A
+Categories for case 4594: 100%|██████████| 5/5 [00:43<00:00,  8.63s/it][ACategories for case 4594: 100%|██████████| 5/5 [00:43<00:00,  8.66s/it]
+Processing cases:  24%|██▍       | 138/575 [2:02:19<6:07:24, 50.45s/it]
+Categories for case 4650:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4650:  20%|██        | 1/5 [00:09<00:37,  9.31s/it][A
+Categories for case 4650:  40%|████      | 2/5 [00:14<00:21,  7.12s/it][A
+Categories for case 4650:  60%|██████    | 3/5 [00:24<00:16,  8.39s/it][A
+Categories for case 4650:  80%|████████  | 4/5 [00:33<00:08,  8.46s/it][A
+Categories for case 4650: 100%|██████████| 5/5 [00:46<00:00, 10.16s/it][ACategories for case 4650: 100%|██████████| 5/5 [00:46<00:00,  9.31s/it]
+Processing cases:  24%|██▍       | 139/575 [2:03:06<5:58:03, 49.28s/it]
+Categories for case 4670:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4670:  20%|██        | 1/5 [00:12<00:48, 12.23s/it][A
+Categories for case 4670:  40%|████      | 2/5 [00:23<00:34, 11.38s/it][A
+Categories for case 4670:  60%|██████    | 3/5 [00:32<00:20, 10.34s/it][A
+Categories for case 4670:  80%|████████  | 4/5 [00:41<00:09,  9.93s/it][A
+Categories for case 4670: 100%|██████████| 5/5 [00:50<00:00,  9.76s/it][ACategories for case 4670: 100%|██████████| 5/5 [00:50<00:00, 10.17s/it]
+Processing cases:  24%|██▍       | 140/575 [2:03:57<6:00:43, 49.75s/it]
+Categories for case 4671:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4671:  20%|██        | 1/5 [00:09<00:37,  9.42s/it][A
+Categories for case 4671:  40%|████      | 2/5 [00:17<00:25,  8.35s/it][A
+Categories for case 4671:  60%|██████    | 3/5 [00:24<00:15,  7.89s/it][A
+Categories for case 4671:  80%|████████  | 4/5 [00:29<00:06,  6.99s/it][A
+Categories for case 4671: 100%|██████████| 5/5 [00:39<00:00,  8.01s/it][ACategories for case 4671: 100%|██████████| 5/5 [00:39<00:00,  7.96s/it]
+Processing cases:  25%|██▍       | 141/575 [2:04:37<5:38:15, 46.76s/it]
+Categories for case 4718:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4718:  20%|██        | 1/5 [00:08<00:35,  8.78s/it][A
+Categories for case 4718:  40%|████      | 2/5 [00:19<00:28,  9.65s/it][A
+Categories for case 4718:  60%|██████    | 3/5 [00:27<00:18,  9.23s/it][A
+Categories for case 4718:  80%|████████  | 4/5 [00:34<00:08,  8.31s/it][A
+Categories for case 4718: 100%|██████████| 5/5 [00:49<00:00, 10.51s/it][ACategories for case 4718: 100%|██████████| 5/5 [00:49<00:00,  9.82s/it]
+Processing cases:  25%|██▍       | 142/575 [2:05:26<5:42:29, 47.46s/it]
+Categories for case 4734:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4734:  20%|██        | 1/5 [00:08<00:35,  8.89s/it][A
+Categories for case 4734:  40%|████      | 2/5 [00:17<00:26,  8.67s/it][A
+Categories for case 4734:  60%|██████    | 3/5 [00:25<00:17,  8.54s/it][A
+Categories for case 4734:  80%|████████  | 4/5 [00:33<00:08,  8.20s/it][A
+Categories for case 4734: 100%|██████████| 5/5 [00:40<00:00,  7.77s/it][ACategories for case 4734: 100%|██████████| 5/5 [00:40<00:00,  8.09s/it]
+Processing cases:  25%|██▍       | 143/575 [2:06:06<5:26:36, 45.36s/it]
+Categories for case 4810:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4810:  20%|██        | 1/5 [00:09<00:38,  9.63s/it][A
+Categories for case 4810:  40%|████      | 2/5 [00:20<00:31, 10.48s/it][A
+Categories for case 4810:  60%|██████    | 3/5 [00:35<00:24, 12.46s/it][A
+Categories for case 4810:  80%|████████  | 4/5 [00:45<00:11, 11.31s/it][A
+Categories for case 4810: 100%|██████████| 5/5 [00:53<00:00, 10.32s/it][ACategories for case 4810: 100%|██████████| 5/5 [00:53<00:00, 10.73s/it]
+Processing cases:  25%|██▌       | 144/575 [2:07:00<5:43:41, 47.85s/it]
+Categories for case 4865:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4865:  20%|██        | 1/5 [00:07<00:28,  7.24s/it][A
+Categories for case 4865:  40%|████      | 2/5 [00:16<00:25,  8.33s/it][A
+Categories for case 4865:  60%|██████    | 3/5 [00:25<00:17,  8.58s/it][A
+Categories for case 4865:  80%|████████  | 4/5 [00:35<00:09,  9.10s/it][A
+Categories for case 4865: 100%|██████████| 5/5 [00:41<00:00,  8.22s/it][ACategories for case 4865: 100%|██████████| 5/5 [00:41<00:00,  8.36s/it]
+Processing cases:  25%|██▌       | 145/575 [2:07:42<5:29:51, 46.03s/it]
+Categories for case 4921:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4921:  20%|██        | 1/5 [00:12<00:48, 12.13s/it][A
+Categories for case 4921:  40%|████      | 2/5 [00:22<00:32, 10.93s/it][A
+Categories for case 4921:  60%|██████    | 3/5 [00:42<00:30, 15.30s/it][A
+Categories for case 4921:  80%|████████  | 4/5 [00:52<00:13, 13.23s/it][A
+Categories for case 4921: 100%|██████████| 5/5 [01:04<00:00, 12.69s/it][ACategories for case 4921: 100%|██████████| 5/5 [01:04<00:00, 12.90s/it]
+Processing cases:  25%|██▌       | 146/575 [2:08:46<6:08:42, 51.57s/it]
+Categories for case 4924:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4924:  20%|██        | 1/5 [00:08<00:34,  8.51s/it][A
+Categories for case 4924:  40%|████      | 2/5 [00:25<00:39, 13.23s/it][A
+Categories for case 4924:  60%|██████    | 3/5 [00:34<00:23, 11.60s/it][A
+Categories for case 4924:  80%|████████  | 4/5 [00:43<00:10, 10.54s/it][A
+Categories for case 4924: 100%|██████████| 5/5 [00:55<00:00, 10.96s/it][ACategories for case 4924: 100%|██████████| 5/5 [00:55<00:00, 11.07s/it]
+Processing cases:  26%|██▌       | 147/575 [2:09:41<6:15:54, 52.70s/it]
+Categories for case 4994:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 4994:  20%|██        | 1/5 [00:04<00:17,  4.41s/it][A
+Categories for case 4994:  40%|████      | 2/5 [00:11<00:18,  6.25s/it][A
+Categories for case 4994:  60%|██████    | 3/5 [00:19<00:13,  6.95s/it][A
+Categories for case 4994:  80%|████████  | 4/5 [00:27<00:07,  7.46s/it][A
+Categories for case 4994: 100%|██████████| 5/5 [00:36<00:00,  8.02s/it][ACategories for case 4994: 100%|██████████| 5/5 [00:36<00:00,  7.40s/it]
+Processing cases:  26%|██▌       | 148/575 [2:10:18<5:41:28, 47.98s/it]
+Categories for case 5047:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5047:  20%|██        | 1/5 [00:10<00:41, 10.42s/it][A
+Categories for case 5047:  40%|████      | 2/5 [00:21<00:32, 10.75s/it][A
+Categories for case 5047:  60%|██████    | 3/5 [00:32<00:21, 10.84s/it][A
+Categories for case 5047:  80%|████████  | 4/5 [00:40<00:09,  9.87s/it][A
+Categories for case 5047: 100%|██████████| 5/5 [00:49<00:00,  9.41s/it][ACategories for case 5047: 100%|██████████| 5/5 [00:49<00:00,  9.87s/it]
+Processing cases:  26%|██▌       | 149/575 [2:11:08<5:43:33, 48.39s/it]
+Categories for case 5060:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5060:  20%|██        | 1/5 [00:07<00:31,  7.95s/it][A
+Categories for case 5060:  40%|████      | 2/5 [00:14<00:21,  7.13s/it][A
+Categories for case 5060:  60%|██████    | 3/5 [00:22<00:14,  7.43s/it][A
+Categories for case 5060:  80%|████████  | 4/5 [00:28<00:07,  7.11s/it][A
+Categories for case 5060: 100%|██████████| 5/5 [00:35<00:00,  7.04s/it][ACategories for case 5060: 100%|██████████| 5/5 [00:35<00:00,  7.17s/it]
+Processing cases:  26%|██▌       | 150/575 [2:11:44<5:16:04, 44.62s/it]
+Categories for case 5101:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5101:  20%|██        | 1/5 [00:07<00:28,  7.19s/it][A
+Categories for case 5101:  40%|████      | 2/5 [00:14<00:21,  7.11s/it][A
+Categories for case 5101:  60%|██████    | 3/5 [00:21<00:14,  7.21s/it][A
+Categories for case 5101:  80%|████████  | 4/5 [00:28<00:07,  7.20s/it][A
+Categories for case 5101: 100%|██████████| 5/5 [00:35<00:00,  7.07s/it][ACategories for case 5101: 100%|██████████| 5/5 [00:35<00:00,  7.12s/it]
+Processing cases:  26%|██▋       | 151/575 [2:12:19<4:56:12, 41.92s/it]
+Categories for case 5107:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5107:  20%|██        | 1/5 [00:06<00:27,  6.79s/it][A
+Categories for case 5107:  40%|████      | 2/5 [00:15<00:23,  7.81s/it][A
+Categories for case 5107:  60%|██████    | 3/5 [00:24<00:16,  8.48s/it][A
+Categories for case 5107:  80%|████████  | 4/5 [00:32<00:08,  8.43s/it][A
+Categories for case 5107: 100%|██████████| 5/5 [00:40<00:00,  8.11s/it][ACategories for case 5107: 100%|██████████| 5/5 [00:40<00:00,  8.10s/it]
+Processing cases:  26%|██▋       | 152/575 [2:13:00<4:52:30, 41.49s/it]
+Categories for case 5202:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5202:  20%|██        | 1/5 [00:06<00:24,  6.12s/it][A
+Categories for case 5202:  40%|████      | 2/5 [00:17<00:26,  8.94s/it][A
+Categories for case 5202:  60%|██████    | 3/5 [00:26<00:17,  8.97s/it][A
+Categories for case 5202:  80%|████████  | 4/5 [00:34<00:08,  8.75s/it][A
+Categories for case 5202: 100%|██████████| 5/5 [00:43<00:00,  8.73s/it][ACategories for case 5202: 100%|██████████| 5/5 [00:43<00:00,  8.63s/it]
+Processing cases:  27%|██▋       | 153/575 [2:13:43<4:55:20, 41.99s/it]
+Categories for case 5246:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5246:  20%|██        | 1/5 [00:08<00:32,  8.20s/it][A
+Categories for case 5246:  40%|████      | 2/5 [00:14<00:21,  7.28s/it][A
+Categories for case 5246:  60%|██████    | 3/5 [00:21<00:14,  7.08s/it][A
+Categories for case 5246:  80%|████████  | 4/5 [00:30<00:07,  7.66s/it][A
+Categories for case 5246: 100%|██████████| 5/5 [00:43<00:00,  9.80s/it][ACategories for case 5246: 100%|██████████| 5/5 [00:43<00:00,  8.76s/it]
+Processing cases:  27%|██▋       | 154/575 [2:14:27<4:58:28, 42.54s/it]
+Categories for case 5288:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5288:  20%|██        | 1/5 [00:09<00:36,  9.09s/it][A
+Categories for case 5288:  40%|████      | 2/5 [00:17<00:26,  8.71s/it][A
+Categories for case 5288:  60%|██████    | 3/5 [00:25<00:16,  8.29s/it][A
+Categories for case 5288:  80%|████████  | 4/5 [00:32<00:07,  7.71s/it][A
+Categories for case 5288: 100%|██████████| 5/5 [00:38<00:00,  7.20s/it][ACategories for case 5288: 100%|██████████| 5/5 [00:38<00:00,  7.68s/it]
+Processing cases:  27%|██▋       | 155/575 [2:15:05<4:49:07, 41.30s/it]
+Categories for case 5294:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5294:  20%|██        | 1/5 [00:13<00:55, 13.89s/it][A
+Categories for case 5294:  40%|████      | 2/5 [00:21<00:29, 10.00s/it][A
+Categories for case 5294:  60%|██████    | 3/5 [00:31<00:20, 10.12s/it][A
+Categories for case 5294:  80%|████████  | 4/5 [00:39<00:09,  9.28s/it][A
+Categories for case 5294: 100%|██████████| 5/5 [00:47<00:00,  8.89s/it][ACategories for case 5294: 100%|██████████| 5/5 [00:47<00:00,  9.52s/it]
+Processing cases:  27%|██▋       | 156/575 [2:15:53<5:01:40, 43.20s/it]
+Categories for case 5295:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5295:  20%|██        | 1/5 [00:07<00:28,  7.11s/it][A
+Categories for case 5295:  40%|████      | 2/5 [00:14<00:22,  7.55s/it][A
+Categories for case 5295:  60%|██████    | 3/5 [00:22<00:14,  7.40s/it][A
+Categories for case 5295:  80%|████████  | 4/5 [00:31<00:08,  8.21s/it][A
+Categories for case 5295: 100%|██████████| 5/5 [00:40<00:00,  8.27s/it][ACategories for case 5295: 100%|██████████| 5/5 [00:40<00:00,  8.00s/it]
+Processing cases:  27%|██▋       | 157/575 [2:16:33<4:54:17, 42.24s/it]
+Categories for case 5343:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5343:  20%|██        | 1/5 [00:08<00:33,  8.27s/it][A
+Categories for case 5343:  40%|████      | 2/5 [00:18<00:27,  9.20s/it][A
+Categories for case 5343:  60%|██████    | 3/5 [00:32<00:22, 11.38s/it][A
+Categories for case 5343:  80%|████████  | 4/5 [00:41<00:10, 10.48s/it][A
+Categories for case 5343: 100%|██████████| 5/5 [00:57<00:00, 12.44s/it][ACategories for case 5343: 100%|██████████| 5/5 [00:57<00:00, 11.42s/it]
+Processing cases:  27%|██▋       | 158/575 [2:17:30<5:24:37, 46.71s/it]
+Categories for case 5369:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5369:  20%|██        | 1/5 [00:06<00:27,  6.82s/it][A
+Categories for case 5369:  40%|████      | 2/5 [00:13<00:20,  6.85s/it][A
+Categories for case 5369:  60%|██████    | 3/5 [00:20<00:13,  6.93s/it][A
+Categories for case 5369:  80%|████████  | 4/5 [00:27<00:06,  6.89s/it][A
+Categories for case 5369: 100%|██████████| 5/5 [00:35<00:00,  7.12s/it][ACategories for case 5369: 100%|██████████| 5/5 [00:35<00:00,  7.01s/it]
+Processing cases:  28%|██▊       | 159/575 [2:18:05<4:59:38, 43.22s/it]
+Categories for case 5395:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5395:  20%|██        | 1/5 [00:05<00:22,  5.56s/it][A
+Categories for case 5395:  40%|████      | 2/5 [00:14<00:22,  7.41s/it][A
+Categories for case 5395:  60%|██████    | 3/5 [00:22<00:15,  7.91s/it][A
+Categories for case 5395:  80%|████████  | 4/5 [00:29<00:07,  7.53s/it][A
+Categories for case 5395: 100%|██████████| 5/5 [00:36<00:00,  7.34s/it][ACategories for case 5395: 100%|██████████| 5/5 [00:36<00:00,  7.35s/it]
+Processing cases:  28%|██▊       | 160/575 [2:18:42<4:45:27, 41.27s/it]
+Categories for case 5401:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5401:  20%|██        | 1/5 [00:07<00:30,  7.61s/it][A
+Categories for case 5401:  40%|████      | 2/5 [00:15<00:22,  7.51s/it][A
+Categories for case 5401:  60%|██████    | 3/5 [00:23<00:15,  7.77s/it][A
+Categories for case 5401:  80%|████████  | 4/5 [00:33<00:08,  8.92s/it][A
+Categories for case 5401: 100%|██████████| 5/5 [00:41<00:00,  8.64s/it][ACategories for case 5401: 100%|██████████| 5/5 [00:41<00:00,  8.39s/it]
+Processing cases:  28%|██▊       | 161/575 [2:19:24<4:46:12, 41.48s/it]
+Categories for case 5533:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5533:  20%|██        | 1/5 [00:07<00:28,  7.16s/it][A
+Categories for case 5533:  40%|████      | 2/5 [00:14<00:21,  7.01s/it][A
+Categories for case 5533:  60%|██████    | 3/5 [00:22<00:14,  7.47s/it][A
+Categories for case 5533:  80%|████████  | 4/5 [00:30<00:07,  7.97s/it][A
+Categories for case 5533: 100%|██████████| 5/5 [00:38<00:00,  7.81s/it][ACategories for case 5533: 100%|██████████| 5/5 [00:38<00:00,  7.67s/it]
+Processing cases:  28%|██▊       | 162/575 [2:20:02<4:39:01, 40.54s/it]
+Categories for case 5550:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5550:  20%|██        | 1/5 [00:07<00:29,  7.46s/it][A
+Categories for case 5550:  40%|████      | 2/5 [00:16<00:24,  8.13s/it][A
+Categories for case 5550:  60%|██████    | 3/5 [00:26<00:18,  9.38s/it][A
+Categories for case 5550:  80%|████████  | 4/5 [00:41<00:11, 11.43s/it][A
+Categories for case 5550: 100%|██████████| 5/5 [00:54<00:00, 12.07s/it][ACategories for case 5550: 100%|██████████| 5/5 [00:54<00:00, 10.94s/it]
+Processing cases:  28%|██▊       | 163/575 [2:20:57<5:07:33, 44.79s/it]
+Categories for case 5654:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5654:  20%|██        | 1/5 [00:06<00:26,  6.68s/it][A
+Categories for case 5654:  40%|████      | 2/5 [00:16<00:25,  8.54s/it][A
+Categories for case 5654:  60%|██████    | 3/5 [00:30<00:22, 11.17s/it][A
+Categories for case 5654:  80%|████████  | 4/5 [00:41<00:10, 10.87s/it][A
+Categories for case 5654: 100%|██████████| 5/5 [00:52<00:00, 11.13s/it][ACategories for case 5654: 100%|██████████| 5/5 [00:52<00:00, 10.56s/it]
+Processing cases:  29%|██▊       | 164/575 [2:21:50<5:23:18, 47.20s/it]
+Categories for case 5707:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5707:  20%|██        | 1/5 [00:10<00:42, 10.56s/it][A
+Categories for case 5707:  40%|████      | 2/5 [00:16<00:23,  7.73s/it][A
+Categories for case 5707:  60%|██████    | 3/5 [00:27<00:18,  9.27s/it][A
+Categories for case 5707:  80%|████████  | 4/5 [00:36<00:09,  9.28s/it][A
+Categories for case 5707: 100%|██████████| 5/5 [00:56<00:00, 13.16s/it][ACategories for case 5707: 100%|██████████| 5/5 [00:56<00:00, 11.35s/it]
+Processing cases:  29%|██▊       | 165/575 [2:22:46<5:42:05, 50.06s/it]
+Categories for case 5715:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5715:  20%|██        | 1/5 [00:07<00:30,  7.67s/it][A
+Categories for case 5715:  40%|████      | 2/5 [00:13<00:20,  6.82s/it][A
+Categories for case 5715:  60%|██████    | 3/5 [00:25<00:18,  9.00s/it][A
+Categories for case 5715:  80%|████████  | 4/5 [00:36<00:09,  9.85s/it][A
+Categories for case 5715: 100%|██████████| 5/5 [00:49<00:00, 10.82s/it][ACategories for case 5715: 100%|██████████| 5/5 [00:49<00:00,  9.84s/it]
+Processing cases:  29%|██▉       | 166/575 [2:23:35<5:39:27, 49.80s/it]
+Categories for case 5744:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5744:  20%|██        | 1/5 [00:08<00:33,  8.39s/it][A
+Categories for case 5744:  40%|████      | 2/5 [00:15<00:23,  7.81s/it][A
+Categories for case 5744:  60%|██████    | 3/5 [00:23<00:15,  7.75s/it][A
+Categories for case 5744:  80%|████████  | 4/5 [00:32<00:08,  8.07s/it][A
+Categories for case 5744: 100%|██████████| 5/5 [00:40<00:00,  8.05s/it][ACategories for case 5744: 100%|██████████| 5/5 [00:40<00:00,  8.01s/it]
+Processing cases:  29%|██▉       | 167/575 [2:24:15<5:18:42, 46.87s/it]
+Categories for case 5844:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5844:  20%|██        | 1/5 [00:09<00:37,  9.41s/it][A
+Categories for case 5844:  40%|████      | 2/5 [00:16<00:23,  7.79s/it][A
+Categories for case 5844:  60%|██████    | 3/5 [00:26<00:17,  8.96s/it][A
+Categories for case 5844:  80%|████████  | 4/5 [00:36<00:09,  9.50s/it][A
+Categories for case 5844: 100%|██████████| 5/5 [00:48<00:00, 10.19s/it][ACategories for case 5844: 100%|██████████| 5/5 [00:48<00:00,  9.63s/it]
+Processing cases:  29%|██▉       | 168/575 [2:25:04<5:20:34, 47.26s/it]
+Categories for case 5845:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5845:  20%|██        | 1/5 [00:09<00:36,  9.05s/it][A
+Categories for case 5845:  40%|████      | 2/5 [00:25<00:40, 13.54s/it][A
+Categories for case 5845:  60%|██████    | 3/5 [00:35<00:23, 11.68s/it][A
+Categories for case 5845:  80%|████████  | 4/5 [00:45<00:11, 11.19s/it][A
+Categories for case 5845: 100%|██████████| 5/5 [00:54<00:00, 10.29s/it][ACategories for case 5845: 100%|██████████| 5/5 [00:54<00:00, 10.87s/it]
+Processing cases:  29%|██▉       | 169/575 [2:25:58<5:34:09, 49.38s/it]
+Categories for case 5859:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5859:  20%|██        | 1/5 [00:08<00:34,  8.62s/it][A
+Categories for case 5859:  40%|████      | 2/5 [00:17<00:26,  8.92s/it][A
+Categories for case 5859:  60%|██████    | 3/5 [00:24<00:16,  8.09s/it][A
+Categories for case 5859:  80%|████████  | 4/5 [00:33<00:08,  8.30s/it][A
+Categories for case 5859: 100%|██████████| 5/5 [00:48<00:00, 10.83s/it][ACategories for case 5859: 100%|██████████| 5/5 [00:48<00:00,  9.76s/it]
+Processing cases:  30%|██▉       | 170/575 [2:26:47<5:32:08, 49.21s/it]
+Categories for case 5862:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5862:  20%|██        | 1/5 [00:10<00:41, 10.42s/it][A
+Categories for case 5862:  40%|████      | 2/5 [00:22<00:34, 11.42s/it][A
+Categories for case 5862:  60%|██████    | 3/5 [00:52<00:39, 19.67s/it][A
+Categories for case 5862:  80%|████████  | 4/5 [01:03<00:16, 16.61s/it][A
+Categories for case 5862: 100%|██████████| 5/5 [01:12<00:00, 13.77s/it][ACategories for case 5862: 100%|██████████| 5/5 [01:12<00:00, 14.54s/it]
+Processing cases:  30%|██▉       | 171/575 [2:27:59<6:18:45, 56.25s/it]
+Categories for case 5970:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5970:  20%|██        | 1/5 [00:07<00:30,  7.63s/it][A
+Categories for case 5970:  40%|████      | 2/5 [00:17<00:26,  8.94s/it][A
+Categories for case 5970:  60%|██████    | 3/5 [00:32<00:23, 11.80s/it][A
+Categories for case 5970:  80%|████████  | 4/5 [00:44<00:11, 11.91s/it][A
+Categories for case 5970: 100%|██████████| 5/5 [00:58<00:00, 12.61s/it][ACategories for case 5970: 100%|██████████| 5/5 [00:58<00:00, 11.73s/it]
+Processing cases:  30%|██▉       | 172/575 [2:28:58<6:22:36, 56.96s/it]
+Categories for case 5997:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 5997:  20%|██        | 1/5 [00:10<00:43, 10.87s/it][A
+Categories for case 5997:  40%|████      | 2/5 [00:24<00:37, 12.39s/it][A
+Categories for case 5997:  60%|██████    | 3/5 [00:33<00:21, 10.89s/it][A
+Categories for case 5997:  80%|████████  | 4/5 [00:43<00:10, 10.52s/it][A
+Categories for case 5997: 100%|██████████| 5/5 [00:51<00:00,  9.82s/it][ACategories for case 5997: 100%|██████████| 5/5 [00:51<00:00, 10.39s/it]
+Processing cases:  30%|███       | 173/575 [2:29:50<6:11:36, 55.46s/it]
+Categories for case 6023:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6023:  20%|██        | 1/5 [00:07<00:29,  7.46s/it][A
+Categories for case 6023:  40%|████      | 2/5 [00:15<00:23,  7.84s/it][A
+Categories for case 6023:  60%|██████    | 3/5 [00:21<00:13,  6.87s/it][A
+Categories for case 6023:  80%|████████  | 4/5 [00:32<00:08,  8.65s/it][A
+Categories for case 6023: 100%|██████████| 5/5 [00:41<00:00,  8.85s/it][ACategories for case 6023: 100%|██████████| 5/5 [00:41<00:00,  8.38s/it]
+Processing cases:  30%|███       | 174/575 [2:30:32<5:43:27, 51.39s/it]
+Categories for case 6026:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6026:  20%|██        | 1/5 [00:08<00:34,  8.62s/it][A
+Categories for case 6026:  40%|████      | 2/5 [00:18<00:28,  9.36s/it][A
+Categories for case 6026:  60%|██████    | 3/5 [00:27<00:18,  9.16s/it][A
+Categories for case 6026:  80%|████████  | 4/5 [00:36<00:09,  9.02s/it][A
+Categories for case 6026: 100%|██████████| 5/5 [00:43<00:00,  8.40s/it][ACategories for case 6026: 100%|██████████| 5/5 [00:43<00:00,  8.71s/it]
+Processing cases:  30%|███       | 175/575 [2:31:15<5:26:54, 49.04s/it]
+Categories for case 6066:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6066:  20%|██        | 1/5 [00:10<00:41, 10.30s/it][A
+Categories for case 6066:  40%|████      | 2/5 [00:17<00:24,  8.31s/it][A
+Categories for case 6066:  60%|██████    | 3/5 [00:24<00:15,  7.68s/it][A
+Categories for case 6066:  80%|████████  | 4/5 [00:37<00:09,  9.83s/it][A
+Categories for case 6066: 100%|██████████| 5/5 [00:45<00:00,  9.35s/it][ACategories for case 6066: 100%|██████████| 5/5 [00:45<00:00,  9.15s/it]
+Processing cases:  31%|███       | 176/575 [2:32:01<5:19:33, 48.05s/it]
+Categories for case 6109:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6109:  20%|██        | 1/5 [00:08<00:33,  8.41s/it][A
+Categories for case 6109:  40%|████      | 2/5 [00:17<00:27,  9.03s/it][A
+Categories for case 6109:  60%|██████    | 3/5 [00:30<00:21, 10.88s/it][A
+Categories for case 6109:  80%|████████  | 4/5 [00:42<00:11, 11.21s/it][A
+Categories for case 6109: 100%|██████████| 5/5 [01:02<00:00, 14.44s/it][ACategories for case 6109: 100%|██████████| 5/5 [01:02<00:00, 12.57s/it]
+Processing cases:  31%|███       | 177/575 [2:33:04<5:48:12, 52.49s/it]
+Categories for case 6111:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6111:  20%|██        | 1/5 [00:05<00:22,  5.58s/it][A
+Categories for case 6111:  40%|████      | 2/5 [00:18<00:29,  9.80s/it][A
+Categories for case 6111:  60%|██████    | 3/5 [00:25<00:17,  8.71s/it][A
+Categories for case 6111:  80%|████████  | 4/5 [00:36<00:09,  9.49s/it][A
+Categories for case 6111: 100%|██████████| 5/5 [00:45<00:00,  9.34s/it][ACategories for case 6111: 100%|██████████| 5/5 [00:45<00:00,  9.10s/it]
+Processing cases:  31%|███       | 178/575 [2:33:50<5:33:27, 50.40s/it]
+Categories for case 6303:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6303:  20%|██        | 1/5 [00:08<00:33,  8.32s/it][A
+Categories for case 6303:  40%|████      | 2/5 [00:16<00:24,  8.10s/it][A
+Categories for case 6303:  60%|██████    | 3/5 [00:24<00:16,  8.24s/it][A
+Categories for case 6303:  80%|████████  | 4/5 [00:33<00:08,  8.61s/it][A
+Categories for case 6303: 100%|██████████| 5/5 [00:49<00:00, 11.10s/it][ACategories for case 6303: 100%|██████████| 5/5 [00:49<00:00,  9.88s/it]
+Processing cases:  31%|███       | 179/575 [2:34:39<5:30:36, 50.09s/it]
+Categories for case 6311:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6311:  20%|██        | 1/5 [00:12<00:51, 12.89s/it][A
+Categories for case 6311:  40%|████      | 2/5 [00:19<00:27,  9.27s/it][A
+Categories for case 6311:  60%|██████    | 3/5 [00:29<00:19,  9.61s/it][A
+Categories for case 6311:  80%|████████  | 4/5 [00:36<00:08,  8.50s/it][A
+Categories for case 6311: 100%|██████████| 5/5 [00:42<00:00,  7.64s/it][ACategories for case 6311: 100%|██████████| 5/5 [00:42<00:00,  8.51s/it]
+Processing cases:  31%|███▏      | 180/575 [2:35:22<5:14:53, 47.83s/it]
+Categories for case 6312:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6312:  20%|██        | 1/5 [00:08<00:32,  8.03s/it][A
+Categories for case 6312:  40%|████      | 2/5 [00:14<00:20,  6.95s/it][A
+Categories for case 6312:  60%|██████    | 3/5 [00:20<00:13,  6.74s/it][A
+Categories for case 6312:  80%|████████  | 4/5 [00:26<00:06,  6.42s/it][A
+Categories for case 6312: 100%|██████████| 5/5 [00:34<00:00,  6.98s/it][ACategories for case 6312: 100%|██████████| 5/5 [00:34<00:00,  6.92s/it]
+Processing cases:  31%|███▏      | 181/575 [2:35:56<4:48:03, 43.87s/it]
+Categories for case 6314:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6314:  20%|██        | 1/5 [00:12<00:51, 12.90s/it][A
+Categories for case 6314:  40%|████      | 2/5 [00:41<01:07, 22.38s/it][A
+Categories for case 6314:  60%|██████    | 3/5 [00:49<00:31, 15.64s/it][A
+Categories for case 6314:  80%|████████  | 4/5 [00:56<00:12, 12.14s/it][A
+Categories for case 6314: 100%|██████████| 5/5 [01:01<00:00,  9.72s/it][ACategories for case 6314: 100%|██████████| 5/5 [01:01<00:00, 12.35s/it]
+Processing cases:  32%|███▏      | 182/575 [2:36:58<5:22:26, 49.23s/it]
+Categories for case 6374:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6374:  20%|██        | 1/5 [00:06<00:25,  6.50s/it][A
+Categories for case 6374:  40%|████      | 2/5 [00:14<00:21,  7.31s/it][A
+Categories for case 6374:  60%|██████    | 3/5 [00:22<00:15,  7.51s/it][A
+Categories for case 6374:  80%|████████  | 4/5 [00:30<00:07,  7.86s/it][A
+Categories for case 6374: 100%|██████████| 5/5 [00:35<00:00,  6.86s/it][ACategories for case 6374: 100%|██████████| 5/5 [00:35<00:00,  7.12s/it]
+Processing cases:  32%|███▏      | 183/575 [2:37:34<4:54:54, 45.14s/it]
+Categories for case 6399:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6399:  20%|██        | 1/5 [00:07<00:28,  7.13s/it][A
+Categories for case 6399:  40%|████      | 2/5 [00:14<00:22,  7.43s/it][A
+Categories for case 6399:  60%|██████    | 3/5 [00:21<00:14,  7.06s/it][A
+Categories for case 6399:  80%|████████  | 4/5 [00:29<00:07,  7.65s/it][A
+Categories for case 6399: 100%|██████████| 5/5 [00:38<00:00,  7.81s/it][ACategories for case 6399: 100%|██████████| 5/5 [00:38<00:00,  7.61s/it]
+Processing cases:  32%|███▏      | 184/575 [2:38:12<4:40:17, 43.01s/it]
+Categories for case 6457:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6457:  20%|██        | 1/5 [00:07<00:31,  7.91s/it][A
+Categories for case 6457:  40%|████      | 2/5 [00:20<00:31, 10.53s/it][A
+Categories for case 6457:  60%|██████    | 3/5 [00:33<00:23, 11.64s/it][A
+Categories for case 6457:  80%|████████  | 4/5 [00:43<00:11, 11.00s/it][A
+Categories for case 6457: 100%|██████████| 5/5 [00:52<00:00, 10.45s/it][ACategories for case 6457: 100%|██████████| 5/5 [00:52<00:00, 10.55s/it]
+Processing cases:  32%|███▏      | 185/575 [2:39:04<4:58:31, 45.93s/it]
+Categories for case 6508:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6508:  20%|██        | 1/5 [00:07<00:31,  7.83s/it][A
+Categories for case 6508:  40%|████      | 2/5 [00:16<00:24,  8.20s/it][A
+Categories for case 6508:  60%|██████    | 3/5 [00:27<00:19,  9.70s/it][A
+Categories for case 6508:  80%|████████  | 4/5 [00:36<00:09,  9.21s/it][A
+Categories for case 6508: 100%|██████████| 5/5 [00:43<00:00,  8.41s/it][ACategories for case 6508: 100%|██████████| 5/5 [00:43<00:00,  8.64s/it]
+Processing cases:  32%|███▏      | 186/575 [2:39:47<4:52:28, 45.11s/it]
+Categories for case 6519:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6519:  20%|██        | 1/5 [00:07<00:29,  7.36s/it][A
+Categories for case 6519:  40%|████      | 2/5 [00:12<00:18,  6.03s/it][A
+Categories for case 6519:  60%|██████    | 3/5 [00:17<00:11,  5.78s/it][A
+Categories for case 6519:  80%|████████  | 4/5 [00:23<00:05,  5.65s/it][A
+Categories for case 6519: 100%|██████████| 5/5 [00:29<00:00,  5.64s/it][ACategories for case 6519: 100%|██████████| 5/5 [00:29<00:00,  5.80s/it]
+Processing cases:  33%|███▎      | 187/575 [2:40:17<4:20:30, 40.28s/it]
+Categories for case 6529:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6529:  20%|██        | 1/5 [00:05<00:22,  5.62s/it][A
+Categories for case 6529:  40%|████      | 2/5 [00:13<00:20,  6.84s/it][A
+Categories for case 6529:  60%|██████    | 3/5 [00:21<00:14,  7.28s/it][A
+Categories for case 6529:  80%|████████  | 4/5 [00:29<00:07,  7.59s/it][A
+Categories for case 6529: 100%|██████████| 5/5 [00:37<00:00,  7.79s/it][ACategories for case 6529: 100%|██████████| 5/5 [00:37<00:00,  7.47s/it]
+Processing cases:  33%|███▎      | 188/575 [2:40:54<4:14:07, 39.40s/it]
+Categories for case 6551:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6551:  20%|██        | 1/5 [00:06<00:27,  6.87s/it][A
+Categories for case 6551:  40%|████      | 2/5 [00:12<00:19,  6.39s/it][A
+Categories for case 6551:  60%|██████    | 3/5 [00:20<00:13,  6.85s/it][A
+Categories for case 6551:  80%|████████  | 4/5 [00:28<00:07,  7.19s/it][A
+Categories for case 6551: 100%|██████████| 5/5 [00:35<00:00,  7.37s/it][ACategories for case 6551: 100%|██████████| 5/5 [00:35<00:00,  7.15s/it]
+Processing cases:  33%|███▎      | 189/575 [2:41:30<4:06:23, 38.30s/it]
+Categories for case 6577:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6577:  20%|██        | 1/5 [00:07<00:31,  7.99s/it][A
+Categories for case 6577:  40%|████      | 2/5 [00:16<00:24,  8.01s/it][A
+Categories for case 6577:  60%|██████    | 3/5 [00:24<00:16,  8.20s/it][A
+Categories for case 6577:  80%|████████  | 4/5 [00:30<00:07,  7.51s/it][A
+Categories for case 6577: 100%|██████████| 5/5 [00:36<00:00,  6.88s/it][ACategories for case 6577: 100%|██████████| 5/5 [00:36<00:00,  7.33s/it]
+Processing cases:  33%|███▎      | 190/575 [2:42:06<4:02:35, 37.81s/it]
+Categories for case 6586:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6586:  20%|██        | 1/5 [00:06<00:27,  6.77s/it][A
+Categories for case 6586:  40%|████      | 2/5 [00:13<00:19,  6.67s/it][A
+Categories for case 6586:  60%|██████    | 3/5 [00:22<00:15,  7.93s/it][A
+Categories for case 6586:  80%|████████  | 4/5 [00:41<00:12, 12.17s/it][A
+Categories for case 6586: 100%|██████████| 5/5 [00:54<00:00, 12.66s/it][ACategories for case 6586: 100%|██████████| 5/5 [00:54<00:00, 11.00s/it]
+Processing cases:  33%|███▎      | 191/575 [2:43:01<4:34:57, 42.96s/it]
+Categories for case 6632:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6632:  20%|██        | 1/5 [00:08<00:34,  8.65s/it][A
+Categories for case 6632:  40%|████      | 2/5 [00:18<00:27,  9.28s/it][A
+Categories for case 6632:  60%|██████    | 3/5 [00:24<00:15,  7.87s/it][A
+Categories for case 6632:  80%|████████  | 4/5 [00:39<00:10, 10.66s/it][A
+Categories for case 6632: 100%|██████████| 5/5 [00:46<00:00,  9.36s/it][ACategories for case 6632: 100%|██████████| 5/5 [00:46<00:00,  9.31s/it]
+Processing cases:  33%|███▎      | 192/575 [2:43:48<4:41:07, 44.04s/it]
+Categories for case 6670:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6670:  20%|██        | 1/5 [00:07<00:28,  7.16s/it][A
+Categories for case 6670:  40%|████      | 2/5 [00:14<00:21,  7.26s/it][A
+Categories for case 6670:  60%|██████    | 3/5 [00:23<00:16,  8.07s/it][A
+Categories for case 6670:  80%|████████  | 4/5 [00:32<00:08,  8.24s/it][A
+Categories for case 6670: 100%|██████████| 5/5 [00:38<00:00,  7.44s/it][ACategories for case 6670: 100%|██████████| 5/5 [00:38<00:00,  7.61s/it]
+Processing cases:  34%|███▎      | 193/575 [2:44:26<4:28:56, 42.24s/it]
+Categories for case 6672:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6672:  20%|██        | 1/5 [00:06<00:26,  6.59s/it][A
+Categories for case 6672:  40%|████      | 2/5 [00:14<00:22,  7.48s/it][A
+Categories for case 6672:  60%|██████    | 3/5 [00:24<00:16,  8.42s/it][A
+Categories for case 6672:  80%|████████  | 4/5 [00:31<00:07,  7.98s/it][A
+Categories for case 6672: 100%|██████████| 5/5 [00:38<00:00,  7.79s/it][ACategories for case 6672: 100%|██████████| 5/5 [00:38<00:00,  7.80s/it]
+Processing cases:  34%|███▎      | 194/575 [2:45:05<4:22:01, 41.26s/it]
+Categories for case 6678:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6678:  20%|██        | 1/5 [00:06<00:24,  6.24s/it][A
+Categories for case 6678:  40%|████      | 2/5 [00:12<00:19,  6.35s/it][A
+Categories for case 6678:  60%|██████    | 3/5 [00:19<00:13,  6.61s/it][A
+Categories for case 6678:  80%|████████  | 4/5 [00:25<00:06,  6.34s/it][A
+Categories for case 6678: 100%|██████████| 5/5 [00:32<00:00,  6.72s/it][ACategories for case 6678: 100%|██████████| 5/5 [00:32<00:00,  6.58s/it]
+Processing cases:  34%|███▍      | 195/575 [2:45:38<4:05:26, 38.75s/it]
+Categories for case 6695:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6695:  20%|██        | 1/5 [00:06<00:27,  6.94s/it][A
+Categories for case 6695:  40%|████      | 2/5 [00:16<00:25,  8.49s/it][A
+Categories for case 6695:  60%|██████    | 3/5 [00:25<00:17,  8.84s/it][A
+Categories for case 6695:  80%|████████  | 4/5 [00:32<00:07,  7.96s/it][A
+Categories for case 6695: 100%|██████████| 5/5 [00:40<00:00,  8.19s/it][ACategories for case 6695: 100%|██████████| 5/5 [00:40<00:00,  8.19s/it]
+Processing cases:  34%|███▍      | 196/575 [2:46:19<4:09:00, 39.42s/it]
+Categories for case 6696:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6696:  20%|██        | 1/5 [00:06<00:24,  6.12s/it][A
+Categories for case 6696:  40%|████      | 2/5 [00:13<00:19,  6.61s/it][A
+Categories for case 6696:  60%|██████    | 3/5 [00:20<00:13,  6.78s/it][A
+Categories for case 6696:  80%|████████  | 4/5 [00:26<00:06,  6.63s/it][A
+Categories for case 6696: 100%|██████████| 5/5 [00:33<00:00,  6.73s/it][ACategories for case 6696: 100%|██████████| 5/5 [00:33<00:00,  6.67s/it]
+Processing cases:  34%|███▍      | 197/575 [2:46:52<3:56:53, 37.60s/it]
+Categories for case 6759:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6759:  20%|██        | 1/5 [00:06<00:27,  6.88s/it][A
+Categories for case 6759:  40%|████      | 2/5 [00:11<00:17,  5.81s/it][A
+Categories for case 6759:  60%|██████    | 3/5 [00:21<00:14,  7.35s/it][A
+Categories for case 6759:  80%|████████  | 4/5 [00:31<00:08,  8.51s/it][A
+Categories for case 6759: 100%|██████████| 5/5 [00:37<00:00,  7.77s/it][ACategories for case 6759: 100%|██████████| 5/5 [00:37<00:00,  7.57s/it]
+Processing cases:  34%|███▍      | 198/575 [2:47:30<3:56:45, 37.68s/it]
+Categories for case 6822:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6822:  20%|██        | 1/5 [00:06<00:27,  6.88s/it][A
+Categories for case 6822:  40%|████      | 2/5 [00:14<00:21,  7.22s/it][A
+Categories for case 6822:  60%|██████    | 3/5 [00:23<00:16,  8.25s/it][A
+Categories for case 6822:  80%|████████  | 4/5 [00:31<00:07,  7.92s/it][A
+Categories for case 6822: 100%|██████████| 5/5 [00:37<00:00,  7.46s/it][ACategories for case 6822: 100%|██████████| 5/5 [00:37<00:00,  7.58s/it]
+Processing cases:  35%|███▍      | 199/575 [2:48:08<3:56:30, 37.74s/it]
+Categories for case 6860:   0%|          | 0/5 [00:00<?, ?it/s][A
+Categories for case 6860:  20%|██        | 1/5 [00:10<00:40, 10.09s/it][A
+Categories for case 6860:  40%|████      | 2/5 [00:20<00:30, 10.26s/it][A
+Categories for case 6860:  60%|██████    | 3/5 [00:28<00:18,  9.07s/it][A
+Categories for case 6860:  80%|████████  | 4/5 [00:37<00:09,  9.09s/it][A
+Categories for case 6860: 100%|██████████| 5/5 [00:48<00:00,  9.87s/it][ACategories for case 6860: 100%|██████████| 5/5 [00:48<00:00,  9.70s/it]
+Processing cases:  35%|███▍      | 200/575 [2:48:56<4:16:03, 40.97s/it]
+Categories for case 6939:   0%|          | 0/5 [00:00<?, ?it/s][ACategories for case 6939:   0%|          | 0/5 [00:03<?, ?it/s]
+Processing cases:  35%|███▍      | 200/575 [2:49:00<5:16:53, 50.70s/it]
+Traceback (most recent call last):
+  File "/media/desk16/zhiwei/paper_code/ahgnn_project/MedRAX/MedRAX3/benchmark/create_benchmark.py", line 357, in <module>
+    main()
+  File "/media/desk16/zhiwei/paper_code/ahgnn_project/MedRAX/MedRAX3/benchmark/create_benchmark.py", line 353, in main
+    generate_questions(dataset=dataset, client=client, output_dir="benchmark/questions2")
+  File "/media/desk16/zhiwei/paper_code/ahgnn_project/MedRAX/MedRAX3/benchmark/create_benchmark.py", line 317, in generate_questions
+    response = question.create_question(
+  File "/media/desk16/zhiwei/paper_code/ahgnn_project/MedRAX/MedRAX3/benchmark/create_benchmark.py", line 215, in create_question
+    self.raw_content = get_llm_response(
+  File "/media/desk16/zhiwei/paper_code/ahgnn_project/MedRAX/MedRAX3/benchmark/llm.py", line 34, in get_llm_response
+    response = client.chat.completions.create(
+  File "/media/desk16/zhiwei/miniforge3/envs/cxragent/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/media/desk16/zhiwei/miniforge3/envs/cxragent/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1192, in create
+    return self._post(
+  File "/media/desk16/zhiwei/miniforge3/envs/cxragent/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/media/desk16/zhiwei/miniforge3/envs/cxragent/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'message': "We could not parse the JSON body of your request. (HINT: This likely means you aren't using your HTTP library correctly. The OpenAI API expects a JSON payload, but what was sent was not valid JSON. If you have trouble figuring out how to fix this, please contact us through our help center at help.openai.com.)", 'type': 'invalid_request_error', 'param': None, 'code': None}}

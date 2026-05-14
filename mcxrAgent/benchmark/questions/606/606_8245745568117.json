@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to (1) detect and localize the bilateral pleural effusions and the soft mass encircling the sternum on Figure 1; (2) classify the presence or absence of heart enlargement and bony lesions on the chest X-ray; (3) analyze the spatial relationship between the sternal mass and the heart displacement; (4) reason about the implication of an intact sternal cortex despite the presence of a soft tissue mass; (5) integrate these imaging findings to support the diagnosis of IgG Lambda multiple myeloma presenting with hemorrhagic bilateral pleural effusions; and (6) exclude other causes of pleural effusion or sternal lesions by careful observation of the chest X-ray. This requires combining classification, localization, and reasoning tools to precisely interpret the chest X-ray findings.",
+  "question": "In reference to Figure 1, which of the following best describes the chest X-ray findings and their clinical significance in this 51-year-old woman with dyspnea?\n\nA) Bilateral pleural effusions are present with no cardiomegaly; a soft-density mass encircles the sternal body without cortical bone destruction, causing mild displacement of the heart, consistent with extramedullary plasmacytoma associated with IgG Lambda multiple myeloma.\n\nB) Unilateral right-sided pleural effusion is noted with cardiomegaly; there is a destructive lesion of the sternal cortex indicating invasive bone involvement by myeloma.\n\nC) Bilateral pleural effusions with mild cardiomegaly are present; the sternal cortex shows lytic lesions with an associated soft tissue mass suggesting advanced multiple myeloma with bone destruction.\n\nD) No pleural effusion is visualized; a well-circumscribed sternal mass with cortical destruction and heart displacement is seen, indicating aggressive plasmacytoma.\n\nE) Bilateral pleural effusions with normal heart size; multiple rib fractures with adjacent soft tissue swelling are visible, suggesting trauma rather than neoplastic involvement.\n\nF) Bilateral pleural effusions with an enlarged cardiac silhouette; no sternal mass or bone abnormalities are seen, indicating congestive heart failure rather than malignancy.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The chest X-ray in Figure 1 clearly shows bilateral pleural effusions without heart enlargement, and a soft-density mass encircling the sternal body that spares the cortex, causing mild heart displacement. This supports the diagnosis of extramedullary plasmacytoma related to IgG Lambda multiple myeloma without bone destruction. Other options describe findings (cardiomegaly, unilateral effusion, cortical destruction, fractures) not supported by the figure or clinical context.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 606,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

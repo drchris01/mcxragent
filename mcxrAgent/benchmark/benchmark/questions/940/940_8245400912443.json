@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the chest X-ray findings by identifying the presence and distribution of interstitial infiltrates on the AP projection (Figure 1). Next, the agent must characterize the pattern and density of these infiltrates (e.g., bilateral, central distribution) and reason about the typical radiographic appearance of lymphoma involving mucosa-associated lymphoid tissue (MALT) versus other possible interstitial lung diseases. The agent should integrate these observations to support the diagnosis of pulmonary involvement by lymphoma (BALT lymphoma) correlating with the clinical history. The reasoning requires multi-step image interpretation and clinical correlation, leveraging classification, characterization, and diagnostic inference tools.",
+  "question": "Based on the chest X-ray findings in Figure 1, which of the following most accurately describes the radiographic pattern and supports the diagnosis of pulmonary involvement by lymphoma of mucosa-associated lymphoid tissue (MALT)?\n\nA) Bilateral interstitial infiltrates predominantly in the central lung zones, consistent with lymphomatous infiltration of bronchus-associated lymphoid tissue (BALT)  \nB) Unilateral patchy alveolar opacities with peripheral predominance, suggesting infectious pneumonia rather than lymphoma  \nC) Diffuse reticulonodular pattern with lower lung zone predominance, typical of idiopathic pulmonary fibrosis  \nD) Bilateral pleural effusions with upper lobe consolidation, indicating secondary infection complicating lymphoma  \nE) Multiple well-defined cavitary nodules scattered throughout both lungs, characteristic of granulomatous disease  \nF) Isolated unilateral hilar enlargement without parenchymal infiltrates, consistent with sarcoidosis",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "Figure 1 shows bilateral interstitial infiltrates with a predominantly central distribution, which aligns with the peribronchovascular lymphoid tissue infiltration typical of lymphoma of mucosa-associated lymphoid tissue (MALT) involving the lungs. The infiltrates are not patchy alveolar, cavitary, pleural-based, nor limited to hilar enlargement, distinguishing this pattern from pneumonia, granulomatous disease, or sarcoidosis. This precise characterization supports the diagnosis of pulmonary lymphoma involvement as described in the clinical context.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 940,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

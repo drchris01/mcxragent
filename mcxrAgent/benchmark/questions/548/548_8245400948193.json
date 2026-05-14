@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent should first detect and localize any evidence of sternal fracture on the chest X-ray, assessing for fracture lines or displacement. Next, it should evaluate mediastinal contours to determine if there is mediastinal widening, which might indicate hemomediastinum. The agent must also analyze the presence or absence of left hemothorax and anterior soft tissue swelling on the X-ray. Then, it needs to reason about the relationship between the sternal fracture and any mediastinal widening or pleural effusions to infer the likelihood of a vascular injury, specifically to the internal mammary artery, based only on the X-ray findings. Classification tools could help to confirm presence or absence of these findings, and grounding or segmentation tools would assist in precise localization. The question should require integrating these steps to differentiate whether the mediastinal widening is likely due to isolated sternal fracture or associated vascular injury.",
+  "question": "Considering the chest X-ray findings in this 47-year-old female patient who fell from a 20-m bridge, which of the following best describes the relationship between the sternal fracture and mediastinal findings observed in the X-ray (refer to Figure 1a and Figure 1b)?  \nA) An oblique sternal manubrium fracture is present without mediastinal widening, suggesting isolated bony injury without vascular involvement.  \nB) A transverse sternal fracture with significant mediastinal widening indicates probable aortic injury rather than internal mammary artery lesion.  \nC) An oblique sternal manubrium fracture accompanied by mediastinal widening and left pleural opacity supports a diagnosis of internal mammary artery injury causing hemomediastinum and left hemothorax.  \nD) No sternal fracture is visible, but mediastinal widening is due to a left anterior soft tissue hematoma alone.  \nE) A sternal fracture with no mediastinal widening but with left hemothorax suggests isolated pleural injury without vascular lesion.  \nF) A sternal manubrium fracture with mediastinal widening and right hemothorax suggests right internal mammary artery injury.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "This question is verifiable by detecting the oblique sternal manubrium fracture and assessing mediastinal widening and left pleural opacity on the chest X-rays. The relationship between these findings enables inference about vascular injury to the left internal mammary artery causing hemomediastinum and hemothorax, consistent with the clinical context and differential diagnosis. Other options differ subtly to challenge precise observation and multi-step reasoning.",
+  "answer": "C",
+  "metadata": {
+    "case_id": 548,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

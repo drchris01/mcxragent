@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent should first use classification tools to confirm the presence of a right paracardiac mass on the chest X-ray (Figure 1a). Then, it should compare the size and position of this mass relative to cardiac silhouette landmarks to assess its exact location and potential involvement with adjacent structures. Next, the agent should integrate these imaging findings with clinical history (right lower chest discomfort) and knowledge of differential diagnoses to reason toward a likely diagnosis. Finally, the agent should explain the rationale behind differentiating this mass from other paracardiac lesions and the implications for treatment, based solely on the chest radiograph findings and clinical context.",
+  "question": "In Figure 1a, a right paracardiac mass is identified in a young woman with a 10-month history of right lower chest discomfort. Based on the chest radiograph findings, which of the following statements is most accurate?\n\nA) The mass is a well-defined ovoid lesion abutting the right heart border, consistent with a pleural-based tumor such as Castleman disease, warranting surgical resection.  \nB) The mass demonstrates poorly defined margins with evidence of invasion into the right lower lung parenchyma, suggesting malignant lung neoplasm requiring biopsy.  \nC) The lesion appears cystic with air-fluid levels, typical of a pericardial cyst, and conservative management with follow-up imaging is recommended.  \nD) The mass is small (<2 cm), rounded, and located posterior to the cardiac silhouette, more consistent with a lymph node enlargement from infectious etiology, indicating antibiotic therapy.  \nE) The mass overlaps the right atrial border but is indistinguishable from cardiac silhouette, favoring a cardiac chamber enlargement rather than a pleural lesion, prompting cardiac evaluation.  \nF) The lesion is bilateral and symmetric, suggesting mediastinal lymphadenopathy from systemic disease, which would require systemic therapy.",
+  "figures": "[\"Figure 1a\"]",
+  "explanation": "The chest radiograph (Figure 1a) clearly shows a well-defined ovoid mass in the right paracardiac region with sharp margins, consistent with a pleural-based lesion rather than an infiltrative or cystic lesion. The clinical history and the radiographic appearance align with a benign lymphoproliferative tumor such as Castleman disease, which typically presents as a solitary, well-circumscribed mass amendable to surgical resection. Other options describing cystic features, invasion, bilateral findings, or cardiac enlargement are not supported by this radiograph or clinical history.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 1882,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

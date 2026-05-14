@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the presence of specific radiographic findings on the chest X-rays, such as micronodular lesions or fibrotic foci. It must then characterize these findings by assessing their size, distribution, and margins, distinguishing the typical random distribution of miliary nodules from other patterns. The agent should reason through the differential diagnosis by correlating these imaging features with the clinical history of fever, malaise, and elevated sedimentation rate despite antibiotic treatment. Finally, the agent must integrate these observations to confirm the diagnosis of pulmonary miliary tuberculosis and justify the treatment plan accordingly, demonstrating multi-step analytical reasoning using classification, characterization, and diagnosis tools.",
+  "question": "Based on Figures 1a, 1b, 1c, 2a, 2b, and 2c, which of the following best describes the radiographic findings and supports the diagnosis of pulmonary miliary tuberculosis in this patient with prolonged fever and elevated sedimentation rate?\n\nA) Presence of multiple well-defined nodular lesions predominantly in the upper and middle lobes with a random distribution, accompanied by a small fibrotic focus with pleural thickening and calcification, consistent with miliary tuberculosis.\n\nB) Diffuse centrilobular nodules with posterior predominance and associated mediastinal lymphadenopathy, suggestive of inhalation pneumoconiosis rather than tuberculosis.\n\nC) Peribronchovascular and subpleural nodules with upper lobe predominance along with significant hilar and mediastinal adenopathy, indicating sarcoidosis.\n\nD) Multiple well-defined nodules related to vascular structures predominantly in lower lobes, without fibrotic or pleural changes, consistent with metastatic disease.\n\nE) Absence of micronodular lesions, with only pleural thickening and calcification noted, indicating resolved old granulomatous disease without active tuberculosis.\n\nF) Large cavitary lesions with air-fluid levels in upper lobes and no micronodular pattern, indicative of active post-primary tuberculosis rather than miliary tuberculosis.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\", \"Figure 1c\", \"Figure 2a\", \"Figure 2b\", \"Figure 2c\"]",
+  "explanation": "The correct answer (A) is verifiable by identifying the presence of randomly distributed micronodular lesions predominantly in the right upper and middle lobes on Figures 1a and 1b, the small fibrotic focus in the left upper lobe on Figure 2a, and pleural thickening with calcification on Figures 2b and 2c. These findings match the description of pulmonary miliary tuberculosis in the clinical context. Other options describe patterns or findings inconsistent with the described chest X-ray findings or clinical presentation.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 2180,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

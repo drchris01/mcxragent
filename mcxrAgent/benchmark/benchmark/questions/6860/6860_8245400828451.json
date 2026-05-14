@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the lesion seen on the chest X-ray (Figure 1) as containing an air-fluid level, indicating a cystic or cavitary component rather than a solid mass alone. Then, the agent should characterize the lesion\u2019s shape, margins, and density based on the radiograph to differentiate it from other possible diagnoses (e.g., lung abscess, bronchiectasis). The agent must recognize the compensatory emphysema (air trapping) in Figure 2 and identify vascular abnormalities such as the dilated azygos vein (Figure 3), which supports systemic venous drainage typical for pulmonary sequestration. The final step requires integration of these findings to reason why the diagnosis is pulmonary sequestration and how the chest X-ray features support this diagnosis rather than an infectious or neoplastic process. This complex question requires classification, characterization, and diagnostic reasoning tools.",
+  "question": "Based solely on the chest X-ray findings in Figures 1, 2, and 3, which of the following statements best characterizes the lesion and supports the diagnosis of pulmonary sequestration in this 40-year-old woman with left thoracic pain?  \n\nA) The lesion in Figure 1 is a well-defined homogeneous solid opacity without cavitation; Figure 2 shows no air trapping, and Figure 3 reveals a normal azygos vein, suggesting a neoplastic mass rather than sequestration.  \n\nB) Figure 1 demonstrates a retrocardiac lesion with an air-fluid level indicating a cystic component; Figure 2 shows compensatory emphysema consistent with air trapping adjacent to the lesion; Figure 3 reveals a dilated azygos vein consistent with systemic venous drainage, all supporting pulmonary sequestration.  \n\nC) The lesion in Figure 1 shows an ill-defined consolidation with no air-fluid level; Figure 2 shows diffuse hyperinflation unrelated to the lesion; Figure 3 shows azygos vein enlargement due to cardiac failure, making pneumonia the most likely diagnosis.  \n\nD) Figure 1 shows a retrocardiac solid lesion without cavitation; Figure 2 reveals localized atelectasis without emphysema; Figure 3 demonstrates a dilated azygos vein due to increased pulmonary arterial pressure, indicating pulmonary embolism.  \n\nE) Figure 1 depicts a lobar consolidation with air bronchograms and no air-fluid level; Figure 2 shows no air trapping; Figure 3 shows a normal azygos vein, indicating bacterial pneumonia rather than sequestration.  \n\nF) Figure 1 shows a cystic lesion with air-fluid level; Figure 2 shows compensatory emphysema; Figure 3 shows a dilated azygos vein due to systemic venous drainage; however, the lesion\u2019s location in the upper lobe excludes pulmonary sequestration as a diagnosis.",
+  "figures": "[\"Figure 1\", \"Figure 2\", \"Figure 3\"]",
+  "explanation": "The correct answer B is verifiable in the case because Figure 1 demonstrates a retrocardiac lesion with an air-fluid level, indicating a cystic or cavitary lesion rather than a solid mass. Figure 2 shows compensatory emphysema (air trapping), a characteristic finding adjacent to sequestrated lung tissue. Figure 3 shows a dilated azygos vein, representing systemic venous drainage typical of pulmonary sequestration. The lesion is located in the left lower lobe, the most frequent site for pulmonary sequestration, which supports the diagnosis. Other choices either contradict these radiographic findings or suggest alternate diagnoses inconsistent with the described features.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 6860,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

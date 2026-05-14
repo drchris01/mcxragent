@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify the presence of key findings on the admission plain film (Figure 1a), including mediastinal widening, aortic knob blurring, tracheal displacement, and bronchial position changes. Next, it should compare the mediastinal contour and tracheal displacement relative to normal anatomy to assess the severity and likely location of the aortic injury. Then, the agent should synthesize these observations to support the diagnosis of a blunt traumatic aortic injury, specifically an intramural hematoma, and reason about why these radiographic signs correspond to such a diagnosis. This requires multi-step reasoning integrating anatomical knowledge, trauma pathophysiology, and radiographic interpretation. The agent\u2019s tools for classification, visual question answering, and grounding will be essential.",
+  "question": "Based on the findings visible in Figure 1a, which of the following statements best describes the radiographic features indicative of a blunt traumatic aortic intramural hematoma, and what is the most likely anatomical location of this injury?\n\nA) Presence of a widened mediastinum with blurring of the aortic knob and descending thoracic aorta, rightward tracheal displacement, and lowering of the left mainstem bronchus, indicating an injury at the antero-medial aspect of the aortic isthmus.\n\nB) Normal mediastinal width with clear aortic knob margins, leftward tracheal deviation, and elevation of the left mainstem bronchus, suggesting no traumatic aortic injury.\n\nC) Widened mediastinum with a sharply defined aortic knob, no tracheal deviation, and bilateral apical caps, consistent with a traumatic pseudoaneurysm of the ascending aorta.\n\nD) Narrow mediastinum with rightward tracheal displacement and elevation of the left mainstem bronchus, indicative of a right-sided hemothorax without aortic injury.\n\nE) Widened mediastinum with blurring of the aortic knob and descending thoracic aorta, leftward tracheal displacement, and elevation of the left mainstem bronchus, suggesting a traumatic aortic dissection distal to the isthmus.\n\nF) Normal mediastinal contour with rightward displacement of the trachea and a naso-gastric tube, no apical caps, indicating a non-vascular cause of mediastinal widening.",
+  "figures": "[\"Figure 1a\"]",
+  "explanation": "Figure 1a shows a widened mediastinum, blurring of the aortic knob and descending thoracic aorta, rightward displacement of the trachea and naso-gastric tube, and lowering (not elevation) of the left mainstem bronchus with bilateral apical caps, all classic signs of blunt traumatic aortic injury at the aortic isthmus. These findings support the diagnosis of an intramural hematoma at this typical location and exclude other options describing normal or opposite findings.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 565,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

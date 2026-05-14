@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first classify whether there is oligemia and vascular attenuation in the chest X-ray (Figure 1). It should characterize the hyper-transradiant zone\u2019s shape and margins, confirming the presence of Westermark sign or other signs of pulmonary embolism. The agent needs to reason through these findings to support or refute the diagnosis of massive pulmonary embolism and to distinguish this from other causes of collapse or lung hyperlucency. Tools needed include classification (presence/absence of oligemia), segmentation or grounding (localizing vascular attenuation), and report generation (summarizing findings and diagnosis). The reasoning should integrate the clinical presentation (collapse) with radiographic signs to conclude the most likely diagnosis and suggest the rationale for excluding differential diagnoses.",
+  "question": "Based on Figure 1, which of the following best describes the chest X-ray findings and their clinical significance in this 32-week pregnant patient presenting with collapse? Consider the shape, density, vascular attenuation, and distribution of the hyper-transradiant area, and select the option that most accurately characterizes the radiographic features and supports the diagnosis of massive pulmonary embolism:  \n\nA) A sharply demarcated, hyper-transradiant left upper zone with marked attenuation of vascular markings consistent with Westermark sign, indicating oligemia secondary to occlusion of the left main pulmonary artery and supporting massive pulmonary embolism.  \n\nB) Diffuse bilateral pulmonary hyperinflation with preserved vascular markings, suggesting asthma exacerbation rather than pulmonary embolism.  \n\nC) A focal rounded opacity with air bronchograms in the left upper zone indicating consolidation due to pneumonia, making pulmonary embolism unlikely.  \n\nD) Elevated left hemidiaphragm with linear discoid atelectasis in the left upper zone, consistent with diaphragmatic paralysis unrelated to pulmonary embolism.  \n\nE) Homogeneous opacity over the left upper zone with obliteration of vascular markings indicating large pleural effusion, which is the cause of collapse rather than embolism.  \n\nF) Normal chest X-ray appearance with no hyper-transradiant zones or vascular attenuation, excluding pulmonary embolism as a cause of collapse.",
+  "figures": "[\"Figure 1\"]",
+  "explanation": "The presence of a hyper-transradiant left upper zone with attenuation of vascular markings in Figure 1 is a classic radiographic sign (Westermark sign) indicating oligemia from vascular obstruction, which supports the diagnosis of massive pulmonary embolism in this patient. Other options describe findings inconsistent with the described image or clinical scenario. This question requires careful classification and characterization of the radiographic findings and reasoning to link them to the diagnosis.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 201,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "thoughts": "To answer this question, the agent must first classify the presence of calcified and non-calcified nodules in the chest X-ray images (Figures 1 and 2). Next, it must compare the size and distribution of these nodules between the left and right lungs, noting the complete opacification and atelectasis of the left lung versus the multiple nodules in the right lung. The agent should then reason about the likely diagnosis based on the pattern and characteristics of the nodules, pleural effusions, and lung changes. Finally, the agent should explain the rationale linking the ossified lung nodules to metastatic osteosarcoma, integrating clinical reasoning and radiologic findings.",
+  "question": "Based on the chest X-ray findings demonstrated in Figures 1 and 2, which of the following best describes the pattern and clinical interpretation of the lung abnormalities, and what is the most likely diagnosis?  \n\nA) Presence of multiple non-calcified nodules predominantly in the left lung with normal right lung, indicating infectious granulomas; diagnosis: tuberculosis with unilateral involvement.  \nB) Complete opacification and atelectasis of the left lung with multiple mixed calcified and non-calcified nodules scattered throughout the right lung; diagnosis: ossified and non-ossified hematogenous lung metastases secondary to osteosarcoma.  \nC) Diffuse bilateral ground-glass opacities without nodules or calcifications; diagnosis: chemical pneumonitis from weed killer inhalation.  \nD) Multiple small calcified nodules diffusely distributed in both lungs without evidence of lung collapse; diagnosis: healed histoplasmosis with no active disease.  \nE) Large cavitary lesion in the left lung with surrounding consolidation and multiple nodules in the right lung; diagnosis: fungal infection with secondary bacterial pneumonia.  \nF) Unilateral pleural effusion with absence of lung nodules; diagnosis: congestive heart failure-related pleural effusion.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\", \"Figure 2a\", \"Figure 2b\", \"Figure 2c\"]",
+  "explanation": "The correct answer is verifiable by observing the complete opacification and atelectasis of the left lung and the presence of multiple calcified and non-calcified nodules in the right lung on the chest X-ray images (Figures 1 and 2). These findings correspond to ossified and non-ossified hematogenous lung metastases, consistent with osteosarcoma metastasis, as described in the clinical context. Other options are inconsistent with the described radiographic features.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 5107,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

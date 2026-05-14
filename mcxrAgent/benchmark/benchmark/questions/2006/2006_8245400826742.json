@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first analyze the chest X-ray images (Figure 1a and 1b) to classify the presence or absence of key findings such as pneumothorax, pleural effusion, and calcifications. Then, the agent must characterize the calcification\u2019s shape, location, and relation to anatomical structures. Next, the agent should integrate these imaging findings with the clinical presentation of sudden chest pain and dyspnea to reason toward the diagnosis of a mediastinal mass and its possible rupture. The agent should also explain why the absence of pneumothorax and presence of pleural effusion with curvilinear calcification support the diagnosis of a ruptured mediastinal cystic teratoma rather than other differential diagnoses like pneumothorax or infection. This question requires use of classification, characterization, differential diagnosis, and clinical reasoning tools.",
+  "question": "Based solely on the chest X-rays shown in Figures 1a and 1b, which of the following statements best describes the findings and supports the diagnosis of a spontaneous rupture of a mediastinal cystic teratoma in this patient with sudden chest pain and dyspnea?\n\nA) The chest X-rays show a left-sided pneumothorax with absence of lung markings and no pleural effusion, consistent with spontaneous rupture causing air leak.\n\nB) The chest X-rays reveal a curvilinear calcification overlapping the left heart border with obscuration of the left costo-phrenic angle, indicating left pleural effusion and a calcified mediastinal mass rather than pneumothorax.\n\nC) The left lateral chest X-ray clearly demonstrates a rim-like calcification surrounding the mediastinal mass, confirming the presence of a well-encapsulated teratoma.\n\nD) The chest X-rays show diffuse bilateral infiltrates with no evidence of calcifications or pleural effusion, suggesting an infectious cause for the symptoms.\n\nE) The chest X-rays demonstrate a right-sided pleural effusion with mediastinal shift to the left, consistent with tension pneumothorax.\n\nF) The chest X-rays show a solitary, well-defined round opacity without calcifications or pleural effusion, indicative of a benign pulmonary nodule.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\"]",
+  "explanation": "The chest X-ray findings described in Figure 1a include a curvilinear calcification overlapping the left heart shadow and obscuration of the left costo-phrenic sinus, indicating pleural effusion. No pneumothorax was present. Figure 1b shows that rim-like calcification was not clearly seen on the lateral view. These findings are consistent with a calcified mediastinal mass with associated pleural effusion, supporting the diagnosis of ruptured mediastinal cystic teratoma. The absence of pneumothorax and presence of calcification and effusion exclude options A, D, E, and F. The rim-like calcification is not clearly visible on lateral X-ray, eliminating C.",
+  "answer": "B",
+  "metadata": {
+    "case_id": 2006,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

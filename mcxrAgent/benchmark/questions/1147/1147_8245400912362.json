@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent needs to perform detection and precise localization of pulmonary nodules across multiple chest X-rays showing disease progression over time. It must characterize the nodules\u2019 size, number, margins, and distribution patterns in bilateral lung fields, as well as note pleural involvement and effusion presence. The agent should then reason about the typical radiographic progression of primary pulmonary nodular AL amyloidosis, differentiating it from other causes of multiple nodules or masses and pleural effusions. Tools like segmentation to quantify nodules, classification to distinguish nodules from pleural masses or effusions, and temporal comparison for growth assessment will be needed.",
+  "question": "Based on the chest X-ray progression in Figures 1, 3, 4, 5b, and 7, which of the following best describes the evolution of the pulmonary nodules and pleural findings in this 80-year-old patient with primary nodular pulmonary amyloidosis? Consider number, size, location, and associated pleural abnormalities.\n\nA) Initial solitary left hilar nodule (Figure 1) progressed to multiple bilateral nodules predominantly in the middle lung zones (Figure 3), with gradual increase in number and size primarily on the right side (Figure 4), followed by development of a large left pleural effusion and a pleural-based mass at the aortic arch level (Figure 5b), with persistence of bilateral masses and right hyperlucency despite effusion resolution (Figure 7).\n\nB) Multiple bilateral well-defined nodules initially seen in upper lung zones (Figure 1) remained stable in size and number over time (Figures 3 and 4), without pleural effusion or masses; no significant progression noted in later images (Figures 5b and 7).\n\nC) Early multiple subpleural nodules predominantly in the left lung (Figure 1) decreased in size and number over 20 months (Figure 4), with new right-sided pleural effusion and masses appearing only after 3 years (Figures 5b and 7).\n\nD) Single large left lung mass initially present (Figure 1) remained unchanged in size with no additional nodules or pleural effusion detected throughout the timeline (Figures 3, 4, 5b, and 7).\n\nE) Bilateral nodules initially confined to lower lung zones (Figure 1) progressively cavitated and calcified over time (Figures 3 and 4), with no pleural effusion or masses seen in later images (Figures 5b and 7).\n\nF) Multiple small, sharply defined nodules scattered in the upper lobes (Figure 1) showed spontaneous resolution by the last follow-up (Figures 4 and 7), with no development of pleural abnormalities.",
+  "figures": "[\"Figure 1\", \"Figure 3\", \"Figure 4\", \"Figure 5b\", \"Figure 7\"]",
+  "explanation": "The question requires integration of findings from multiple chest X-rays to track the progression of nodules and pleural disease in primary pulmonary nodular amyloidosis. The correct answer describes the initial solitary nodule, subsequent bilateral increase in nodules mainly on the right, and later development of a large left pleural effusion and pleural-based mass, consistent with the described clinical and radiologic course. Other options contain subtle inaccuracies about the number, location, stability, or presence of pleural effusion and masses that can be directly verified by comparing the figures.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 1147,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}

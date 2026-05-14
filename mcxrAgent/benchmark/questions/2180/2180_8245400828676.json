@@ -1,0 +1,26 @@
+{
+  "thoughts": "The agent must first detect the presence of micronodular lesions on the chest X-rays, particularly focusing on the upper and middle lobes as indicated in the clinical history. It should localize these nodules specifically within Figures 1a and 1b, confirming their distribution pattern. Next, the agent should characterize the nodules in terms of size, distribution (random vs. peribronchovascular or subpleural), and margins to differentiate from other differential diagnoses like sarcoidosis or metastases. The agent must also identify the fibrotic focus and pleural thickening/calcification seen in Figures 2a, 2b, and 2c to correlate with previous tuberculosis exposure. Finally, it should reason how these findings support the diagnosis of pulmonary miliary tuberculosis, considering the absence of enlarged mediastinal lymph nodes and the clinical context.",
+  "question": "Based on the chest X-rays shown in Figures 1a, 1b, 1c, 2a, 2b, and 2c, which of the following statements best describes the findings supporting the diagnosis of pulmonary miliary tuberculosis in this patient with a two-month history of high fever and increased sedimentation rate?\n\nA) Multiple randomly distributed 1-2 mm nodules predominantly in the right upper and middle lobes with a small 11 mm fibrotic focus in the apical segment of the left upper lobe, accompanied by posterior-lateral pleural thickening and calcification, without mediastinal lymphadenopathy.\n\nB) Multiple well-defined nodules related to vascular structures distributed diffusely in all lobes, with bilateral hilar lymphadenopathy and no pleural abnormalities, consistent with metastatic disease.\n\nC) Diffuse centrilobular and subpleural nodules with posterior predominance mainly in the lower lobes, associated with pleural effusion and mediastinal lymphadenopathy, suggestive of inhalation-related lung disease.\n\nD) Peribronchovascular and subpleural nodules predominantly in the upper lobes with symmetrical bilateral hilar lymphadenopathy and no pleural calcifications, typical of sarcoidosis.\n\nE) A solitary 11 mm nodule with spiculated margins in the left upper lobe apex, no micronodular lesions, and no pleural abnormalities, raising suspicion for primary lung malignancy.\n\nF) Diffuse ground-glass opacities without nodular lesions, bilateral pleural effusions, and enlarged mediastinal lymph nodes indicating an acute infectious process other than tuberculosis.",
+  "figures": "[\"Figure 1a\", \"Figure 1b\", \"Figure 1c\", \"Figure 2a\", \"Figure 2b\", \"Figure 2c\"]",
+  "explanation": "The correct answer (A) precisely matches the findings described in the chest X-ray figures and clinical context: multiple small (1-2 mm) nodules mainly in the right upper and middle lobes, a fibrotic focus of 11 mm in the left upper lobe apex, and pleural thickening with calcification, all consistent with healed or active miliary tuberculosis. The absence of mediastinal lymphadenopathy and the random distribution of micronodules differentiate it from other granulomatous diseases, metastases, or inhalation diseases. Other choices describe findings or patterns inconsistent with the documented chest X-ray features and clinical scenario.",
+  "answer": "A",
+  "metadata": {
+    "case_id": 2180,
+    "type": "multiple choice (A/B/C/D/E/F)",
+    "difficulty": "complex",
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "sections": [
+      "history",
+      "image_finding",
+      "discussion",
+      "differential_diagnosis",
+      "diagnosis",
+      "figures"
+    ]
+  }
+}
